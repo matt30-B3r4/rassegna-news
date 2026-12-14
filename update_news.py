@@ -10,7 +10,7 @@ import feedparser
 from google import genai
 from google.genai import types
 
-ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 NEWS_PATH = os.path.join(ROOT_DIR, "news.json")
 MODEL_NAME = "gemini-2.5-flash"
 MAX_PER_FEED = 8
