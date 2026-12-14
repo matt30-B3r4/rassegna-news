@@ -1,0 +1,20 @@
+{
+  "name": "Rassegna — Notizie & Clamorose",
+  "short_name": "Rassegna",
+  "description": "La tua rassegna stampa smart con notizie ordinate per importanza, sezione Clamorose e categorie swipe.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "updatedAt": "2026-12-14T20:55:00+01:00",
+  "editionLabel": "Edizione Sera • 14 Dicembre 2026",
+  "sportCenter": {
+    "calcio": {
+      "standings": [
+        "1. Lazio 39",
+        "2. Inter 34",
+        "3. Milan 34",
+        "4. Roma 33",
+        "5. Como 32",
+        "6. Frosinone 27",
+        "7. Juventus 24*",
+        "8. Bologna 22"
+      ],
+      "yesterday": [
+        {
+          "competition": "Serie A • 15ª Giornata",
+          "tag": "Finale",
+          "tagType": "result",
+          "title": "Napoli – Milan",
+          "score": "1 - 1",
+          "meta": "46' Pulisic (M), 52' McTominay (N)"
+        },
+        {
+          "competition": "Serie A • 15ª Giornata",
+          "tag": "Finale",
+          "tagType": "result",
+          "title": "Lazio – Roma",
+          "score": "2 - 1",
+          "meta": "Derby vinto dai biancocelesti, primi in classifica"
+        },
+        {
+          "competition": "Serie A • 15ª Giornata",
+          "tag": "Finale",
+          "tagType": "result",
+          "title": "Inter – Torino",
+          "score": "3 - 3",
+          "meta": "Spettacolo e pareggio pirotecnico a San Siro"
+        },
+        {
+          "competition": "Serie A • 15ª Giornata",
+          "tag": "Finale",
+          "tagType": "result",
+          "title": "Parma – Fiorentina",
+          "score": "1 - 0",
+          "meta": "Successo di misura al Tardini"
+        },
+        {
+          "competition": "Mondiale Under 17 • Finale",
+          "tag": "Campioni",
+          "tagType": "result",
+          "title": "Italia U17 – Spagna U17",
+          "score": "3 - 1",
+          "meta": "Azzurrini sul tetto del mondo a Doha"
+        }
+      ],
+      "upcoming": [
+        {
+          "competition": "Serie A • Posticipo Oggi",
+          "tag": "18:30",
+          "tagType": "upcoming",
+          "title": "Atalanta – Genoa",
+          "score": "Oggi",
+          "meta": "New Balance Arena, Bergamo (Sarri vs De Rossi)"
+        },
+        {
+          "competition": "Serie A • Posticipo Oggi",
+          "tag": "20:45",
+          "tagType": "upcoming",
+          "title": "Juventus – Monza",
+          "score": "Oggi",
+          "meta": "Allianz Stadium • Sky Sport, DAZN, NOW"
+        },
+        {
+          "competition": "Serie A • Prossimo Turno",
+          "tag": "Weekend",
+          "tagType": "upcoming",
+          "title": "16ª Giornata Serie A",
+          "score": "19-21 Dic",
+          "meta": "Tra i big match: Lecce–Inter, Milan–Como"
+        },
+        {
+          "competition": "Champions League • 7ª Giornata",
+          "tag": "Gen 2027",
+          "tagType": "upcoming",
+          "title": "Ripresa League Phase (36 squadre)",
+          "score": "Fine Gen",
+          "meta": "Ultime due giornate decisive per ottavi e playoff"
+        }
+      ],
+      "tournaments": [
+        {
+          "competition": "UEFA Champions League 2026/27",
+          "tag": "In corso",
+          "tagType": "upcoming",
+          "title": "Fase Campionato → Eliminazione Diretta",
+          "score": "Set–Mag",
+          "meta": "Prime 8 agli Ottavi, 9ª–24ª ai Playoff (Feb 2027). In testa Real Madrid (18 pt), Barcellona, PSG"
+        },
+        {
+          "competition": "UEFA Europa & Conference League",
+          "tag": "In corso",
+          "tagType": "upcoming",
+          "title": "Fase a girone unico e Playoff",
+          "score": "Gen–Mag 2027",
+          "meta": "Chiusura League Phase a gennaio 2027, finali a maggio"
+        },
+        {
+          "competition": "UEFA Euro 2028",
+          "tag": "Nazionali",
+          "tagType": "upcoming",
+          "title": "Campionati Europei (Regno Unito & Irlanda)",
+          "score": "Giu–Lug 2028",
+          "meta": "Qualificazioni europee tra 2027 e primavera 2028"
+        },
+        {
+          "competition": "Mondiali FIFA 2030",
+          "tag": "Nazionali",
+          "tagType": "upcoming",
+          "title": "Coppa del Mondo del Centenario",
+          "score": "Giu–Lug 2030",
+          "meta": "Spagna, Portogallo, Marocco (+ gare inaugurali in Sudamerica)"
+        }
+      ]
+    },
+    "tennis": {
+      "yesterday": [
+        {
+          "competition": "Ranking ATP • Aggiornamento",
+          "tag": "Classifica",
+          "tagType": "result",
+          "title": "1° Zverev • 2° Sinner • 3° Alcaraz",
+          "score": "10.350 pt",
+          "meta": "Pausa di fine stagione: 7 azzurri nella Top 100 (Musetti, Arnaldi, Berrettini, Cobolli)"
+        },
+        {
+          "competition": "Infermeria Azzurra",
+          "tag": "Aggiornamento",
+          "tagType": "result",
+          "title": "Jannik Sinner operato al ginocchio destro",
+          "score": "Stop ~3 mesi",
+          "meta": "Rientro atteso in primavera 2027 sulla terra rossa (Monte-Carlo / Madrid / Roma)"
+        }
+      ],
+      "upcoming": [
+        {
+          "competition": "Apertura Stagione 2027",
+          "tag": "Gen 2027",
+          "tagType": "upcoming",
+          "title": "United Cup, ATP Brisbane & Hong Kong",
+          "score": "Inizio Gen",
+          "meta": "Primi tornei ufficiali del circuito ATP/WTA in Australia e Asia"
+        },
+        {
+          "competition": "Grande Slam • Melbourne Park",
+          "tag": "17–31 Gen",
+          "tagType": "upcoming",
+          "title": "Australian Open 2027",
+          "score": "Main Draw",
+          "meta": "Qualificazioni 10–16 gennaio • Finali il 30 e 31 gennaio 2027"
+        }
+      ],
+      "tournaments": [
+        {
+          "competition": "Grande Slam 2027",
+          "tag": "Slam",
+          "tagType": "upcoming",
+          "title": "Australian Open • Roland Garros • Wimbledon • US Open",
+          "score": "Gen / Mag / Giu / Ago",
+          "meta": "Melbourne (17–31 Gen), Parigi (Mag–Giu), Londra (Giu–Lug), New York (Ago–Set)"
+        },
+        {
+          "competition": "Masters 1000 Primavera",
+          "tag": "Terra & Cemento",
+          "tagType": "upcoming",
+          "title": "Indian Wells, Miami, Monte-Carlo, Madrid, Roma",
+          "score": "Mar–Mag 2027",
+          "meta": "Internazionali BNL d'Italia al Foro Italico a maggio 2027"
+        },
+        {
+          "competition": "Fine Stagione 2027",
+          "tag": "Torino",
+          "tagType": "upcoming",
+          "title": "Nitto ATP Finals & Coppa Davis",
+          "score": "Nov 2027",
+          "meta": "I migliori 8 tennisti del mondo a Torino"
+        }
+      ]
+    },
+    "formula1": {
+      "yesterday": [
+        {
+          "competition": "Ultimo GP Stagione 2026",
+          "tag": "6 Dic 2026",
+          "tagType": "result",
+          "title": "GP di Abu Dhabi (Yas Marina)",
+          "score": "Concluso",
+          "meta": "Ferrari ha chiuso la stagione 2ª nel Mondiale Costruttori"
+        },
+        {
+          "competition": "Breaking • Scuderia Ferrari",
+          "tag": "14 Dic 2026",
+          "tagType": "result",
+          "title": "Dimissioni immediate di Frédéric Vasseur",
+          "score": "Interim Vigna",
+          "meta": "L'AD Benedetto Vigna guida il team in attesa del nuovo Team Principal"
+        }
+      ],
+      "upcoming": [
+        {
+          "competition": "Pre-Season 2027 • Ferrari",
+          "tag": "17 Feb",
+          "tagType": "upcoming",
+          "title": "Presentazione nuova monoposto Ferrari 2027",
+          "score": "Maranello",
+          "meta": "Data indicativa fissata prima dei test ufficiali"
+        },
+        {
+          "competition": "Test Ufficiali F1 2027",
+          "tag": "24–27 Feb",
+          "tagType": "upcoming",
+          "title": "Test Pre-Campionato in Bahrein (Sakhir)",
+          "score": "4 Giorni",
+          "meta": "Unica sessione di test prima del via del Mondiale"
+        },
+        {
+          "competition": "Round 1 • Inizio Mondiale 2027",
+          "tag": "Sprint",
+          "tagType": "sprint",
+          "title": "GP del Bahrein (Circuito di Sakhir)",
+          "score": "12–14 Mar",
+          "meta": "Prima gara della stagione 2027 (su 24 GP totali e 10 Sprint)"
+        }
+      ],
+      "tournaments": [
+        {
+          "competition": "F1 2027 • Parte 1 (Mar–Mag)",
+          "tag": "6 GP",
+          "tagType": "upcoming",
+          "title": "Bahrein (Sprint), Arabia Saudita, Australia (Sprint), Giappone (Sprint), Cina, Miami",
+          "score": "12 Mar – 2 Mag",
+          "meta": "Piste: Sakhir, Jeddah, Melbourne, Suzuka, Shanghai, Miami"
+        },
+        {
+          "competition": "F1 2027 • Europa & Estate (Mag–Ago)",
+          "tag": "7 GP",
+          "tagType": "upcoming",
+          "title": "Canada (Sprint), Monaco (Sprint), Portogallo (Portimão), Silverstone (Sprint), Austria, Spa, Ungheria",
+          "score": "21 Mag – 1 Ago",
+          "meta": "Grande ritorno di Portimão (18–20 Giu)"
+        },
+        {
+          "competition": "F1 2027 • Monza & Autunno (Set–Ott)",
+          "tag": "7 GP",
+          "tagType": "sprint",
+          "title": "Monza (3–5 Set, Sprint!), Madrid, Baku, Turchia (Istanbul), Singapore, Austin, Messico",
+          "score": "3 Set – 31 Ott",
+          "meta": "Grande ritorno di Istanbul (1–3 Ott) e debutto di Madrid (10–12 Set)"
+        },
+        {
+          "competition": "F1 2027 • Volata Finale (Nov–Dic)",
+          "tag": "4 GP",
+          "tagType": "upcoming",
+          "title": "San Paolo (Interlagos), Las Vegas, Qatar (Lusail), Abu Dhabi (Yas Marina)",
+          "score": "12 Nov – 12 Dic",
+          "meta": "Gran finale ad Abu Dhabi il 10–12 dicembre 2027"
+        }
+      ]
+    }
+  },
+  "articles": [
+    {
+      "id": "vasseur-ferrari-2026",
+      "title": "Terremoto in Ferrari: Frédéric Vasseur si dimette da Team Principal con effetto immediato",
+      "summary": "La Scuderia Ferrari annuncia ufficialmente l'addio del manager francese dopo quattro anni, citando ragioni personali. L'AD Benedetto Vigna assume l'interim.",
+      "details": "Scossa clamorosa nel mondo della Formula 1: la Scuderia Ferrari ha comunicato le dimissioni immediate di Frédéric Vasseur dal ruolo di Team Principal e Direttore Generale. L'uscita arriva dopo il secondo posto nel Mondiale Costruttori 2026 e apre una fase di transizione delicata a poche settimane dalla presentazione della monoposto 2027, prevista indicativamente per il 17 febbraio.",
+      "keyPoints": [
+        "Dimissioni immediate dopo 4 anni alla guida del muretto",
+        "L'AD Benedetto Vigna assume la gestione ad interim",
+        "Ricerca del successore aperta prima del via a Sakhir (12–14 marzo 2027)"
+      ],
+      "category": "sport",
+      "subCategory": "formula1",
+      "isShocking": true,
+      "importance": 99,
+      "readTime": "2 min",
+      "source": "Sky Sport",
+      "publishedAt": "14 Dic • 18:40",
+      "url": "https://sport.sky.it/formula-1"
+    },
+    {
+      "id": "china-quake-gansu-2026",
+      "title": "Forte terremoto in Cina nord-occidentale: almeno 62 vittime e oltre 120 feriti",
+      "summary": "Una scossa di magnitudo 5.8 ha colpito la provincia del Gansu tra neve e gelo, facendo crollare numerose abitazioni in pietra e mattoni.",
+      "details": "Il sisma ha colpito la contea di Huining alle prime ore di lunedì, aggravando le operazioni di soccorso a causa delle temperature rigide e della neve. Sessanta vittime sono state registrate nel Gansu e due nella vicina regione del Ningxia; le squadre di emergenza hanno concluso le ricerche principali nella serata locale.",
+      "keyPoints": [
+        "Magnitudo stimata 5.8 (5.4 secondo l'USGS)",
+        "Almeno 62 morti e oltre 120 feriti tra Gansu e Ningxia",
+        "Soccorsi ostacolati da neve e temperature sotto zero"
+      ],
+      "category": "esteri",
+      "location": { "name": "Gansu, Cina", "lat": 35.7, "lon": 104.2 },
+      "isShocking": true,
+      "importance": 96,
+      "readTime": "2 min",
+      "source": "Reuters / AP News",
+      "publishedAt": "14 Dic • 16:20",
+      "url": "https://apnews.com"
+    },
+    {
+      "id": "irgc-kuwait-drone-2026",
+      "title": "Attacco con droni rivendicato dall'Iran contro base aerea in Kuwait",
+      "summary": "I Guardiani della Rivoluzione rivendicano un raid all'alba contro un centro di comando usato dalle forze statunitensi alla base Ali Al Salem.",
+      "details": "Nuova impennata della tensione in Medio Oriente: l'attacco arriva mentre in Libano i sostenitori di Hezbollah hanno bloccato strade vicino alla banca centrale e al ministero dell'Interno a Beirut durante proteste antigovernative legate a un caso di traffico di esplosivi.",
+      "keyPoints": [
+        "Raid rivendicato dai Guardiani della Rivoluzione (IRGC)",
+        "Colpita l'area di comando presso la base Ali Al Salem in Kuwait",
+        "Proteste e blocchi stradali anche a Beirut"
+      ],
+      "category": "esteri",
+      "location": { "name": "Ali Al Salem, Kuwait", "lat": 29.3, "lon": 47.5 },
+      "isShocking": true,
+      "importance": 94,
+      "readTime": "2 min",
+      "source": "Al Jazeera / Just Security",
+      "publishedAt": "14 Dic • 15:10",
+      "url": "https://www.aljazeera.com"
+    },
+    {
+      "id": "goggia-bassino-beaver-creek-2026",
+      "title": "Sci alpino, trionfo azzurro a Beaver Creek: Goggia vince il Super-G davanti a Bassino",
+      "summary": "Storica doppietta italiana in Colorado: Sofia Goggia centra la 30ª vittoria in Coppa del Mondo precedendo Marta Bassino di 15 centesimi.",
+      "details": "Weekend memorabile sulla pista Birds of Prey: dopo il 3° posto in discesa libera del 12 dicembre, Sofia Goggia domina il Super-G di domenica 13 dicembre (1'17\"32) raggiungendo quota 71 podi complessivi in Coppa del Mondo, consolidando il terzo posto all-time dello sci italiano dietro a Brignone e Tomba.",
+      "keyPoints": [
+        "1ª Sofia Goggia (1'17\"32), 2ª Marta Bassino (+0.15)",
+        "30ª vittoria in Coppa del Mondo e 71° podio in carriera per Goggia",
+        "Il 12 dicembre era già arrivata 3ª nella seconda discesa libera"
+      ],
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 88,
+      "readTime": "2 min",
+      "source": "FISI / Sky Sport / OA Sport",
+      "publishedAt": "14 Dic • 11:00",
+      "url": "https://www.fisi.org"
+    },
+    {
+      "id": "basket-nba-lba-wembanyama-2026",
+      "title": "Basket, notte NBA da urlo per Wembanyama (46 pt); in LBA volano Virtus Bologna e Milano",
+      "summary": "Gli Spurs rimontano 24 punti ai Clippers e vincono all'overtime; in Serie A Virtus Bologna prima a 20 punti davanti a Napoli e Olimpia Milano.",
+      "details": "In NBA Victor Wembanyama firma 46 punti, 15 rimbalzi e 8 assist nel 111-106 di San Antonio su Los Angeles, mentre i Celtics superano i Nets 115-105 con 36 punti di Tatum. In Italia (11ª giornata LBA) la Virtus Bologna batte Udine 90-78 e resta capolista (10-1); Olimpia Milano supera Reggio Emilia 79-64.",
+      "keyPoints": [
+        "NBA: Spurs-Clippers 111-106 OT (46 pt, 15 rimb, 8 ast di Wembanyama)",
+        "LBA: 1ª Virtus Bologna (20 pt), 2ª Napoli (18 pt), 3ª Olimpia Milano (16 pt)",
+        "Eurolega: il 15–16 dicembre torna il Round 17"
+      ],
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 83,
+      "readTime": "2 min",
+      "source": "Sky Sport / PianetaBasket",
+      "publishedAt": "14 Dic • 12:30",
+      "url": "https://sport.sky.it/nba"
+    },
+    {
+      "id": "boxe-joshua-fury-atletica-battocletti-2026",
+      "title": "Boxe e Atletica: Joshua batte Fury ai punti; Battocletti tris d'oro agli Europei di Cross",
+      "summary": "Nel grande match dei pesi massimi Anthony Joshua supera Tyson Fury ai punti. A Belgrado Nadia Battocletti vince il terzo titolo europeo consecutivo.",
+      "details": "Grande eco internazionale per la sfida dei pesi massimi tra Anthony Joshua e Tyson Fury, vinta ai punti da Joshua. Nell'atletica leggera, Nadia Battocletti domina ancora la prova senior femminile agli Europei di corsa campestre a Belgrado confermandosi regina continentale per il terzo anno di fila.",
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 79,
+      "readTime": "2 min",
+      "source": "Il Post / OA Sport",
+      "publishedAt": "14 Dic • 10:30",
+      "url": "https://www.oasport.it"
+    },
+    {
+      "id": "g20-miami-putin-xi-2026",
+      "title": "Vertice G20 a Miami: Meloni e Xi in presenza, Putin attacca le sanzioni in video",
+      "summary": "Al via in Florida il summit ospitato da Donald Trump. Al centro economia globale, dazi, AI e possibili spiragli per una tregua natalizia in Ucraina.",
+      "details": "I leader delle principali economie mondiali si sono riuniti al Trump National Doral di Miami. In collegamento video, Vladimir Putin ha sostenuto che le sanzioni occidentali stanno danneggiando soprattutto l'Europa causando inflazione e deindustrializzazione, definendo positivi eventuali segnali di apertura alla pace ma restando fuori dalle sessioni dedicate all'Ucraina.",
+      "keyPoints": [
+        "Presenti tra gli altri Giorgia Meloni e Xi Jinping",
+        "Putin in videocollegamento critica le sanzioni contro Mosca",
+        "Agenda centrata su AI, commercio globale e tregua natalizia"
+      ],
+      "category": "esteri",
+      "location": { "name": "Miami, USA", "lat": 25.8, "lon": -80.2 },
+      "isShocking": false,
+      "importance": 90,
+      "readTime": "3 min",
+      "source": "ANSA / Sky TG24 / AP",
+      "publishedAt": "14 Dic • 17:00",
+      "url": "https://tg24.sky.it/mondo"
+    },
+    {
+      "id": "uk-intel-russia-2027",
+      "title": "Intelligence UK: Mosca pronta a intensificare sabotaggi e cyberattacchi nel 2027",
+      "summary": "Un rapporto declassificato di Londra segnala che la Russia punta a espandere la guerra ibrida in Europa pur evitando uno scontro militare diretto.",
+      "details": "Secondo il Joint Intelligence Committee del Ministero della Difesa britannico, le operazioni previste comprendono sabotaggi a infrastrutture critiche, campagne coordinate di disinformazione e attacchi informatici contro Paesi europei.",
+      "keyPoints": [
+        "Valutazione declassificata del Joint Intelligence Committee",
+        "Focus su infrastrutture critiche, cyberwarfare e disinformazione"
+      ],
+      "category": "esteri",
+      "location": { "name": "Londra, Regno Unito", "lat": 51.5, "lon": -0.1 },
+      "isShocking": false,
+      "importance": 82,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 13:30",
+      "url": "https://www.bbc.com/news"
+    },
+    {
+      "id": "serbia-lutto-esplosione-2026",
+      "title": "Lutto nazionale in Serbia dopo l'esplosione nella fabbrica di munizioni di Barič",
+      "summary": "Il Paese commemora le 14 vittime della devastante esplosione vicino Belgrado; le immagini satellitari mostrano l'area industriale rasa al suolo.",
+      "details": "Le autorità serbe hanno proclamato la giornata di lutto nazionale per ricordare i lavoratori morti e i numerosi feriti nello stabilimento di Barič. Aperta un'inchiesta sulle cause dello scoppio.",
+      "category": "esteri",
+      "location": { "name": "Barič, Serbia", "lat": 44.6, "lon": 20.3 },
+      "isShocking": false,
+      "importance": 77,
+      "readTime": "1 min",
+      "source": "Sky TG24",
+      "publishedAt": "14 Dic • 14:40",
+      "url": "https://tg24.sky.it/mondo"
+    },
+    {
+      "id": "schlein-conte-manovra-2026",
+      "title": "Vertice Schlein-Conte sull'Ucraina; intesa nel governo su Manovra e condono",
+      "summary": "Confronto cruciale nel centrosinistra per ricucire lo strappo di politica estera, mentre l'esecutivo sblocca le modifiche sulle sanatorie edilizie.",
+      "details": "In maggioranza è arrivata la quadra sulle modifiche alla legge di Bilancio riguardanti il condono edilizio e i tempi di valutazione paesaggistica delle Soprintendenze nelle aree a rischio. Sul fronte opposto, PD e M5S cercano una linea comune dopo le divisioni dei giorni scorsi.",
+      "keyPoints": [
+        "Incontro Schlein-Conte per superare le tensioni sull'Ucraina",
+        "Accordo nella maggioranza sui tempi delle Soprintendenze in Manovra"
+      ],
+      "category": "politica",
+      "isShocking": false,
+      "importance": 88,
+      "readTime": "2 min",
+      "source": "Sky TG24 / Corriere della Sera",
+      "publishedAt": "14 Dic • 18:05",
+      "url": "https://tg24.sky.it/politica"
+    },
+    {
+      "id": "mattarella-equilibrio-poteri-2026",
+      "title": "Mattarella richiama l'equilibrio tra i poteri: «Pesi e contrappesi fondamentali»",
+      "summary": "Il Presidente della Repubblica interviene sul rispetto dei limiti istituzionali per prevenire conflitti tra organi dello Stato.",
+      "details": "Nel suo intervento istituzionale, il Capo dello Stato ha sottolineato come la consapevolezza dei limiti costituzionali e la leale collaborazione tra poteri siano il pilastro della stabilità democratica.",
+      "category": "politica",
+      "isShocking": false,
+      "importance": 81,
+      "readTime": "2 min",
+      "source": "ANSA / Espansione TV",
+      "publishedAt": "14 Dic • 15:25",
+      "url": "https://www.ansa.it"
+    },
+    {
+      "id": "ue-aiuti-startup-pmi-2026",
+      "title": "Via libera UE alla proroga fino al 2031 degli aiuti italiani per startup e PMI",
+      "summary": "La Commissione europea approva il regime da 390 milioni di euro con detrazione fiscale del 30% per chi investe in imprese innovative.",
+      "details": "La misura punta a colmare il divario italiano nel venture capital e a incentivare l'afflusso di capitali privati verso nuove aziende tecnologiche e industriali.",
+      "category": "politica",
+      "isShocking": false,
+      "importance": 74,
+      "readTime": "2 min",
+      "source": "Eunews",
+      "publishedAt": "14 Dic • 12:45",
+      "url": "https://www.eunews.it"
+    },
+    {
+      "id": "qualita-vita-lecco-2026",
+      "title": "Qualità della Vita 2026: Lecco prima in classifica, Milano 5ª, Roma 43ª",
+      "summary": "La 37ª indagine de Il Sole 24 Ore premia il Nord: sul podio Bolzano e Trento. Reggio Calabria resta ultima al 107° posto.",
+      "details": "Lecco scala 14 posizioni conquistando per la prima volta la vetta della graduatoria generale. Milano si conferma prima tra le grandi città (5ª), mentre il divario economico e occupazionale con il Mezzogiorno resta marcato.",
+      "keyPoints": [
+        "Podio 2026: 1ª Lecco, 2ª Bolzano, 3ª Trento",
+        "Milano 5ª (migliore grande città), Roma risale al 43° posto",
+        "Reggio Calabria ultima alla posizione 107"
+      ],
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 87,
+      "readTime": "2 min",
+      "source": "Il Sole 24 Ore / ANSA",
+      "publishedAt": "14 Dic • 09:00",
+      "url": "https://www.ilsole24ore.com"
+    },
+    {
+      "id": "corriere-nuovo-direttore-2026",
+      "title": "Corriere della Sera: insediamento di Stefano Barigelli, tregua con la redazione",
+      "summary": "Il nuovo direttore subentra a Luciano Fontana; i giornalisti sospendono le proteste in attesa del tavolo del 17 dicembre con Urbano Cairo.",
+      "details": "Dopo gli stati di agitazione dei giorni scorsi, il Comitato di redazione ha congelato le iniziative sindacali fino al confronto decisivo con l'editore su piano digitale, garanzie occupazionali e autonomia giornalistica.",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 76,
+      "readTime": "2 min",
+      "source": "Il Post / ItaliaOggi",
+      "publishedAt": "14 Dic • 14:15",
+      "url": "https://www.ilpost.it"
+    },
+    {
+      "id": "urbania-scuola-arresto-2026",
+      "title": "Aggressione a scuola a Urbania: convalidato l'arresto del 15enne",
+      "summary": "Disposta la custodia in istituto penale minorile per il ragazzo che ha ferito un compagno e una docente; migliorano le condizioni del 14enne.",
+      "details": "Il Gip del Tribunale per i minorenni di Ancona ha accolto la misura cautelare dopo un interrogatorio definito confuso. Gli inquirenti analizzano dispositivi e cronologia online per chiarire il movente.",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 73,
+      "readTime": "2 min",
+      "source": "ANSA / Sky TG24",
+      "publishedAt": "14 Dic • 16:50",
+      "url": "https://tg24.sky.it/cronaca"
+    },
+    {
+      "id": "dossier-racket-reggio-calabria-2026",
+      "title": "Dossier Linea Libera: quasi il 70% dei commercianti ignora i fondi anti-racket",
+      "summary": "Presentato a Reggio Calabria il rapporto 2026 sulla criminalità economica: sette esercenti su dieci non conoscono gli strumenti di tutela statali.",
+      "details": "Lo studio evidenzia la necessità di rafforzare informazione e accompagnamento legale per chi subisce estorsioni o usura e vuole accedere ai fondi di solidarietà.",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 67,
+      "readTime": "1 min",
+      "source": "ANSA / Espansione TV",
+      "publishedAt": "14 Dic • 11:45",
+      "url": "https://www.ansa.it"
+    },
+    {
+      "id": "gas-petrolio-borse-2026",
+      "title": "Gas sotto i 70 €/MWh e petrolio in calo: rimbalzo tech in Borsa, giù Stellantis",
+      "summary": "Il prezzo del gas ad Amsterdam tocca i minimi da settembre sostenendo i listini europei; Piazza Affari penalizza l'automotive.",
+      "details": "Il WTI scende sotto i 78 dollari al barile attenuando i timori inflattivi sui mercati occidentali. Stellantis resta invece sui minimi dopo i tagli produttivi in Nord America e l'estensione della cassa integrazione a Mirafiori sulla linea 500.",
+      "keyPoints": [
+        "Gas TTF ad Amsterdam a circa 69,7 €/MWh (minimo da settembre)",
+        "Petrolio WTI sotto 78 $/barile",
+        "Stellantis in calo dopo nuova CIG a Mirafiori"
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 85,
+      "readTime": "2 min",
+      "source": "Milano Finanza / la Repubblica",
+      "publishedAt": "14 Dic • 17:30",
+      "url": "https://www.milanofinanza.it"
+    },
+    {
+      "id": "excelsior-lavoro-dicembre-2026",
+      "title": "Lavoro, Unioncamere: 353mila assunzioni previste a dicembre (+0,9%)",
+      "summary": "Trainano commercio, turismo e ristorazione, ma tre nuovi contratti su quattro restano a tempo determinato.",
+      "details": "Secondo il bollettino Excelsior realizzato con il Ministero del Lavoro, la domanda delle imprese cresce leggermente rispetto a dicembre 2025 pur restando concentrata su profili stagionali.",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 75,
+      "readTime": "2 min",
+      "source": "Il Sole 24 Ore / Unioncamere",
+      "publishedAt": "14 Dic • 12:15",
+      "url": "https://www.ilsole24ore.com"
+    },
+    {
+      "id": "bankitalia-wallet-digitali-2026",
+      "title": "Bankitalia: i wallet digitali valgono il 30% dell'e-commerce ma solo il 17% nei negozi",
+      "summary": "Apple Pay, Google Pay e PayPal crescono rapidamente online, mentre al POS fisico restano indietro nonostante il boom contactless.",
+      "details": "Considerando esclusivamente le transazioni contactless nei punti vendita fisici, la quota dei portafogli digitali supera comunque il 20% del valore pagato.",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 68,
+      "readTime": "1 min",
+      "source": "Quotidiano.net",
+      "publishedAt": "14 Dic • 11:20",
+      "url": "https://www.quotidiano.net"
+    },
+    {
+      "id": "gemini-live-aggiornamento-2026",
+      "title": "Google aggiorna Gemini Live: oltre 70 lingue e attività in background parallele",
+      "summary": "Partita la distribuzione globale delle nuove funzioni vocali e agentiche per eseguire operazioni in parallelo senza interrompere la conversazione.",
+      "details": "L'aggiornamento consente all'assistente di gestire ricerche e attività in background continuando a dialogare in tempo reale in più di 70 lingue.",
+      "keyPoints": [
+        "Supporto esteso a oltre 70 lingue",
+        "Esecuzione di attività in background durante la chat vocale"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 84,
+      "readTime": "2 min",
+      "source": "Unite.AI",
+      "publishedAt": "14 Dic • 16:00",
+      "url": "https://www.unite.ai"
+    },
+    {
+      "id": "domyn-ey-sovereign-ai-2026",
+      "title": "Sovereign AI in Italia: alleanza strategica tra Domyn ed EY per settori regolamentati",
+      "summary": "Nuova partnership per portare modelli di intelligenza artificiale sotto pieno controllo aziendale in banche, sanità e PA.",
+      "details": "L'iniziativa punta a garantire conformità normativa europea e controllo completo su dati, modelli e infrastruttura di calcolo per le grandi organizzazioni.",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 80,
+      "readTime": "2 min",
+      "source": "la Repubblica",
+      "publishedAt": "14 Dic • 15:40",
+      "url": "https://www.repubblica.it/tecnologia"
+    },
+    {
+      "id": "chatgpt-salva-uomo-israele-2026",
+      "title": "Gerusalemme, ChatGPT nota messaggi confusi e spinge un 60enne a chiamare i soccorsi",
+      "summary": "Mentre chiedeva aiuto su un problema informatico, il chatbot ha riconosciuto segnali di disorientamento invitandolo al pronto soccorso: era un mini-ictus.",
+      "details": "In ospedale i medici hanno diagnosticato un attacco ischemico transitorio (TIA) preso in tempo grazie all'intervento immediato suggerito dalla chat.",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 78,
+      "readTime": "2 min",
+      "source": "Scienze Notizie",
+      "publishedAt": "14 Dic • 13:10",
+      "url": "https://www.scienzenotizie.it"
+    },
+    {
+      "id": "asi-spazio-subacquea-2026",
+      "title": "ASI: sinergia tra satelliti e tecnologie subacquee per proteggere i cavi nel Mediterraneo",
+      "summary": "L'Agenzia Spaziale Italiana evidenzia il ruolo strategico dell'integrazione tra Space Economy e Blue Economy per le reti critiche.",
+      "details": "Il monitoraggio congiunto dallo spazio fino ai fondali marini diventa centrale per la sicurezza di cavi sottomarini, oleodotti e dorsali dati europee.",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 71,
+      "readTime": "2 min",
+      "source": "Formiche.net",
+      "publishedAt": "14 Dic • 10:50",
+      "url": "https://formiche.net"
+    },
+    {
+      "id": "italia-u17-campione-mondo-2026",
+      "title": "Storico trionfo a Doha: l'Italia Under 17 è campione del mondo",
+      "summary": "Gli azzurrini battono 3-1 la Spagna in finale e conquistano per la prima volta il titolo iridato di categoria.",
+      "details": "Prestazione autoritaria della Nazionale giovanile che chiude il torneo imbattuta superando le furie rosse nella finalissima disputata in Qatar.",
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 89,
+      "readTime": "2 min",
+      "source": "Sky Sport / FIGC",
+      "publishedAt": "14 Dic • 17:45",
+      "url": "https://sport.sky.it/calcio"
+    },
+    {
+      "id": "serie-a-posticipi-juve-atalanta-2026",
+      "title": "Serie A, 15ª giornata: stasera Atalanta-Genoa e Juventus-Monza dopo Lazio-Roma 2-1",
+      "summary": "Alle 18:30 sfida a Bergamo tra Sarri e De Rossi; alle 20:45 allo Stadium Juventus-Monza chiude il turno che ha visto la Lazio volare a 39 punti.",
+      "details": "Dopo il derby vinto 2-1 dalla Lazio sulla Roma e i pareggi Inter-Torino (3-3) e Napoli-Milan (1-1), stasera si completa la 15ª giornata. I bianconeri ritrovano Kenan Yildiz tra i convocati; la 16ª giornata è in programma nel weekend del 19–21 dicembre (tra i big match Lecce–Inter e Milan–Como).",
+      "keyPoints": [
+        "Stasera: Atalanta-Genoa (18:30) e Juventus-Monza (20:45)",
+        "Risultati di ieri: Lazio-Roma 2-1, Inter-Torino 3-3, Napoli-Milan 1-1, Parma-Fiorentina 1-0",
+        "Classifica: Lazio 39, Inter 34, Milan 34, Roma 33, Como 32"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 84,
+      "readTime": "2 min",
+      "source": "Sky Sport / Serie A",
+      "publishedAt": "14 Dic • 16:30",
+      "url": "https://sport.sky.it/calcio/serie-a"
+    },
+    {
+      "id": "champions-league-2026-27-stato",
+      "title": "Champions League 2026/27: Real Madrid, Barcellona e PSG guidano la classifica verso gennaio",
+      "summary": "Dopo le prime 6 giornate della League Phase a 36 squadre, Mbappé comanda i marcatori con 8 gol. Ultime due gare decisive a fine gennaio 2027.",
+      "details": "Il nuovo formato a girone unico riprenderà a fine gennaio 2027 con la 7ª e 8ª giornata: le prime 8 voleranno direttamente agli ottavi di finale, mentre le squadre dal 9° al 24° posto si giocheranno i playoff a febbraio 2027.",
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 77,
+      "readTime": "2 min",
+      "source": "UEFA / Sky Sport",
+      "publishedAt": "14 Dic • 14:00",
+      "url": "https://www.uefa.com"
+    },
+    {
+      "id": "atp-ranking-sinner-zverev-2026",
+      "title": "Ranking ATP: Zverev resta n.1 con 10.350 punti, Sinner operato punta alla primavera 2027",
+      "summary": "Classifica stabile nella pausa di fine stagione: Alcaraz è 3° e l'Italia mantiene sette giocatori nella Top 100. Sinner verso il rientro su terra.",
+      "details": "Dopo l'intervento al ginocchio destro per risolvere l'infiammazione tendinea, il recupero di Sinner richiederà circa tre mesi: probabile forfait agli Australian Open (17–31 gennaio) con rientro mirato per i Masters 1000 primaverili.",
+      "category": "sport",
+      "subCategory": "tennis",
+      "isShocking": false,
+      "importance": 78,
+      "readTime": "2 min",
+      "source": "Sky Sport / DAZN",
+      "publishedAt": "14 Dic • 12:10",
+      "url": "https://www.atptour.com"
+    },
+    {
+      "id": "sport-generale-nuoto-pechino-2026",
+      "title": "Nuoto, Mondiali in vasca corta a Pechino: Italia protagonista con Curtis, Ceccon e Razzetti",
+      "summary": "Bilancio positivo per la spedizione azzurra ai Campionati Mondiali 25m al Water Cube tra podi individuali e staffette competitive.",
+      "details": "I 26 azzurri convocati a Pechino hanno confermato l'ottimo stato di salute del nuoto italiano in vasca corta grazie alle prove di Sara Curtis, Thomas Ceccon e Alberto Razzetti.",
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 72,
+      "readTime": "1 min",
+      "source": "FIN / OA Sport",
+      "publishedAt": "14 Dic • 09:45",
+      "url": "https://www.federnuoto.it"
+    }
+  ]
+}
