@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T20:55:00+01:00",
-  "editionLabel": "Edizione Sera • 14 Dicembre 2026",
+  "updatedAt": "2026-12-14T23:32:26.705703+01:00",
+  "editionLabel": "Aggiornato 14/12/2026 • 23:32",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,439 +271,434 @@
   },
   "articles": [
     {
-      "id": "vasseur-ferrari-2026",
-      "title": "Terremoto in Ferrari: Frédéric Vasseur si dimette da Team Principal con effetto immediato",
-      "summary": "La Scuderia Ferrari annuncia ufficialmente l'addio del manager francese dopo quattro anni, citando ragioni personali. L'AD Benedetto Vigna assume l'interim.",
-      "details": "Scossa clamorosa nel mondo della Formula 1: la Scuderia Ferrari ha comunicato le dimissioni immediate di Frédéric Vasseur dal ruolo di Team Principal e Direttore Generale. L'uscita arriva dopo il secondo posto nel Mondiale Costruttori 2026 e apre una fase di transizione delicata a poche settimane dalla presentazione della monoposto 2027, prevista indicativamente per il 17 febbraio.",
-      "keyPoints": [
-        "Dimissioni immediate dopo 4 anni alla guida del muretto",
-        "L'AD Benedetto Vigna assume la gestione ad interim",
-        "Ricerca del successore aperta prima del via a Sakhir (12–14 marzo 2027)"
-      ],
-      "category": "sport",
-      "subCategory": "formula1",
+      "id": "china-earthquake-gansu",
+      "category": "esteri",
       "isShocking": true,
-      "importance": 99,
-      "readTime": "2 min",
-      "source": "Sky Sport",
-      "publishedAt": "14 Dic • 18:40",
-      "url": "https://sport.sky.it/formula-1"
-    },
-    {
-      "id": "china-quake-gansu-2026",
-      "title": "Forte terremoto in Cina nord-occidentale: almeno 62 vittime e oltre 120 feriti",
-      "summary": "Una scossa di magnitudo 5.8 ha colpito la provincia del Gansu tra neve e gelo, facendo crollare numerose abitazioni in pietra e mattoni.",
-      "details": "Il sisma ha colpito la contea di Huining alle prime ore di lunedì, aggravando le operazioni di soccorso a causa delle temperature rigide e della neve. Sessanta vittime sono state registrate nel Gansu e due nella vicina regione del Ningxia; le squadre di emergenza hanno concluso le ricerche principali nella serata locale.",
+      "importance": 98,
+      "location": {
+        "name": "Gansu, Cina",
+        "lat": 35.4118,
+        "lon": 104.5861
+      },
+      "title": "Terremoto in Cina: 61 morti e soccorritori in corsa contro il gelo",
+      "summary": "Una forte scossa di terremoto nella provincia cinese del Gansu ha provocato il crollo di numerosi edifici. Le temperature rigide ostacolano le ricerche dei dispersi.",
+      "details": "Un drammatico sisma ha colpito la regione del Gansu, in Cina, causando almeno 61 vittime e decine di feriti. Le squadre di emergenza stanno lavorando senza sosta in condizioni climatiche proibitive, con temperature sotto lo zero, per cercare eventuali sopravvissuti intrappolati sotto le macerie di case e palazzi crollati.",
       "keyPoints": [
-        "Magnitudo stimata 5.8 (5.4 secondo l'USGS)",
-        "Almeno 62 morti e oltre 120 feriti tra Gansu e Ningxia",
-        "Soccorsi ostacolati da neve e temperature sotto zero"
+        "Bilancio provvisorio di 61 vittime accertate.",
+        "Condizioni meteorologiche estreme che rallentano i soccorsi.",
+        "Danni ingenti alle infrastrutture e crolli diffusi."
       ],
-      "category": "esteri",
-      "location": { "name": "Gansu, Cina", "lat": 35.7, "lon": 104.2 },
-      "isShocking": true,
-      "importance": 96,
-      "readTime": "2 min",
-      "source": "Reuters / AP News",
-      "publishedAt": "14 Dic • 16:20",
-      "url": "https://apnews.com"
-    },
-    {
-      "id": "irgc-kuwait-drone-2026",
-      "title": "Attacco con droni rivendicato dall'Iran contro base aerea in Kuwait",
-      "summary": "I Guardiani della Rivoluzione rivendicano un raid all'alba contro un centro di comando usato dalle forze statunitensi alla base Ali Al Salem.",
-      "details": "Nuova impennata della tensione in Medio Oriente: l'attacco arriva mentre in Libano i sostenitori di Hezbollah hanno bloccato strade vicino alla banca centrale e al ministero dell'Interno a Beirut durante proteste antigovernative legate a un caso di traffico di esplosivi.",
-      "keyPoints": [
-        "Raid rivendicato dai Guardiani della Rivoluzione (IRGC)",
-        "Colpita l'area di comando presso la base Ali Al Salem in Kuwait",
-        "Proteste e blocchi stradali anche a Beirut"
-      ],
-      "category": "esteri",
-      "location": { "name": "Ali Al Salem, Kuwait", "lat": 29.3, "lon": 47.5 },
-      "isShocking": true,
-      "importance": 94,
-      "readTime": "2 min",
-      "source": "Al Jazeera / Just Security",
-      "publishedAt": "14 Dic • 15:10",
-      "url": "https://www.aljazeera.com"
-    },
-    {
-      "id": "goggia-bassino-beaver-creek-2026",
-      "title": "Sci alpino, trionfo azzurro a Beaver Creek: Goggia vince il Super-G davanti a Bassino",
-      "summary": "Storica doppietta italiana in Colorado: Sofia Goggia centra la 30ª vittoria in Coppa del Mondo precedendo Marta Bassino di 15 centesimi.",
-      "details": "Weekend memorabile sulla pista Birds of Prey: dopo il 3° posto in discesa libera del 12 dicembre, Sofia Goggia domina il Super-G di domenica 13 dicembre (1'17\"32) raggiungendo quota 71 podi complessivi in Coppa del Mondo, consolidando il terzo posto all-time dello sci italiano dietro a Brignone e Tomba.",
-      "keyPoints": [
-        "1ª Sofia Goggia (1'17\"32), 2ª Marta Bassino (+0.15)",
-        "30ª vittoria in Coppa del Mondo e 71° podio in carriera per Goggia",
-        "Il 12 dicembre era già arrivata 3ª nella seconda discesa libera"
-      ],
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 88,
-      "readTime": "2 min",
-      "source": "FISI / Sky Sport / OA Sport",
-      "publishedAt": "14 Dic • 11:00",
-      "url": "https://www.fisi.org"
-    },
-    {
-      "id": "basket-nba-lba-wembanyama-2026",
-      "title": "Basket, notte NBA da urlo per Wembanyama (46 pt); in LBA volano Virtus Bologna e Milano",
-      "summary": "Gli Spurs rimontano 24 punti ai Clippers e vincono all'overtime; in Serie A Virtus Bologna prima a 20 punti davanti a Napoli e Olimpia Milano.",
-      "details": "In NBA Victor Wembanyama firma 46 punti, 15 rimbalzi e 8 assist nel 111-106 di San Antonio su Los Angeles, mentre i Celtics superano i Nets 115-105 con 36 punti di Tatum. In Italia (11ª giornata LBA) la Virtus Bologna batte Udine 90-78 e resta capolista (10-1); Olimpia Milano supera Reggio Emilia 79-64.",
-      "keyPoints": [
-        "NBA: Spurs-Clippers 111-106 OT (46 pt, 15 rimb, 8 ast di Wembanyama)",
-        "LBA: 1ª Virtus Bologna (20 pt), 2ª Napoli (18 pt), 3ª Olimpia Milano (16 pt)",
-        "Eurolega: il 15–16 dicembre torna il Round 17"
-      ],
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 83,
-      "readTime": "2 min",
-      "source": "Sky Sport / PianetaBasket",
-      "publishedAt": "14 Dic • 12:30",
-      "url": "https://sport.sky.it/nba"
-    },
-    {
-      "id": "boxe-joshua-fury-atletica-battocletti-2026",
-      "title": "Boxe e Atletica: Joshua batte Fury ai punti; Battocletti tris d'oro agli Europei di Cross",
-      "summary": "Nel grande match dei pesi massimi Anthony Joshua supera Tyson Fury ai punti. A Belgrado Nadia Battocletti vince il terzo titolo europeo consecutivo.",
-      "details": "Grande eco internazionale per la sfida dei pesi massimi tra Anthony Joshua e Tyson Fury, vinta ai punti da Joshua. Nell'atletica leggera, Nadia Battocletti domina ancora la prova senior femminile agli Europei di corsa campestre a Belgrado confermandosi regina continentale per il terzo anno di fila.",
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 79,
-      "readTime": "2 min",
-      "source": "Il Post / OA Sport",
-      "publishedAt": "14 Dic • 10:30",
-      "url": "https://www.oasport.it"
-    },
-    {
-      "id": "g20-miami-putin-xi-2026",
-      "title": "Vertice G20 a Miami: Meloni e Xi in presenza, Putin attacca le sanzioni in video",
-      "summary": "Al via in Florida il summit ospitato da Donald Trump. Al centro economia globale, dazi, AI e possibili spiragli per una tregua natalizia in Ucraina.",
-      "details": "I leader delle principali economie mondiali si sono riuniti al Trump National Doral di Miami. In collegamento video, Vladimir Putin ha sostenuto che le sanzioni occidentali stanno danneggiando soprattutto l'Europa causando inflazione e deindustrializzazione, definendo positivi eventuali segnali di apertura alla pace ma restando fuori dalle sessioni dedicate all'Ucraina.",
-      "keyPoints": [
-        "Presenti tra gli altri Giorgia Meloni e Xi Jinping",
-        "Putin in videocollegamento critica le sanzioni contro Mosca",
-        "Agenda centrata su AI, commercio globale e tregua natalizia"
-      ],
-      "category": "esteri",
-      "location": { "name": "Miami, USA", "lat": 25.8, "lon": -80.2 },
-      "isShocking": false,
-      "importance": 90,
-      "readTime": "3 min",
-      "source": "ANSA / Sky TG24 / AP",
-      "publishedAt": "14 Dic • 17:00",
-      "url": "https://tg24.sky.it/mondo"
-    },
-    {
-      "id": "uk-intel-russia-2027",
-      "title": "Intelligence UK: Mosca pronta a intensificare sabotaggi e cyberattacchi nel 2027",
-      "summary": "Un rapporto declassificato di Londra segnala che la Russia punta a espandere la guerra ibrida in Europa pur evitando uno scontro militare diretto.",
-      "details": "Secondo il Joint Intelligence Committee del Ministero della Difesa britannico, le operazioni previste comprendono sabotaggi a infrastrutture critiche, campagne coordinate di disinformazione e attacchi informatici contro Paesi europei.",
-      "keyPoints": [
-        "Valutazione declassificata del Joint Intelligence Committee",
-        "Focus su infrastrutture critiche, cyberwarfare e disinformazione"
-      ],
-      "category": "esteri",
-      "location": { "name": "Londra, Regno Unito", "lat": 51.5, "lon": -0.1 },
-      "isShocking": false,
-      "importance": 82,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "14 Dic • 13:30",
-      "url": "https://www.bbc.com/news"
+      "publishedAt": "14 Dic • 21:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "serbia-lutto-esplosione-2026",
-      "title": "Lutto nazionale in Serbia dopo l'esplosione nella fabbrica di munizioni di Barič",
-      "summary": "Il Paese commemora le 14 vittime della devastante esplosione vicino Belgrado; le immagini satellitari mostrano l'area industriale rasa al suolo.",
-      "details": "Le autorità serbe hanno proclamato la giornata di lutto nazionale per ricordare i lavoratori morti e i numerosi feriti nello stabilimento di Barič. Aperta un'inchiesta sulle cause dello scoppio.",
+      "id": "serbia-factory-explosion",
       "category": "esteri",
-      "location": { "name": "Barič, Serbia", "lat": 44.6, "lon": 20.3 },
-      "isShocking": false,
-      "importance": 77,
-      "readTime": "1 min",
-      "source": "Sky TG24",
-      "publishedAt": "14 Dic • 14:40",
-      "url": "https://tg24.sky.it/mondo"
-    },
-    {
-      "id": "schlein-conte-manovra-2026",
-      "title": "Vertice Schlein-Conte sull'Ucraina; intesa nel governo su Manovra e condono",
-      "summary": "Confronto cruciale nel centrosinistra per ricucire lo strappo di politica estera, mentre l'esecutivo sblocca le modifiche sulle sanatorie edilizie.",
-      "details": "In maggioranza è arrivata la quadra sulle modifiche alla legge di Bilancio riguardanti il condono edilizio e i tempi di valutazione paesaggistica delle Soprintendenze nelle aree a rischio. Sul fronte opposto, PD e M5S cercano una linea comune dopo le divisioni dei giorni scorsi.",
+      "isShocking": true,
+      "importance": 95,
+      "location": {
+        "name": "Prva Iskra, Serbia",
+        "lat": 44.6556,
+        "lon": 20.3708
+      },
+      "title": "Devastante esplosione in Serbia: oltre 2.000 edifici danneggiati",
+      "summary": "Immagini satellitari confermano l'enorme impatto dell'esplosione nello stabilimento di esplosivi Prva Iskra. Crescono i dubbi sulle cause tra errore umano e sabotaggio.",
+      "details": "Le analisi dettagliate basate su immagini satellitari rivelano la portata catastrofica della recente esplosione avvenuta in un impianto di produzione di esplosivi in Serbia. Più di 2.000 edifici risultano danneggiati o rasi al suolo nell'area circostante, mentre permane grande incertezza sulle cause esatte dell'incidente.",
       "keyPoints": [
-        "Incontro Schlein-Conte per superare le tensioni sull'Ucraina",
-        "Accordo nella maggioranza sui tempi delle Soprintendenze in Manovra"
+        "Oltre 2.000 edifici coinvolti o distrutti.",
+        "Analisi satellitari confermano la gravità dell'impatto.",
+        "Ipotesi ancora aperte tra errore umano, guasto e possibile sabotaggio."
       ],
-      "category": "politica",
-      "isShocking": false,
-      "importance": 88,
       "readTime": "2 min",
-      "source": "Sky TG24 / Corriere della Sera",
-      "publishedAt": "14 Dic • 18:05",
-      "url": "https://tg24.sky.it/politica"
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 20:15",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "mattarella-equilibrio-poteri-2026",
-      "title": "Mattarella richiama l'equilibrio tra i poteri: «Pesi e contrappesi fondamentali»",
-      "summary": "Il Presidente della Repubblica interviene sul rispetto dei limiti istituzionali per prevenire conflitti tra organi dello Stato.",
-      "details": "Nel suo intervento istituzionale, il Capo dello Stato ha sottolineato come la consapevolezza dei limiti costituzionali e la leale collaborazione tra poteri siano il pilastro della stabilità democratica.",
-      "category": "politica",
-      "isShocking": false,
-      "importance": 81,
-      "readTime": "2 min",
-      "source": "ANSA / Espansione TV",
-      "publishedAt": "14 Dic • 15:25",
-      "url": "https://www.ansa.it"
-    },
-    {
-      "id": "ue-aiuti-startup-pmi-2026",
-      "title": "Via libera UE alla proroga fino al 2031 degli aiuti italiani per startup e PMI",
-      "summary": "La Commissione europea approva il regime da 390 milioni di euro con detrazione fiscale del 30% per chi investe in imprese innovative.",
-      "details": "La misura punta a colmare il divario italiano nel venture capital e a incentivare l'afflusso di capitali privati verso nuove aziende tecnologiche e industriali.",
-      "category": "politica",
-      "isShocking": false,
-      "importance": 74,
-      "readTime": "2 min",
-      "source": "Eunews",
-      "publishedAt": "14 Dic • 12:45",
-      "url": "https://www.eunews.it"
-    },
-    {
-      "id": "qualita-vita-lecco-2026",
-      "title": "Qualità della Vita 2026: Lecco prima in classifica, Milano 5ª, Roma 43ª",
-      "summary": "La 37ª indagine de Il Sole 24 Ore premia il Nord: sul podio Bolzano e Trento. Reggio Calabria resta ultima al 107° posto.",
-      "details": "Lecco scala 14 posizioni conquistando per la prima volta la vetta della graduatoria generale. Milano si conferma prima tra le grandi città (5ª), mentre il divario economico e occupazionale con il Mezzogiorno resta marcato.",
+      "id": "india-coal-mine-explosion",
+      "category": "esteri",
+      "isShocking": true,
+      "importance": 92,
+      "location": {
+        "name": "West Bengal, India",
+        "lat": 22.9868,
+        "lon": 87.855
+      },
+      "title": "India, esplosione in miniera di carbone: oltre 50 lavoratori intrappolati",
+      "summary": "Drammatico incidente in una miniera nel Bengala Occidentale. Scattata la corsa contro il tempo per salvare i minatori bloccati nel sottosuolo.",
+      "details": "Una violenta esplosione verificatasi all'interno di una miniera di carbone nello stato indiano del West Bengal ha intrappolato oltre cinquanta lavoratori sottoterra. Le autorità locali hanno mobilitato unità speciali di soccorso minerario per tentare di raggiungere i dispersi prima che si esauriscano le scorte d'aria.",
       "keyPoints": [
-        "Podio 2026: 1ª Lecco, 2ª Bolzano, 3ª Trento",
-        "Milano 5ª (migliore grande città), Roma risale al 43° posto",
-        "Reggio Calabria ultima alla posizione 107"
+        "Più di 50 lavoratori bloccati nel sottosuolo.",
+        "Operazioni di soccorso complesse e ad alto rischio.",
+        "Esplosione improvvisa le cui cause sono in corso di accertamento."
       ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 87,
       "readTime": "2 min",
-      "source": "Il Sole 24 Ore / ANSA",
-      "publishedAt": "14 Dic • 09:00",
-      "url": "https://www.ilsole24ore.com"
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 19:40",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "corriere-nuovo-direttore-2026",
-      "title": "Corriere della Sera: insediamento di Stefano Barigelli, tregua con la redazione",
-      "summary": "Il nuovo direttore subentra a Luciano Fontana; i giornalisti sospendono le proteste in attesa del tavolo del 17 dicembre con Urbano Cairo.",
-      "details": "Dopo gli stati di agitazione dei giorni scorsi, il Comitato di redazione ha congelato le iniziative sindacali fino al confronto decisivo con l'editore su piano digitale, garanzie occupazionali e autonomia giornalistica.",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 76,
-      "readTime": "2 min",
-      "source": "Il Post / ItaliaOggi",
-      "publishedAt": "14 Dic • 14:15",
-      "url": "https://www.ilpost.it"
-    },
-    {
-      "id": "urbania-scuola-arresto-2026",
-      "title": "Aggressione a scuola a Urbania: convalidato l'arresto del 15enne",
-      "summary": "Disposta la custodia in istituto penale minorile per il ragazzo che ha ferito un compagno e una docente; migliorano le condizioni del 14enne.",
-      "details": "Il Gip del Tribunale per i minorenni di Ancona ha accolto la misura cautelare dopo un interrogatorio definito confuso. Gli inquirenti analizzano dispositivi e cronologia online per chiarire il movente.",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 73,
-      "readTime": "2 min",
-      "source": "ANSA / Sky TG24",
-      "publishedAt": "14 Dic • 16:50",
-      "url": "https://tg24.sky.it/cronaca"
-    },
-    {
-      "id": "dossier-racket-reggio-calabria-2026",
-      "title": "Dossier Linea Libera: quasi il 70% dei commercianti ignora i fondi anti-racket",
-      "summary": "Presentato a Reggio Calabria il rapporto 2026 sulla criminalità economica: sette esercenti su dieci non conoscono gli strumenti di tutela statali.",
-      "details": "Lo studio evidenzia la necessità di rafforzare informazione e accompagnamento legale per chi subisce estorsioni o usura e vuole accedere ai fondi di solidarietà.",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 67,
-      "readTime": "1 min",
-      "source": "ANSA / Espansione TV",
-      "publishedAt": "14 Dic • 11:45",
-      "url": "https://www.ansa.it"
-    },
-    {
-      "id": "gas-petrolio-borse-2026",
-      "title": "Gas sotto i 70 €/MWh e petrolio in calo: rimbalzo tech in Borsa, giù Stellantis",
-      "summary": "Il prezzo del gas ad Amsterdam tocca i minimi da settembre sostenendo i listini europei; Piazza Affari penalizza l'automotive.",
-      "details": "Il WTI scende sotto i 78 dollari al barile attenuando i timori inflattivi sui mercati occidentali. Stellantis resta invece sui minimi dopo i tagli produttivi in Nord America e l'estensione della cassa integrazione a Mirafiori sulla linea 500.",
-      "keyPoints": [
-        "Gas TTF ad Amsterdam a circa 69,7 €/MWh (minimo da settembre)",
-        "Petrolio WTI sotto 78 $/barile",
-        "Stellantis in calo dopo nuova CIG a Mirafiori"
-      ],
-      "category": "economia",
+      "id": "ucraina-g20-putin",
+      "category": "esteri",
       "isShocking": false,
       "importance": 85,
-      "readTime": "2 min",
-      "source": "Milano Finanza / la Repubblica",
-      "publishedAt": "14 Dic • 17:30",
-      "url": "https://www.milanofinanza.it"
-    },
-    {
-      "id": "excelsior-lavoro-dicembre-2026",
-      "title": "Lavoro, Unioncamere: 353mila assunzioni previste a dicembre (+0,9%)",
-      "summary": "Trainano commercio, turismo e ristorazione, ma tre nuovi contratti su quattro restano a tempo determinato.",
-      "details": "Secondo il bollettino Excelsior realizzato con il Ministero del Lavoro, la domanda delle imprese cresce leggermente rispetto a dicembre 2025 pur restando concentrata su profili stagionali.",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 75,
-      "readTime": "2 min",
-      "source": "Il Sole 24 Ore / Unioncamere",
-      "publishedAt": "14 Dic • 12:15",
-      "url": "https://www.ilsole24ore.com"
-    },
-    {
-      "id": "bankitalia-wallet-digitali-2026",
-      "title": "Bankitalia: i wallet digitali valgono il 30% dell'e-commerce ma solo il 17% nei negozi",
-      "summary": "Apple Pay, Google Pay e PayPal crescono rapidamente online, mentre al POS fisico restano indietro nonostante il boom contactless.",
-      "details": "Considerando esclusivamente le transazioni contactless nei punti vendita fisici, la quota dei portafogli digitali supera comunque il 20% del valore pagato.",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 68,
-      "readTime": "1 min",
-      "source": "Quotidiano.net",
-      "publishedAt": "14 Dic • 11:20",
-      "url": "https://www.quotidiano.net"
-    },
-    {
-      "id": "gemini-live-aggiornamento-2026",
-      "title": "Google aggiorna Gemini Live: oltre 70 lingue e attività in background parallele",
-      "summary": "Partita la distribuzione globale delle nuove funzioni vocali e agentiche per eseguire operazioni in parallelo senza interrompere la conversazione.",
-      "details": "L'aggiornamento consente all'assistente di gestire ricerche e attività in background continuando a dialogare in tempo reale in più di 70 lingue.",
+      "location": {
+        "name": "Mosca, Russia",
+        "lat": 55.7558,
+        "lon": 37.6173
+      },
+      "title": "Putin al G20: 'La guerra in Ucraina non è un'invasione'. Mosca conferma tregue",
+      "summary": "Collegato in video al G20, il leader russo difende l'operazione e critica le sanzioni occidentali. Intanto si profila una tregua per le festività.",
+      "details": "Nel corso del suo intervento in collegamento video con i leader del G20, Vladimir Putin è tornato a definire la situazione in Ucraina respingendo il termine invasione e condannando duramente le sanzioni economiche occidentali. Sul fronte diplomatico, Mosca ha intanto confermato l'intenzione di osservare brevi periodi di cessate il fuoco a dicembre e gennaio.",
       "keyPoints": [
-        "Supporto esteso a oltre 70 lingue",
-        "Esecuzione di attività in background durante la chat vocale"
+        "Dichiarazioni di Putin al G20 contro le sanzioni occidentali.",
+        "Conferma di brevi tregue per il periodo di Natale e Capodanno.",
+        "Appelli internazionali per porre fine immediata ai combattimenti."
       ],
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 84,
       "readTime": "2 min",
-      "source": "Unite.AI",
-      "publishedAt": "14 Dic • 16:00",
-      "url": "https://www.unite.ai"
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 18:30",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "domyn-ey-sovereign-ai-2026",
-      "title": "Sovereign AI in Italia: alleanza strategica tra Domyn ed EY per settori regolamentati",
-      "summary": "Nuova partnership per portare modelli di intelligenza artificiale sotto pieno controllo aziendale in banche, sanità e PA.",
-      "details": "L'iniziativa punta a garantire conformità normativa europea e controllo completo su dati, modelli e infrastruttura di calcolo per le grandi organizzazioni.",
-      "category": "scienza-tech",
+      "id": "israele-inchiesta-7-ottobre",
+      "category": "esteri",
       "isShocking": false,
       "importance": 80,
+      "location": {
+        "name": "Gerusalemme, Israele",
+        "lat": 31.7683,
+        "lon": 35.2137
+      },
+      "title": "Israele, il nuovo gabinetto approva l'inchiesta sugli attacchi del 7 ottobre",
+      "summary": "Per la prima volta lo Stato israeliano aprirà un'indagine formale sulle responsabilità istituzionali e militari che resero possibili i raid di Hamas.",
+      "details": "Il neonato gabinetto di governo israeliano ha dato il via libera ufficiale all'istituzione di una commissione d'inchiesta indipendente. L'obiettivo è fare piena luce sulle carenze e sui fallimenti strutturali delle autorità che non seppero prevenire il sanguinoso attacco guidato da Hamas il 7 ottobre 2023.",
+      "keyPoints": [
+        "Prima inchiesta ufficiale promossa dalle autorità israeliane.",
+        "Focus sui fallimenti dell'intelligence e della sicurezza.",
+        "Forte attesa nell'opinione pubblica per la ricerca di verità e responsabilità."
+      ],
       "readTime": "2 min",
-      "source": "la Repubblica",
-      "publishedAt": "14 Dic • 15:40",
-      "url": "https://www.repubblica.it/tecnologia"
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 17:10",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "chatgpt-salva-uomo-israele-2026",
-      "title": "Gerusalemme, ChatGPT nota messaggi confusi e spinge un 60enne a chiamare i soccorsi",
-      "summary": "Mentre chiedeva aiuto su un problema informatico, il chatbot ha riconosciuto segnali di disorientamento invitandolo al pronto soccorso: era un mini-ictus.",
-      "details": "In ospedale i medici hanno diagnosticato un attacco ischemico transitorio (TIA) preso in tempo grazie all'intervento immediato suggerito dalla chat.",
-      "category": "scienza-tech",
+      "id": "nigeria-conflitto-globale",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 72,
+      "location": {
+        "name": "Abuja, Nigeria",
+        "lat": 9.0765,
+        "lon": 7.3986
+      },
+      "title": "Nigeria secondo Paese al mondo per conflitti mortali dopo l'Ucraina",
+      "summary": "Un nuovo rapporto evidenzia l'escalation di violenza interna in Nigeria, destando forte preoccupazione in vista delle elezioni presidenziali di gennaio.",
+      "details": "La Nigeria si conferma il secondo Paese più pericoloso al mondo per numero di vittime legate a conflitti armati e violenze interne, preceduta solo dall'Ucraina. È quanto emerge da un recente studio geopolitico, che sottolinea come tale insicurezza rischi di compromettere il regolare svolgimento delle elezioni presidenziali previste per gennaio 2027.",
+      "keyPoints": [
+        "Rapporto shock che colloca la Nigeria subito dietro l'Ucraina.",
+        "Timori crescenti per la stabilità democratica ed elettorale.",
+        "Necessità di interventi internazionali per frenare la violenza."
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 16:00",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "sanremo-big-annuncio",
+      "category": "politica",
       "isShocking": false,
       "importance": 78,
+      "title": "Sanremo 2027, svelati i Big: da Ghali e Salmo ai Jalisse",
+      "summary": "Annunciati i nomi dei grandi artisti in gara al prossimo Festival della Canzone Italiana. Tra grandi ritorni e sorprese, spazio anche ai giovani.",
+      "details": "La Rai ha diramato l'elenco ufficiale dei cantanti in gara al Festival di Sanremo. Tra i Big figurano nomi di primo piano della scena musicale italiana come Ghali, Lauro, Salmo, Annalisa e Loredana Bertè, oltre al clamoroso ritorno dei Jalisse. Spazio anche ai giovani talenti emersi dalle selezioni.",
+      "keyPoints": [
+        "Cast di alto livello con i principali protagonisti della musica italiana.",
+        "Il ritorno tanto atteso dei Jalisse sul palco dell'Ariston.",
+        "Inclusione di nuove promesse e giovani artisti."
+      ],
       "readTime": "2 min",
-      "source": "Scienze Notizie",
-      "publishedAt": "14 Dic • 13:10",
-      "url": "https://www.scienzenotizie.it"
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "14 Dic • 15:30",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/12/ghali-lauro-salmo-annalisa-berte-tra-i-big-di-sanremo.-tornano-i-jalisse_95acc344-dcb0-449c-855a-9414631282f3.html"
     },
     {
-      "id": "asi-spazio-subacquea-2026",
-      "title": "ASI: sinergia tra satelliti e tecnologie subacquee per proteggere i cavi nel Mediterraneo",
-      "summary": "L'Agenzia Spaziale Italiana evidenzia il ruolo strategico dell'integrazione tra Space Economy e Blue Economy per le reti critiche.",
-      "details": "Il monitoraggio congiunto dallo spazio fino ai fondali marini diventa centrale per la sicurezza di cavi sottomarini, oleodotti e dorsali dati europee.",
+      "id": "voyager-1-dati-terra",
       "category": "scienza-tech",
       "isShocking": false,
-      "importance": 71,
-      "readTime": "2 min",
-      "source": "Formiche.net",
-      "publishedAt": "14 Dic • 10:50",
-      "url": "https://formiche.net"
-    },
-    {
-      "id": "italia-u17-campione-mondo-2026",
-      "title": "Storico trionfo a Doha: l'Italia Under 17 è campione del mondo",
-      "summary": "Gli azzurrini battono 3-1 la Spagna in finale e conquistano per la prima volta il titolo iridato di categoria.",
-      "details": "Prestazione autoritaria della Nazionale giovanile che chiude il torneo imbattuta superando le furie rosse nella finalissima disputata in Qatar.",
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 89,
-      "readTime": "2 min",
-      "source": "Sky Sport / FIGC",
-      "publishedAt": "14 Dic • 17:45",
-      "url": "https://sport.sky.it/calcio"
-    },
-    {
-      "id": "serie-a-posticipi-juve-atalanta-2026",
-      "title": "Serie A, 15ª giornata: stasera Atalanta-Genoa e Juventus-Monza dopo Lazio-Roma 2-1",
-      "summary": "Alle 18:30 sfida a Bergamo tra Sarri e De Rossi; alle 20:45 allo Stadium Juventus-Monza chiude il turno che ha visto la Lazio volare a 39 punti.",
-      "details": "Dopo il derby vinto 2-1 dalla Lazio sulla Roma e i pareggi Inter-Torino (3-3) e Napoli-Milan (1-1), stasera si completa la 15ª giornata. I bianconeri ritrovano Kenan Yildiz tra i convocati; la 16ª giornata è in programma nel weekend del 19–21 dicembre (tra i big match Lecce–Inter e Milan–Como).",
+      "importance": 88,
+      "title": "La sonda spaziale Voyager 1 torna a comunicare con la Terra",
+      "summary": "Nonostante la distanza record di quasi 26 miliardi di chilometri, lo storico veicolo spaziale della NASA ha ripreso a inviare dati verso il nostro pianeta.",
+      "details": "Un nuovo successo per la storica missione Voyager 1 della NASA: la sonda, situata alla sbalorditiva distanza di un giorno luce (pari a 25,9 miliardi di chilometri dalla Terra), è riuscita a ristabilire il flusso di trasmissione dati, confermando la straordinaria longevità della tecnologia spaziale.",
       "keyPoints": [
-        "Stasera: Atalanta-Genoa (18:30) e Juventus-Monza (20:45)",
-        "Risultati di ieri: Lazio-Roma 2-1, Inter-Torino 3-3, Napoli-Milan 1-1, Parma-Fiorentina 1-0",
-        "Classifica: Lazio 39, Inter 34, Milan 34, Roma 33, Como 32"
+        "Ripresa delle trasmissioni da oltre 25 miliardi di chilometri.",
+        "Nuovo traguardo per la sonda pioniera dello spazio profondo.",
+        "Analisi in corso sui dati ricevuti dai tecnici della NASA."
       ],
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "14 Dic • 14:20",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0.html"
+    },
+    {
+      "id": "spielberg-80-anni",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 75,
+      "title": "Steven Spielberg compie 80 anni: all'orizzonte un nuovo western",
+      "summary": "Il celebre regista festeggia gli ottant'anni tra omaggi internazionali e indiscrezioni sul suo prossimo progetto cinematografico nel genere western.",
+      "details": "Steven Spielberg taglia il traguardo degli ottant'anni consolidando il suo status di leggenda vivente di Hollywood. Mentre in tutto il mondo si susseguono rassegne e retrospettive dedicate ai suoi capolavori, trapelano le prime indiscrezioni sulla sua prossima fatica registica, che segnerà il suo ritorno al genere western.",
+      "keyPoints": [
+        "Celebrazioni globali per gli 80 anni del cineasta americano.",
+        "Progetti futuri orientati verso la realizzazione di un western.",
+        "Impatto storico e culturale del cinema di Spielberg."
+      ],
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "14 Dic • 13:00",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html"
+    },
+    {
+      "id": "telemedicina-italia-privato",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 65,
+      "title": "Telemedicina in Italia: solo il 13,6% dei cittadini la usa nel settore privato",
+      "summary": "Un'indagine evidenzia che il principale freno all'adozione è la mancanza di proposta da parte del medico curante, nonostante l'offerta stia crescendo.",
+      "details": "Nonostante la digitalizzazione della sanità rappresenti una priorità, in Italia appena il 13,6% dei pazienti si affida alla telemedicina nel comparto privato. Secondo quanto emerge da una recente indagine, l'ostacolo principale non è la diffidenza tecnologica dei cittadini, ma la scarsa proposta attiva da parte dei medici di base e delle strutture.",
+      "keyPoints": [
+        "Dato fermo al 13,6% di utilizzo tra i privati.",
+        "Mancanza di proposta medica come principale barriera.",
+        "Potenziale di crescita elevato con l'espansione dei servizi digitali."
+      ],
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "14 Dic • 11:45",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html"
+    },
+    {
+      "id": "stellantis-tagli-produzione",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 82,
+      "title": "Stellantis, stop produttivi in 9 impianti nordamericani e titolo in calo",
+      "summary": "Annunciati tagli alla produzione per il primo trimestre 2027 negli Stati Uniti. Immediate ripercussioni a Piazza Affari per il titolo automobilistico.",
+      "details": "Stellantis ha comunicato lo stop temporaneo delle attività produttive in nove stabilimenti situati nel Nord America per i primi tre mesi del 2027. La notizia ha immediatamente scatenato vendite sul titolo a Piazza Affari, registrando un calo significativo e alimentando le preoccupazioni sulle prospettive industriali del gruppo.",
+      "keyPoints": [
+        "Fermi produttivi in 9 stabilimenti nordamericani nel Q1 2027.",
+        "Reazione negativa dei mercati con calo del titolo in Borsa.",
+        "Riorganizzazione delle strategie commerciali oltreoceano."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "14 Dic • 17:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/stellantis-stop-produttivi-in-9-stabilimenti-nordamericani-nel-primo-trimestre-2027_7845c201-6df3-4eb2-957e-b194a69e840f.html"
+    },
+    {
+      "id": "unicredit-rating-sp",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 79,
+      "title": "S&P alza il rating di UniCredit a 'A', superando la valutazione sovrana italiana",
+      "summary": "L'agenzia di rating premia la solidità dell'istituto di credito con un giudizio stabile a due livelli sopra quello dell'Italia.",
+      "details": "Importante riconoscimento per UniCredit da parte di Standard & Poor's, che ha promosso il rating dell'istituto a 'A' con outlook stabile. La banca si posiziona così due gradini sopra il rating sovrano italiano, beneficiando inoltre del miglioramento della valutazione per le controllate operative in Germania e Austria.",
+      "keyPoints": [
+        "Upgrade del rating a 'A' con outlook stabile.",
+        "Valutazione superiore a quella del debito sovrano italiano.",
+        "Miglioramento anche per le filiali estere del gruppo."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "14 Dic • 17:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html"
+    },
+    {
+      "id": "gas-prezzo-sotto-settanta",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 74,
+      "title": "Il prezzo del gas scende sotto i 70 euro al Megawattora",
+      "summary": "Quotazioni energetiche in ribasso del 6%, toccando i livelli minimi che non si registravano dallo scorso mese di settembre.",
+      "details": "Buone notizie per i mercati energetici europei: il prezzo del gas naturale ha registrato una flessione del 6%, scivolando sotto la soglia psicologica dei 70 euro al Megawattora. Si tratta di un valore minimo che non si vedeva dai primi giorni dello scorso settembre, portando un po' di sollievo alle economie continentali.",
+      "keyPoints": [
+        "Calo del 6% nelle contrattazioni europee.",
+        "Soglia dei 70 euro/MWh violata al ribasso.",
+        "Minimi da settembre per le forniture energetiche."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "14 Dic • 16:20",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html"
+    },
+    {
+      "id": "bce-nuove-banconote-euro",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 70,
+      "title": "BCE, scelto il design 'Fiumi e Uccelli' per le future banconote in euro",
+      "summary": "La Banca Centrale Europea ha sciolto la riserva in base ai sondaggi popolari. Accantonate le proposte italiane dedicate a Leonardo e alla Callas.",
+      "details": "La Banca Centrale Europea ha ufficializzato la scelta grafica per le prossime generazioni di banconote in euro, optando per il tema naturalistico 'Fiumi e Uccelli' emerso dai sondaggi condotti tra i cittadini dell'Unione. La decisione chiude il dibattito che aveva visto l'Italia e la Grecia sostenere senza successo alternative storiche come Leonardo da Vinci e Maria Callas.",
+      "keyPoints": [
+        "Scelta basata sulle preferenze espresse dai cittadini europei.",
+        "Tema naturalistico incentrato su fiumi e uccelli.",
+        "Bocciate le candidature di icone culturali nazionali."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "14 Dic • 15:10",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-design-fiumi-e-uccelli-per-le-banconote-delleuro_84a09043-7f15-40e1-b13a-7f5eacf5d849.html"
+    },
+    {
+      "id": "borsa-milano-chiusura",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 60,
+      "title": "Borsa di Milano cauta: Ftse Mib chiude in marginale rialzo a 49.257 punti",
+      "summary": "Piazza Affari archivia la seduta con un timido +0,04% in linea con l'andamento piatto delle principali piazze finanziarie europee.",
+      "details": "Giornata senza grandi sussulti per la Borsa di Milano, che ha chiuso la seduta con una variazione quasi impercettibile dello 0,04%, portando l'indice principale Ftse Mib a quota 49.257 punti. L'andamento piatto riflette il clima di generale attesa e prudenza sui mercati finanziari di tutta Europa.",
+      "keyPoints": [
+        "Chiusura a 49.257 punti per il Ftse Mib.",
+        "Variazione percentuale minima dello 0,04%.",
+        "Contesto europeo caratterizzato da scambi deboli."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "14 Dic • 17:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-milano-chiude-in-marginale-rialzo-ftse-mib-004_2b7b7bff-1794-49f6-a679-78bca5fe3223.html"
+    },
+    {
+      "id": "windows-vulnerability-security",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 83,
+      "title": "Allarme sicurezza: continuano gli attacchi sulla critica vulnerabilità di Windows",
+      "summary": "Gli strascichi legati alla problematica NemesIIS continuano a tenere in scacco i sistemi informatici globali con exploit persistenti.",
+      "details": "I sistemi di sicurezza informatica segnalano un'ondata persistente di attacchi mirati a sfruttare una delle vulnerabilità più critiche mai scoperte nei sistemi operativi Windows. La minaccia, legata alle conseguenze del caso NemesIIS, continua a mettere a dura prova gli amministratori di rete di tutto il mondo.",
+      "keyPoints": [
+        "Sfruttamento continuo della falla di sicurezza su Windows.",
+        "Necessità di aggiornamenti urgenti per prevenire intrusioni.",
+        "Impatto rilevante sulla stabilità delle infrastrutture IT."
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "14 Dic • 16:40",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+    },
+    {
+      "id": "spacex-starship-flight",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 81,
+      "title": "SpaceX, modifiche per il prossimo volo di Starship: motori spenti un secondo prima",
+      "summary": "La compagnia aerospaziale di Elon Musk affina le procedure di atterraggio del booster per ottimizzare la gestione dei residui di carburante.",
+      "details": "In vista del prossimo test di volo del vettore Starship, SpaceX ha introdotto una modifica tecnica cruciale spegnendo i motori principali con un anticipo di un secondo rispetto alle missioni precedenti. L'intervento mira a perfezionare la fase di recupero e cattura del propulsore mediante la torre di lancio.",
+      "keyPoints": [
+        "Anticipo di un secondo nello spegnimento dei motori principali.",
+        "Ottimizzazione del sistema di atterraggio e recupero del booster.",
+        "Preparativi in corso per il lancio domenicale."
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "14 Dic • 15:00",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+    },
+    {
+      "id": "microsoft-azure-outage",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 77,
+      "title": "Microsoft, nuovo blackout per il cloud Azure dopo l'allerta 'Code Red'",
+      "summary": "Un'interruzione durata undici ore ha colpito i servizi cloud di Microsoft a causa di problemi di autorizzazione e gestione dei tool interni.",
+      "details": "A un mese dalla dichiarazione di emergenza interna 'Code Red', Microsoft registra un nuovo importante disservizio sulla piattaforma cloud Azure. Un blocco dei sistemi di autorizzazione e dei tool di gestione ha causato ritardi critici nelle procedure di recupero automatizzato, lasciando molti utenti senza accesso ai servizi per undici ore.",
+      "keyPoints": [
+        "Blackout di undici ore sui servizi cloud Azure.",
+        "Problemi legati a permessi e strumenti di gestione interna.",
+        "Ripercussioni sulla fiducia aziendale dopo le recenti emergenze."
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "14 Dic • 13:50",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+    },
+    {
+      "id": "juventus-monza-serie-a",
       "category": "sport",
       "subCategory": "calcio",
       "isShocking": false,
       "importance": 84,
+      "title": "Impresa del Monza allo Stadium: Juventus battuta 2-1 e fischi dei tifosi",
+      "summary": "I bianconeri passano in vantaggio con Woltemade ma subiscono la rimonta brianzola nel finale. Atalanta travolgente a Genova (3-0).",
+      "details": "Clamoroso tonfo casalingo per la Juventus, sconfitta per 1-2 dal Monza all'Allianz Stadium al termine di una gara decisa nel finale. Nonostante il vantaggio iniziale firmato da Woltemade, la squadra di casa si è fatta superare, scatenando la contestazione del pubblico. Negli altri incontri di Serie A, l'Atalanta di Sarri ha superato nettamente il Genoa con un rotondo 3-0.",
+      "keyPoints": [
+        "Vittoria storica del Monza in casa della Juventus per 2-1.",
+        "Gol di Woltemade inutile per i bianconeri, contestati a fine match.",
+        "Atalanta in grande spolvero con il successo esterno sul Genoa."
+      ],
       "readTime": "2 min",
-      "source": "Sky Sport / Serie A",
-      "publishedAt": "14 Dic • 16:30",
-      "url": "https://sport.sky.it/calcio/serie-a"
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "14 Dic • 21:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html"
     },
     {
-      "id": "champions-league-2026-27-stato",
-      "title": "Champions League 2026/27: Real Madrid, Barcellona e PSG guidano la classifica verso gennaio",
-      "summary": "Dopo le prime 6 giornate della League Phase a 36 squadre, Mbappé comanda i marcatori con 8 gol. Ultime due gare decisive a fine gennaio 2027.",
-      "details": "Il nuovo formato a girone unico riprenderà a fine gennaio 2027 con la 7ª e 8ª giornata: le prime 8 voleranno direttamente agli ottavi di finale, mentre le squadre dal 9° al 24° posto si giocheranno i playoff a febbraio 2027.",
+      "id": "torino-belghali-infortunio",
       "category": "sport",
       "subCategory": "calcio",
       "isShocking": false,
-      "importance": 77,
+      "importance": 63,
+      "title": "Torino, tegola Belghali: operato alla spalla, starà fermo due mesi",
+      "summary": "Intervento chirurgico perfettamente riuscito per l'esterno algerino dei granata. Salterà gli impegni cruciali invernali, compreso il derby.",
+      "details": "Il Torino perde per circa due mesi Belghali a causa di un infortunio alla spalla che ha reso necessario un intervento chirurgico. L'esterno algerino dovrà osservare un periodo di riabilitazione e stop forzato, saltando così le prossime sfide di campionato e il tanto atteso derby della Mole fissato per febbraio.",
+      "keyPoints": [
+        "Intervento chirurgico alla spalla perfettamente riuscito.",
+        "Tempi di recupero stimati in circa due mesi.",
+        "Assenza pesante per il tecnico del Torino in vista degli scontri diretti."
+      ],
       "readTime": "2 min",
-      "source": "UEFA / Sky Sport",
-      "publishedAt": "14 Dic • 14:00",
-      "url": "https://www.uefa.com"
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "14 Dic • 19:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/torino-belghali-operato-alla-spalla-circa-due-mesi-di-stop_8bc9e1a1-2812-4850-88be-9d59655d7dae.html"
     },
     {
-      "id": "atp-ranking-sinner-zverev-2026",
-      "title": "Ranking ATP: Zverev resta n.1 con 10.350 punti, Sinner operato punta alla primavera 2027",
-      "summary": "Classifica stabile nella pausa di fine stagione: Alcaraz è 3° e l'Italia mantiene sette giocatori nella Top 100. Sinner verso il rientro su terra.",
-      "details": "Dopo l'intervento al ginocchio destro per risolvere l'infiammazione tendinea, il recupero di Sinner richiederà circa tre mesi: probabile forfait agli Australian Open (17–31 gennaio) con rientro mirato per i Masters 1000 primaverili.",
-      "category": "sport",
-      "subCategory": "tennis",
-      "isShocking": false,
-      "importance": 78,
-      "readTime": "2 min",
-      "source": "Sky Sport / DAZN",
-      "publishedAt": "14 Dic • 12:10",
-      "url": "https://www.atptour.com"
-    },
-    {
-      "id": "sport-generale-nuoto-pechino-2026",
-      "title": "Nuoto, Mondiali in vasca corta a Pechino: Italia protagonista con Curtis, Ceccon e Razzetti",
-      "summary": "Bilancio positivo per la spedizione azzurra ai Campionati Mondiali 25m al Water Cube tra podi individuali e staffette competitive.",
-      "details": "I 26 azzurri convocati a Pechino hanno confermato l'ottimo stato di salute del nuoto italiano in vasca corta grazie alle prove di Sara Curtis, Thomas Ceccon e Alberto Razzetti.",
+      "id": "eurolega-basket-israele",
       "category": "sport",
       "subCategory": "generale",
       "isShocking": false,
-      "importance": 72,
-      "readTime": "1 min",
-      "source": "FIN / OA Sport",
-      "publishedAt": "14 Dic • 09:45",
-      "url": "https://www.federnuoto.it"
+      "importance": 68,
+      "title": "Basket, l'Eurolega punta al ritorno delle partite in Israele da metà gennaio",
+      "summary": "La competizione continentale valuta il ripristino dei match sul territorio israeliano e ufficializza l'ampliamento a 24 squadre.",
+      "details": "L'Eurolega di pallacanestro pianifica il ritorno delle sfide in Israele a partire da metà gennaio 2027, subordinatamente alle condizioni di sicurezza. L'assemblea ha inoltre confermato l'importante espansione del torneo a 24 squadre, introducendo novità regolamentari anche per quanto riguarda la formula dei play-in.",
+      "keyPoints": [
+        "Ipotesi di rientro in Israele per le gare di Eurolega a gennaio.",
+        "Ampliamento ufficiale del campionato a 24 squadre.",
+        "Modifiche alla formula di qualificazione dei play-in."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "14 Dic • 18:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/14/leurolega-punta-a-tornare-a-giocare-in-israele-do-meta-gennaio-2027_1de929cf-f843-472e-8b1e-beb6d7360117.html"
+    },
+    {
+      "id": "pentathlon-federazione-successi",
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 55,
+      "title": "Pentathlon moderno, la Federazione celebra i trionfi della stagione 2026",
+      "summary": "Il presidente della Fipm Vescio traccia un bilancio estremamente positivo e fissa la rotta verso i prossimi traguardi a cinque cerchi.",
+      "details": "Nel corso della cerimonia celebrativa 'Le stelle del pentathlon', la federazione italiana ha ripercorso i successi ottenuti nel corso del 2026. Il presidente della Fipm, Vescio, ha espresso grande soddisfazione per i risultati conseguiti dagli atleti, ribadendo che il focus principale rimane la preparazione mirata in ottica olimpica.",
+      "keyPoints": [
+        "Bilancio di fine anno celebrato dalla Fipm.",
+        "Riconoscimenti agli atleti protagonisti dei podi internazionali.",
+        "Pianificazione strategica rivolta ai prossimi appuntamenti olimpici."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "14 Dic • 16:50",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/le-stelle-del-pentathlon-la-federazione-celebra-i-successi-2026_68e661f1-2bd3-485b-9f24-f0aaa1e8b69c.html"
     }
   ]
 }
