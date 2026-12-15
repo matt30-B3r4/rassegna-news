@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T02:22:40.789488+01:00",
-  "editionLabel": "Aggiornato 15/12/2026 • 02:22",
+  "updatedAt": "2026-12-15T04:12:00.565901+01:00",
+  "editionLabel": "Aggiornato 15/12/2026 • 04:12",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -272,359 +272,355 @@
   "articles": [
     {
       "id": "china-earthquake-gansu",
-      "title": "Terremoto in Cina: 61 vittime accertate e soccorritori in corsa contro il gelo",
-      "summary": "Dozine di persone risultano ancora intrappolate tra le macerie dopo che una forte scossa ha devastato la provincia del Gansu.",
-      "details": "Un violento terremoto ha colpito la regione cinese del Gansu, provocando il crollo di numerosi edifici residenziali in condizioni climatiche proibitive. I soccorritori stanno scavando senza sosta nel gelo alla ricerca di sopravvissuti, mentre il bilancio delle vittime sale drammaticamente a 61 deceduti. Le autorità locali temono che il numero dei dispersi possa aggravarsi ulteriormente nelle prossime ore.",
+      "category": "esteri",
+      "isShocking": true,
+      "importance": 98,
+      "location": {
+        "name": "Gansu, Cina",
+        "lat": 35.4,
+        "lon": 103.8
+      },
+      "title": "Terremoto in Cina: almeno 61 vittime e decine di dispersi al gelo",
+      "summary": "Una violenta scossa ha colpito la regione del Gansu provocando il crollo di edifici in condizioni climatiche proibitive.",
+      "details": "I soccorritori sono impegnati in una corsa contro il tempo per cercare eventuali sopravvissuti intrappolati sotto le macerie. Il freddo intenso rende le operazioni di salvataggio particolarmente difficili nella provincia cinese.",
       "keyPoints": [
-        "Oltre 60 vittime confermate dal primo bilancio ufficiale",
-        "Temperature rigide e gelo ostacolano le operazioni di soccorso",
-        "Crollati decine di edifici residenziali nella provincia di Gansu"
+        "Bilancio provvisorio di 61 vittime accertate.",
+        "Condizioni meteorologiche di gelo estremo che ostacolano i soccorsi.",
+        "Crolli diffusi di case e infrastrutture nella regione."
       ],
       "readTime": "2 min",
       "source": "BBC News",
       "publishedAt": "14 Dic • 21:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "stellantis-stop-produttivi-nordamerica",
+      "category": "economia",
       "isShocking": true,
       "importance": 95,
-      "location": {
-        "name": "Gansu, Cina",
-        "lat": 36.0611,
-        "lon": 103.8343
-      }
-    },
-    {
-      "id": "india-coal-mine-explosion",
-      "title": "Esplosione in una miniera di carbone in India: oltre 50 lavoratori intrappolati",
-      "summary": "Drammatico incidente in una miniera del West Bengal. Scatta la corsa contro il tempo per salvare i minatori dispersi nel sottosuolo.",
-      "details": "Una violenta esplosione sotterranea ha scosso una miniera di carbone situata nello stato del West Bengal, in India. Più di cinquanta lavoratori sono rimasti bloccati sottoterra e si teme per la loro incolumità. Le squadre di emergenza sono mobilitate per immettere ossigeno e aprire varchi di sicurezza nella galleria.",
+      "title": "Stellantis taglia la produzione: stop in 9 stabilimenti nel primo trimestre 2027",
+      "summary": "Il gruppo automotive annuncia lo stop produttivo in nove impianti nordamericani, trascinando in basso il titolo a Piazza Affari.",
+      "details": "La decisione strategica ha avuto un impatto immediato sui mercati finanziari, con il titolo che ha registrato una flessione del 6% in borsa. La riorganizzazione punta a gestire le scadenze e la domanda nell'area nordamericana.",
       "keyPoints": [
-        "Oltre 50 lavoratori bloccati nel sottosuolo dopo l'esplosione",
-        "Impianto situato nello stato indiano del West Bengal",
-        "Complessa operazione di salvataggio in corso"
+        "Coinvolti nove impianti produttivi nel Nord America.",
+        "Stop previsto per i primi tre mesi del 2027.",
+        "Titolo in calo del 6% a seguito dell'annuncio."
       ],
       "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "14 Dic • 20:30",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": true,
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 19:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/stellantis-stop-produttivi-in-9-stabilimenti-nordamericani-nel-primo-trimestre-2027_7845c201-6df3-4eb2-957e-b194a69e840f.html"
+    },
+    {
+      "id": "voyager-1-torna-a-inviare-dati",
+      "category": "scienza-tech",
+      "isShocking": false,
       "importance": 90,
-      "location": {
-        "name": "West Bengal, India",
-        "lat": 22.9868,
-        "lon": 87.855
-      }
-    },
-    {
-      "id": "putin-g20-ukraine",
-      "title": "Putin al G20: 'La guerra in Ucraina non è un'invasione'. Kiev conferma i cessate il fuoco",
-      "summary": "Intervento in video collegamento del leader russo al G20, che attacca le sanzioni occidentali. Mosca annuncia tregue festive.",
-      "details": "Durante il vertice del G20, Vladimir Putin ha ribassato i toni definendo l'azione militare russa non un'invasione e criticando aspramente le sanzioni imposte dall'Occidente. Nel frattempo, Mosca ha confermato l'implementazione di brevi tregue per il periodo di Natale e Capodanno, offrendo una temporanea tregua di sei giorni al fronte ucraino.",
+      "title": "La storica sonda Voyager 1 torna a comunicare con la Terra",
+      "summary": "Ripresa la trasmissione dei dati dalla sonda a una distanza record di quasi 26 miliardi di chilometri.",
+      "details": "Un nuovo traguardo per l'esplorazione spaziale: la sonda della NASA, situata a un giorno luce di distanza dal nostro pianeta, ha ristabilito il flusso di informazioni tecniche verso il centro di controllo terrestre.",
       "keyPoints": [
-        "Putin interviene al G20 difendendo la linea di Mosca",
-        "Confermate tregue limitate per le festività natalizie",
-        "Appelli internazionali per la fine immediata dei combattimenti"
+        "Distanza attuale pari a 25,9 miliardi di chilometri.",
+        "Ripristino completo della ricezione dei dati di telemetria."
       ],
       "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "14 Dic • 19:15",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 15:45",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0.html"
+    },
+    {
+      "id": "serie-a-juventus-monza",
+      "category": "sport",
+      "subCategory": "calcio",
       "isShocking": false,
       "importance": 85,
-      "location": {
-        "name": "Mosca, Russia",
-        "lat": 55.7558,
-        "lon": 37.6173
-      }
+      "title": "Serie A, clamoroso allo Stadium: la Juventus cede al Monza per 1-2",
+      "summary": "I bianconeri passano in vantaggio con Woltemade ma subiscono la rimonta ospite tra i fischi del pubblico.",
+      "details": "Serata negativa per la formazione di Spalletti, incapace di gestire il vantaggio iniziale. Il Monza ne approfitta e conquista una vittoria storica in trasferta, mentre l'Atalanta cala il tris contro il Genoa.",
+      "keyPoints": [
+        "Juventus in vantaggio con Woltemade e poi rimontata.",
+        "Monza corsaro allo Stadium con il punteggio di 1-2.",
+        "Fischi dei tifosi di casa al triplice fischio."
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 23:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html"
     },
     {
-      "id": "israel-cabinet-inquiry-7-october",
-      "title": "Israele: il nuovo Gabinetto approva l'inchiesta sugli attacchi del 7 ottobre 2023",
-      "summary": "Per la prima volta lo Stato ebraico investigherà ufficialmente sulle falle istituzionali e di sicurezza che permisero l'incursione di Hamas.",
-      "details": "Il governo israeliano ha dato il via libera formale alla creazione di una commissione d'inchiesta indipendente per esaminare le responsabilità e le negligenze che hanno reso possibile il devastante attacco guidato da Hamas il 7 ottobre 2023. Si tratta di una svolta storica per fare luce sui fallimenti dell'intelligence e della catena di comando militare.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "14 Dic • 18:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "id": "putin-g20-ukraine-war",
       "category": "esteri",
       "isShocking": false,
       "importance": 88,
       "location": {
-        "name": "Gerusalemme, Israele",
-        "lat": 31.7683,
-        "lon": 35.2137
-      }
-    },
-    {
-      "id": "nigeria-conflict-report",
-      "title": "Rapporto internazionale: la Nigeria è il secondo Paese al mondo per conflittualità dopo l'Ucraina",
-      "summary": "Cresce l'allarme per l'escalation di violenze interne in vista delle elezioni presidenziali previste per gennaio 2027.",
-      "details": "Un nuovo studio geopolitico posiziona la Nigeria subito dopo l'Ucraina nella triste classifica delle nazioni con i conflitti interni più letali. La situazione di grave instabilità sta alimentando forti preoccupazioni nella comunità internazionale in vista della delicata scadenza elettorale per la presidenza fissata per il prossimo gennaio.",
+        "name": "Mosca, Russia",
+        "lat": 55.75,
+        "lon": 37.61
+      },
+      "title": "G20, Putin interviene in videoconferenza: 'Non è un'invasione'",
+      "summary": "Il leader russo difende le azioni militari in Ucraina e critica duramente le sanzioni economiche occidentali.",
+      "details": "Nel corso del vertice internazionale, Vladimir Putin ha respinto le definizioni occidentali sul conflitto e ha attaccato le misure restrittive imposte alla Russia, mentre continuano gli appelli globali per la fine delle ostilità.",
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "14 Dic • 17:45",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
+      "publishedAt": "14 Dic • 18:20",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "bce-banconote-fiumi-e-uccelli",
+      "category": "economia",
       "isShocking": false,
       "importance": 80,
-      "location": {
-        "name": "Abuja, Nigeria",
-        "lat": 9.0765,
-        "lon": 7.3986
-      }
+      "title": "BCE, scelto il nuovo design per le future banconote in euro",
+      "summary": "Il tema vincente basato su 'fiumi e uccelli' è stato scelto in base ai sondaggi condotti tra i cittadini europei.",
+      "details": "La Banca Centrale Europea ha ufficializzato l'orientamento grafico per il futuro restyling della moneta unica. La decisione supera le opzioni nazionali proposte da Italia e Grecia, che puntavano su figure storiche e artistiche.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 14:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-design-fiumi-e-uccelli-per-le-nuove-banconote-delleuro_84a09043-7f15-40e1-b13a-7f5eacf5d849.html"
     },
     {
-      "id": "serbia-explosion-rumours",
-      "title": "Esplosione in Serbia: mistero e speculazioni sulle cause del disastro a Prva Iskra",
-      "summary": "Tra errore umano, guasti meccanici e sospetti di sabotaggio, l'opinione pubblica cerca risposte sulla tragedia industriale.",
-      "details": "A distanza di giorni dalla drammatica esplosione nello stabilimento serbo di Prva Iskra, l'assenza di comunicazioni ufficiali definitive alimenta un vortice di voci e congetture. Gli investigatori vagliano ogni ipotesi, dal fattore accidentale al potenziale sabotaggio, rendendo l'episodio un simbolo della vulnerabilità industriale locale.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "14 Dic • 16:20",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "id": "israel-cabinet-inquiry-7-october",
       "category": "esteri",
       "isShocking": false,
-      "importance": 72,
+      "importance": 87,
       "location": {
-        "name": "Belgrado, Serbia",
-        "lat": 44.7866,
-        "lon": 20.4489
-      }
-    },
-    {
-      "id": "warren-buffett-will",
-      "title": "L'ultimo lascito di Warren Buffett: milioni ai fedeli collaboratori e benefici ridotti agli eredi",
-      "summary": "Il leggendario filantropo destina 100 milioni alla moglie e 20 milioni a ciascuno dei figli, premiando anche il personale storico.",
-      "details": "Il celebre investitore e filantropo Warren Buffett ha definito la distribuzione del proprio patrimonio, destinando quote importanti ma inferiori all'1% della sua immensa ricchezza ai familiari più stretti, inclusi 100 milioni alla moglie e 20 milioni a ciascun figlio. Una parte significativa è stata riservata ai dipendenti che lo hanno affiancato per decenni.",
+        "name": "Gerusalemme, Israele",
+        "lat": 31.76,
+        "lon": 35.21
+      },
+      "title": "Israele, il nuovo gabinetto approva l'inchiesta sugli attacchi del 7 ottobre",
+      "summary": "Per la prima volta le autorità aprono un'indagine formale sulle falle di sicurezza che permisero l'incursione di Hamas.",
+      "details": "Il governo israeliano ha dato il via libera all'esame approfondito delle responsabilità istituzionali e militari legate agli eventi del 2023, rispondendo alle forti richieste di trasparenza dell'opinione pubblica.",
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "14 Dic • 15:10",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
+      "publishedAt": "14 Dic • 17:10",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "unicredit-sp-rating-a",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 82,
+      "title": "S&P alza il rating di UniCredit a 'A', due gradini sopra il debito italiano",
+      "summary": "L'agenzia internazionale migliora la valutazione dell'istituto di credito con outlook stabile.",
+      "details": "Il riconoscimento premia la solidità finanziaria della banca e si estende positivamente anche alle controllate estere operanti in Germania e Austria, confermando la bontà delle strategie patrimoniali adottate.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 16:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html"
+    },
+    {
+      "id": "sanremo-big-annunciati",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 78,
+      "title": "Festival di Sanremo, svelati i Big in gara: tornano i Jalisse",
+      "summary": "Annunciati i nomi dei partecipanti alla kermesse: da Ghali ad Annalisa, passando per la storica reunion del duo.",
+      "details": "Grande attesa per la prossima edizione del Festival della Canzone Italiana. Tra i protagonisti figurano artisti di primo piano della scena pop e rap, oltre al tanto discusso ritorno dei Jalisse sul palco dell'Ariston.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "12 Dic • 12:00",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/12/ghali-lauro-salmo-annalisa-berte-tra-i-big-di-sanremo.-tornano-i-jalisse_95acc344-dcb0-449c-855a-9414631282f3.html"
+    },
+    {
+      "id": "gas-prezzo-sotto-settanta-euro",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 76,
+      "title": "Il prezzo del gas scivola sotto i 70 euro al Megawattora",
+      "summary": "Le quotazioni registrano un calo del 6%, toccando i livelli minimi dallo scorso mese di settembre.",
+      "details": "Una boccata d'ossigeno per i mercati energetici europei e per le tasche dei consumatori. La flessione riflette la stabilità delle forniture e l'andamento favorevole degli stoccaggi continentali.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 13:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html"
+    },
+    {
+      "id": "steven-spielberg-ottantesimo",
+      "category": "cronaca",
       "isShocking": false,
       "importance": 75,
+      "title": "Steven Spielberg compie 80 anni: all'orizzonte un nuovo western",
+      "summary": "Il celebre regista festeggia il compleanno tra retrospettive internazionali e nuovi progetti cinematografici.",
+      "details": "Icona indiscussa di Hollywood e autore di capolavori senza tempo, Spielberg continua a guardare al futuro della settima arte, confermando l'impegno su un imminente film di genere western.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 10:00",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html"
+    },
+    {
+      "id": "russia-ceasefire-ukraine",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 83,
+      "location": {
+        "name": "Kiev, Ucraina",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "title": "Mosca annuncia cessate il fuoco in Ucraina per le festività",
+      "summary": "Previsti giorni di tregua a cavallo tra dicembre e gennaio, garantendo una breve tregua al fronte.",
+      "details": "L'accordo temporaneo, se rispettato da entrambe le fazioni, offrirà una pausa di pochi giorni alle popolazioni coinvolte nel conflitto armato durante le celebrazioni natalizie e di fine anno.",
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 11:30",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "india-coal-mine-explosion",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 79,
+      "location": {
+        "name": "Calcutta, India",
+        "lat": 22.57,
+        "lon": 88.36
+      },
+      "title": "India, esplosione in una miniera di carbone: decine di dispersi",
+      "summary": "Oltre 50 lavoratori risultano intrappolati nel sottosuolo nel Bengala Occidentale dopo un grave incidente.",
+      "details": "Le squadre di emergenza sono impegnate in difficili operazioni di soccorso sotterraneo. Si teme per la vita dei minatori bloccati a seguito della detonazione avvenuta nella struttura mineraria.",
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 09:15",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "eurolega-rientro-israele",
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 70,
+      "title": "Basket, l'Eurolega punta al ritorno delle partite in Israele a gennaio",
+      "summary": "La competizione continentale delibera l'espansione a 24 squadre e pianifica il calendario per il nuovo anno.",
+      "details": "Il board della massima competizione cestistica europea ha approvato importanti novità regolamentari, inclusa la nuova formula per i play-in e la ripresa degli incontri in territorio israeliano a partire da metà gennaio.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 16:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/14/leurolega-punta-a-tornare-a-giocare-in-israele-dopo-meta-gennaio-2027_1de929cf-f843-472e-8b1e-beb6d7360117.html"
+    },
+    {
+      "id": "tokyo-borsa-apertura-ribasso",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 68,
+      "title": "Borsa di Tokyo in calo dello 0,61% in avvio di settimana",
+      "summary": "Il comparto tecnologico frena in attesa dei prossimi dati macroeconomici statunitensi sull'inflazione.",
+      "details": "Gli investitori asiatici mantengono un profilo prudente, seguendo con attenzione le indicazioni in arrivo dagli Stati Uniti che potrebbero condizionare le prossime mosse delle banche centrali globali.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 03:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html"
+    },
+    {
+      "id": "hotel-splendido-portofino-primato",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 65,
+      "title": "Il Telegraph incorona 'Lo Splendido' di Portofino miglior hotel al mondo",
+      "summary": "Prestigioso riconoscimento internazionale per la struttura ligure, simbolo di eccellenza nell'ospitalità.",
+      "details": "La rinomata rivista britannica ha premiato l'albergo italiano per la sua unicità, il servizio impeccabile e la magnifica vista sul golfo, confermando l'appeal turistico della riviera ligure nel mondo.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "12 Dic • 14:30",
+      "url": "https://www.ansa.it/canale_viaggi/regione/liguria/2026/12/12/il-telegraph-incorona-lo-splendido-di-portofino-miglior-hotel-al-mondo_c169a8ee-9286-4c35-a435-f3b299a7bbcc.html"
+    },
+    {
+      "id": "telemedicina-italia-indagine",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 67,
+      "title": "Telemedicina in Italia: solo il 13,6% dei cittadini la usa nel privato",
+      "summary": "Un'indagine evidenzia come la principale barriera all'adozione sia la mancata proposta da parte del medico.",
+      "details": "Nonostante l'aumento dell'offerta digitale nelle strutture sanitarie del Paese, l'utilizzo effettivo da parte dei pazienti rimane limitato, evidenziando la necessità di una maggiore digitalizzazione del rapporto medico-paziente.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "13 Dic • 11:00",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html"
+    },
+    {
+      "id": "warren-buffett-eredita-dipendenti",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 74,
       "location": {
         "name": "Omaha, Stati Uniti",
-        "lat": 41.2565,
-        "lon": -95.9345
-      }
+        "lat": 41.25,
+        "lon": -95.93
+      },
+      "title": "Warren Buffett lascia milioni di dollari ai suoi dipendenti storici",
+      "summary": "Il celebre filantropo americano destina quote consistenti ai collaboratori di lunga data nel suo testamento.",
+      "details": "La notizia svela i dettagli della generosa pianificazione patrimoniale del magnate, che riserva somme importanti ai dipendenti fedeli, destinando ai familiari una frazione minoritaria del proprio patrimonio complessivo.",
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 12:45",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "stellantis-stops-north-america",
-      "title": "Stellantis: stop produttivo in 9 stabilimenti nordamericani e titolo in calo in Borsa",
-      "summary": "Piazza Affari penalizza il titolo dopo il taglio della produzione previsto per il primo trimestre del 2027.",
-      "details": "Pesanti contraccolpi a Piazza Affari per Stellantis, che ha registrato un calo del 6% in seguito all'annuncio di interruzioni produttive in nove impianti del Nord America programmate per l'inizio del 2027. La decisione riflette le difficoltà del mercato e la necessità di riallineare le scorte rispetto alla domanda effettiva.",
-      "keyPoints": [
-        "Stop produttivi in nove fabbriche nordamericane nel Q1 2027",
-        "Il titolo azionario cede circa il 6% a Piazza Affari",
-        "Comparto auto in difficoltà anche per il calo di Ferrari"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "14 Dic • 17:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/stellantis-stop-produttivi-in-9-stabilimenti-nordamericani-nel-primo-trimestre-2027_7845c201-6df3-4eb2-957e-b194a69e840f.html",
-      "category": "economia",
+      "id": "ponte-tiberio-rimini-restauro",
+      "category": "cronaca",
       "isShocking": false,
-      "importance": 85
-    },
-    {
-      "id": "unicredit-rating-sp",
-      "title": "S&P alza il rating di UniCredit a 'A', posizionandosi due livelli sopra quello dell'Italia",
-      "summary": "L'agenzia di rating premia la solidità dell'istituto di credito con outlook stabile e migliora anche le controllate estere.",
-      "details": "Importante promozione per UniCredit da parte di Standard & Poor's, che ha elevato il giudizio sul merito di credito a 'A', collocandolo due gradini sopra il rating sovrano italiano. L'agenzia ha confermato un outlook stabile e ha esteso i miglioramenti di giudizio anche alle principali controllate attive in Germania e Austria.",
+      "importance": 60,
+      "title": "Rimini, completato il restauro del Ponte di Tiberio con nuove luci artistiche",
+      "summary": "Il sindaco celebra la restituzione dell'antico monumento romano alla cittadinanza in una nuova veste visiva.",
+      "details": "L'intervento di valorizzazione architettonica ha esaltato i dettagli storici del ponte millenario, offrendo a residenti e turisti uno scenario suggestivo grazie a un impianto di illuminazione all'avanguardia.",
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "14 Dic • 16:40",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 82
-    },
-    {
-      "id": "gas-price-drop",
-      "title": "Crollo del gas naturale: le quotazioni scendono sotto i 70 euro al Megawattora",
-      "summary": "Il prezzo del metano registra un calo del 6%, toccando i livelli minimi che non si vedevano dallo scorso mese di settembre.",
-      "details": "Boccata d'ossigeno per i mercati energetici europei: il prezzo del gas naturale ha ceduto il 6% portandosi al di sotto della soglia psicologica dei 70 euro al Megawattora. Si tratta della prima volta dal mese di settembre che le quotazioni fanno registrare una flessione così marcata, allentando le pressioni su bollette e inflazione.",
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "14 Dic • 15:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 80
-    },
-    {
-      "id": "bce-euro-design",
-      "title": "La BCE ha deciso: 'fiumi e uccelli' saranno i temi visivi delle future banconote in euro",
-      "summary": "Scelto il concept definitivo in base ai sondaggi tra i cittadini europei, accantonando le proposte italiane su Leonardo e la Callas.",
-      "details": "La Banca Centrale Europea ha ufficializzato il tema grafico che caratterizzerà le prossime generazioni di banconote in euro, orientandosi sui motivi legati a 'fiumi e uccelli' a seguito delle preferenze espresse nei sondaggi popolari continentali. L'orientamento della BCE prevale così sulle opzioni avanzate da Italia e Grecia, che puntavano rispettivamente su Leonardo da Vinci e Maria Callas.",
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "14 Dic • 14:20",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-design-fiumi-e-uccelli-per-le-banconote-delleuro_84a09043-7f15-40e1-b13a-7f5eacf5d849.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 74
-    },
-    {
-      "id": "borsa-tokyo-apertura",
-      "title": "Borsa di Tokyo: avvio di seduta in ribasso dello 0,61% per il comparto tecnologico",
-      "summary": "Pesa la debolezza dei titoli tech asiatici in attesa dei prossimi dati macroeconomici sull'inflazione statunitense.",
-      "details": "La Borsa di Tokyo ha aperto la seduta mattutina in territorio negativo, segnando una flessione dello 0,61%. A trainare al ribasso il listino giapponese è stato soprattutto il settore tecnologico, condizionato dalla cautela degli investitori in vista della pubblicazione dei dati cruciali sull'andamento dell'inflazione negli Stati Uniti.",
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "15 Dic • 02:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 68
-    },
-    {
-      "id": "sanremo-big-announcement",
-      "title": "Festival di Sanremo, svelato il cast dei Big: tornano i Jalisse insieme a Ghali, Salmo e Annalisa",
-      "summary": "Annunciati i nomi dei grandi artisti in gara all'Ariston. Spazio anche ai giovani vincitori delle selezioni dedicate.",
-      "details": "Il panorama musicale italiano è in fermento dopo la diffusione della lista ufficiale dei cantanti Big che calcheranno il palco del Festival di Sanremo. Tra i ritorni più attesi spiccano i Jalisse, affiancati da nomi di primo piano come Ghali, Achille Lauro, Salmo, Annalisa e Loredana Bertè, oltre ai giovani talenti emergenti selezionati per la kermesse.",
-      "keyPoints": [
-        "Confermati i Big in gara per la prossima edizione di Sanremo",
-        "Il ritorno storico dei Jalisse sul palco dell'Ariston",
-        "Presenti artisti di punta della scena pop e rap italiana"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "12 Dic • 15:30",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/12/ghali-lauro-salmo-annalisa-berte-tra-i-big-di-sanremo.-tornano-i-jalisse_95acc344-dcb0-449c-855a-9414631282f3.html",
-      "category": "politica",
-      "isShocking": false,
-      "importance": 86
-    },
-    {
-      "id": "voyager-1-data-earth",
-      "title": "La sonda spaziale Voyager 1 torna a trasmettere dati scientifici verso la Terra",
-      "summary": "Il leggendario veicolo della NASA ha ripreso le comunicazioni da una distanza record di ben 25,9 miliardi di chilometri.",
-      "details": "Un nuovo successo ingegneristico per la storica missione Voyager 1: la sonda della NASA, situata alla sbalorditiva distanza di un giorno luce dalla Terra (pari a 25,9 miliardi di chilometri), è riuscita a riprendere l'invio regolare di flussi di dati scientifici. Gli ingegneri spaziali continuano a monitorare i sistemi di bordo per prolungare la vita operativa del dispositivo.",
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "14 Dic • 12:00",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0.html",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 83
-    },
-    {
-      "id": "spacex-starship-flight",
-      "title": "SpaceX fissa il prossimo volo di Starship con modifiche millimetriche al rientro del booster",
-      "summary": "Elon Musk e il team tecnico introducono variazioni nella procedura di spegnimento dei motori per ottimizzare il recupero.",
-      "details": "Tutto pronto per il nuovo test di volo del gigantesco sistema Starship di SpaceX. L'azienda aeroportuale ha annunciato l'intenzione di spegnere i motori principali con un secondo di anticipo rispetto al protocollo precedente, allo scopo di gestire con maggiore precisione i residui di propellente e perfezionare la cattura al volo del booster.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "14 Dic • 11:15",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 81
-    },
-    {
-      "id": "microsoft-azure-outage",
-      "title": "Nuovo blackout per i servizi cloud Microsoft: pesanti disagi e rallentamenti di undici ore",
-      "summary": "Problemi di permessi e configurazione degli strumenti interni causano ritardi nei sistemi di recupero automatizzato di Azure.",
-      "details": "A circa un mese dall'allerta generale dichiarata dai vertici aziendali, Microsoft deve fare i conti con un nuovo e prolungato disservizio sulla piattaforma cloud Azure. Un'interruzione durata ben undici ore, originata da problemi di permessi e gestione degli strumenti di supporto, ha evidenziato ancora una volta le vulnerabilità dell'infrastruttura informatica globale.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "14 Dic • 10:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 78
-    },
-    {
-      "id": "windows-critical-vulnerability",
-      "title": "Vulnerabilità critica nei sistemi Windows: continuano gli attacchi mirati su vasta scala",
-      "summary": "Le scorie informatiche legate al caso NemesIIS mantengono alta l'allerta tra gli esperti di sicurezza di tutto il mondo.",
-      "details": "I sistemi operativi Windows continuano a essere bersaglio di tentativi di intrusione sfruttando una delle falle di sicurezza più critiche mai scoperte in ambiente Microsoft. Gli analisti informatici segnalano ondate di attacchi ricorrenti, confermando che gli strascichi della campagna malevola battezzata NemesIIS rappresentano ancora un rischio elevato per le reti aziendali.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "14 Dic • 09:30",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 79
-    },
-    {
-      "id": "juventus-monza-serie-a",
-      "title": "Serie A, crollo Juventus: il Monza espugna lo Stadium per 2-1 tra i fischi dei tifosi",
-      "summary": "I bianconeri buttano al vento il vantaggio iniziale firmato da Woltemade e subiscono la rimonta brianzola nel finale.",
-      "details": "Serata da incubo per la Juventus, sconfitta in casa per 1-2 da un coraggioso Monza dopo essere passata in vantaggio con un gol di Woltemade. La squadra di Spalletti ha subito il ritorno degli avversari nel corso della ripresa, scatenando la contestazione dei sostenitori sugli spalti dello Stadium e complicando la classifica dei bianconeri.",
-      "keyPoints": [
-        "La Juventus cade in casa subendo la rimonta del Monza (1-2)",
-        "Gol di Woltemade inutile ai fini del risultato finale",
-        "Fischi dei tifosi a fine partita e tensione per la classifica"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 22:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 88
-    },
-    {
-      "id": "atalanta-genoa-serie-a",
-      "title": "Atalanta implacabile cala il tris contro il Genoa, De Rossi: 'Il secondo gol ci ha spenti'",
-      "summary": "La formazione bergamasca vince 3-0 e prosegue la sua marcia trionfale in campionato, frenando i rossoblù.",
-      "details": "Nessuna sosta per l'Atalanta guidata da Sarri, che liquida la pratica Genoa con un netto 3-0 confermando l'ottimo momento di forma. Nel dopogara, il tecnico rossoblù Daniele De Rossi ha ammesso che la sua squadra ha retto bene per i primi cinquantacinque minuti prima di subire psicologicamente il raddoppio avversario.",
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 21:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/genoa-de-rossi-bene-nei-primi-55-minuti-il-2-0-ci-ha-spenti_b2fe595d-5a37-47bd-b320-e2851fa2429b.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 80
+      "source": "ANSA.it",
+      "publishedAt": "13 Dic • 15:20",
+      "url": "https://www.ansa.it/canale_viaggi/regione/emiliaromagna/2026/12/13/nuove-luci-per-il-ponte-di-tiberio-rimini-restauro_1faf7e80-0024-43ba-b668-6065ffd4bc50.html"
     },
     {
       "id": "torino-belghali-infortunio",
-      "title": "Torino in emergenza: intervento chirurgico alla spalla per Belghali, due mesi di stop",
-      "summary": "Il difensore algerino salterà i prossimi impegni di campionato e il derby della Mole in programma a metà febbraio.",
-      "details": "Brutte notizie per il Torino e per il tecnico granata: l'esterno Belghali è stato sottoposto a un'operazione chirurgica per risolvere un problema alla spalla. I tempi di recupero stimati parlano di circa due mesi di stop forzato, costringendo il giocatore a saltare le gare cruciali del girone di ritorno, incluso il sentito derby cittadino.",
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 19:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/torino-belghali-operato-alla-spalla-circa-due-mesi-di-stop_8bc9e1a1-2812-4850-88be-9d59655d7dae.html",
       "category": "sport",
       "subCategory": "calcio",
       "isShocking": false,
-      "importance": 70
+      "importance": 62,
+      "title": "Torino, tegola Belghali: operato alla spalla, starà fuori due mesi",
+      "summary": "L'esterno algerino dei granata salterà i prossimi impegni di campionato e il derby di febbraio.",
+      "details": "L'intervento chirurgico si è reso necessario a seguito dell'infortunio rimediato in campo. Lo staff medico del club ha confermato i tempi di recupero stimati in circa sessanta giorni.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 17:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/torino-belghali-operato-alla-spalla-circa-due-mesi-di-stop_8bc9e1a1-2812-4850-88be-9d59655d7dae.html"
     },
     {
-      "id": "euroleague-basketball-israel",
-      "title": "Eurolega di basket: obiettivo il ritorno delle partite in Israele a partire da metà gennaio 2027",
-      "summary": "La competizione continentale approva inoltre l'allargamento a 24 squadre e riforma il regolamento dei play-in.",
-      "details": "La direzione dell'Eurolega ha tracciato la tabella di marcia per il ripristino delle gare ufficiali sul territorio israeliano a partire dalla seconda metà di gennaio del 2027, qualora le condizioni di sicurezza lo permettano. Contestualmente, l'assemblea ha ratificato l'importante espansione del torneo a 24 squadre e la modifica della formula dei play-in.",
+      "id": "spacex-starship-flight-tweaks",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 72,
+      "title": "SpaceX, modifiche al prossimo volo di Starship per ottimizzare il recupero",
+      "summary": "Il prossimo test di volo prevede lo spegnimento anticipato dei motori principali per gestire i residui.",
+      "details": "La compagnia aerospaziale continua ad affinare le procedure di rientro del booster, introducendo correzioni tecniche mirate a perfezionare la cattura al suolo durante la manovra di atterraggio.",
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
+      "source": "Ars Technica",
+      "publishedAt": "14 Dic • 10:30",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+    },
+    {
+      "id": "microsoft-azure-outage",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 73,
+      "title": "Nuovo blackout per Microsoft: problemi ai servizi cloud e ritardi nei recuperi",
+      "summary": "Un'interruzione prolungata della piattaforma Azure mette in evidenza le criticità infrastrutturali.",
+      "details": "A poche settimane dalla dichiarazione di allerta interna, il colosso tecnologico ha dovuto fronteggiare un disservizio durato ore a causa di problemi legati ai permessi e agli strumenti di gestione automatica.",
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "14 Dic • 08:00",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+    },
+    {
+      "id": "pentathlon-federazione-celebrazioni",
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 58,
+      "title": "Pentathlon moderno, la federazione celebra i traguardi della stagione 2026",
+      "summary": "Il presidente Vescio traccia un bilancio positivo e fissa i traguardi in vista dei prossimi appuntamenti olimpici.",
+      "details": "Nel corso della cerimonia celebrativa sono stati premiati gli atleti che si sono distinti nelle competizioni internazionali, confermando la crescita del movimento sportivo italiano in questa disciplina.",
+      "readTime": "2 min",
+      "source": "ANSA.it",
       "publishedAt": "14 Dic • 18:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/14/leurolega-punta-a-tornare-a-giocare-in-israele-dopo-meta-gennaio-2027_1de929cf-f843-472e-8b1e-beb6d7360117.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 76
-    },
-    {
-      "id": "pentathlon-federation-celebration",
-      "title": "La Federazione Italiana Pentathlon Moderno celebra i trionfi del 2026 guardando alle Olimpiadi",
-      "summary": "Il presidente federale Vescio traccia un bilancio estremamente positivo della stagione agonistica.",
-      "details": "Nel corso dell'evento celebrativo intitolato 'Le stelle del pentathlon', i vertici della Fipm hanno ripercorso i successi ottenuti dagli atleti azzurri nel corso del 2026. Il presidente federale Vescio ha sottolineato la bontà del percorso di crescita intrapreso, ribadendo che il traguardo principale resta la preparazione in vista dei prossimi appuntamenti a Cinque Cerchi.",
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 16:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/le-stelle-del-pentathlon-la-federazione-celebra-i-successi-2026_68e661f1-2bd3-485b-9f24-f0aaa1e8b69c.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 65
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/le-stelle-del-pentathlon-la-federazione-celebra-i-successi-2026_68e661f1-2bd3-485b-9f24-f0aaa1e8b69c.html"
     }
   ]
 }
