@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T06:12:45.528122+01:00",
-  "editionLabel": "Aggiornato 15/12/2026 • 06:12",
+  "updatedAt": "2026-12-15T23:45:55.065346+01:00",
+  "editionLabel": "Aggiornato 15/12/2026 • 23:45",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,404 +271,449 @@
   },
   "articles": [
     {
-      "id": "trump-g20-ucraina-vietnam",
-      "title": "G20, Trump apre alla fine della guerra in Ucraina e sigla accordi commerciali",
-      "summary": "Durante il vertice in Florida, Trump ha commentato la situazione geopolitica globale sottolineando che 'ci vogliono due persone per ballare il tango'. Intanto sono stati firmati nuovi importanti accordi con Vietnam e India.",
-      "details": "Il vertice del G20 ospitato nel resort di Donald Trump a South Florida si è concluso con importanti novità diplomatiche ed economiche. Oltre ai commenti sulla crisi in Ucraina dopo l'intervento di Putin, Washington ha siglato accordi commerciali strategici con Vietnam e India per ridurre le tariffe sulle esportazioni americane e dare impulso a settori chiave come difesa e aerospazio.",
+      "id": "nvidia-dimezza-capitalizzazione",
+      "title": "Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi",
+      "category": "economia",
+      "subCategory": null,
+      "summary": "La società di Jensen Huang ancora in forte difficoltà sui mercati, cede più del 3% a Wall Street.",
+      "details": "Un crollo verticale che segna un momento di profonda turbolenza per uno dei colossi tecnologici mondiali degli ultimi anni. Nvidia ha visto dimezzare il proprio valore di mercato rispetto ai massimi storici registrati in precedenza, bruciando ben 2.900 miliardi di dollari. La flessione odierna di oltre il 3% a Wall Street evidenzia i timori crescenti degli investitori sulla sostenibilità delle valutazioni nel settore dei semiconduttori e dell'intelligenza artificiale.",
       "keyPoints": [
-        "Accordi commerciali siglati con Vietnam e India per abbassare le tariffe sulle esportazioni.",
-        "Dichiarazioni di Trump sulla necessità di dialogare per chiudere il conflitto in Ucraina.",
-        "Summit ospitato al Trump National Doral di Miami tra sfide diplomatiche e branding."
+        "Bruciati 2.900 miliardi di dollari di capitalizzazione",
+        "Il titolo cede oltre il 3% a Wall Street nella seduta odierna",
+        "Crescenti timori degli analisti sulla bolla dei chip e dell'IA"
       ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "15 Dic • 05:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 85,
-      "location": {
-        "name": "Miami, Stati Uniti",
-        "lat": 25.7617,
-        "lon": -80.1918
-      }
-    },
-    {
-      "id": "guterres-addio-onu",
-      "title": "Guterres saluta l'ONU tra conflitti e divisioni profonde",
-      "summary": "Il Segretario Generale uscente traccia un bilancio amaro degli ultimi anni, denunciando un clima globale di crescente frammentazione. Non c'è ancora un successore ufficiale per la carica.",
-      "details": "Nel suo discorso di commiato dalle Nazioni Unite, António Guterres ha espresso profonda preoccupazione per l'inasprirsi dei conflitti globali e delle divisioni internazionali. Il mandato del Segretario Generale terminerà alla fine del mese e al momento non è stato ancora designato un successore ufficiale per guidare l'organizzazione in questa delicata fase storica.",
-      "keyPoints": [
-        "Guterres lascia l'incarico alla fine del mese senza un successore designato.",
-        "Allarme lanciato su conflitti crescenti e frammentazione della diplomazia internazionale."
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "15 Dic • 04:30",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 78,
-      "location": {
-        "name": "New York, Stati Uniti",
-        "lat": 40.7128,
-        "lon": -74.006
-      }
-    },
-    {
-      "id": "israele-inchiesta-7-ottobre",
-      "title": "Israele: il nuovo governo approva un'inchiesta sugli attacchi del 7 ottobre",
-      "summary": "Per la prima volta le autorità israeliane apriranno un'indagine formale sulle falle di sicurezza che resero possibile l'attacco guidato da Hamas nel 2023.",
-      "details": "Il nuovo gabinetto israeliano ha dato il via libera alla creazione di una commissione d'inchiesta indipendente per esaminare le responsabilità istituzionali e militari legate ai tragici eventi del 7 ottobre 2023. Si tratta di una svolta significativa, in quanto è la prima volta che lo Stato ebraico indaga ufficialmente sui fallimenti che permisero l'infiltrazione e la strage compiuta da Hamas.",
-      "keyPoints": [
-        "Approvata la prima inchiesta ufficiale sui fallimenti della sicurezza del 7 ottobre.",
-        "La decisione arriva dal nuovo gabinetto di governo israeliano."
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "15 Dic • 04:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
+      "importance": 98,
       "isShocking": true,
-      "importance": 88,
-      "location": {
-        "name": "Gerusalemme, Israele",
-        "lat": 31.7683,
-        "lon": 35.2137
-      }
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 19:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html",
+      "location": null
     },
     {
-      "id": "nuove-banconote-euro",
-      "title": "La BCE svela il nuovo design delle banconote euro: arrivano fiumi e uccelli",
-      "summary": "La Banca Centrale Europea ha scelto il tema naturalistico per il primo grande restyling della moneta unica. La circolazione è prevista per i primi anni Trenta.",
-      "details": "Dopo mesi di consultazioni e sondaggi condotti tra i cittadini europei, la BCE ha ufficializzato il nuovo volto delle banconote in euro. Il tema vincitore, che soppianta le vecchie architetture e le preferenze italiane per figure storiche come Leonardo, sarà dedicato ai fiumi e agli uccelli d'Europa, con l'obiettivo di entrare effettivamente in circolazione all'inizio del prossimo decennio.",
+      "id": "russia-ukraine-prisoner-exchange",
+      "title": "Russia e Ucraina avviano il più grande scambio di prigionieri della guerra",
+      "category": "esteri",
+      "subCategory": null,
+      "summary": "La prima fase dello scambio si è svolta in Bielorussia, dopo gli accordi raggiunti ad Abu Dhabi.",
+      "details": "Un importante spiraglio diplomatico si apre nel conflitto in corso: Russia e Ucraina hanno dato il via al più grande scambio di prigionieri dall'inizio delle ostilità. La prima fase dell'operazione si è concretizzata in territorio bielorusso martedì, coronando i complessi negoziati portati avanti nelle scorse settimane ad Abu Dhabi. L'evento rappresenta un segnale tangibile di dialogo umanitario tra le parti coinvolte.",
       "keyPoints": [
-        "Scelti fiumi e uccelli come tema centrale per il restyling dell'euro.",
-        "Le nuove banconote potrebbero debuttare nei primi anni Trenta."
+        "Il più grande scambio di prigionieri dall'inizio del conflitto",
+        "Operazione avvenuta in Bielorussia dopo i colloqui di Abu Dhabi"
       ],
+      "importance": 95,
+      "isShocking": true,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "15 Dic • 03:30",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 72,
+      "publishedAt": "15 Dic • 18:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "location": {
-        "name": "Francoforte, Germania",
-        "lat": 50.1109,
-        "lon": 8.6821
+        "name": "Minsk, Bielorussia",
+        "lat": 53.9,
+        "lon": 27.5667
       }
     },
     {
-      "id": "sanremo-big-annunciati",
-      "title": "Sanremo 2027: svelati i Big in gara, da Ghali e Salmo tornano i Jalisse",
-      "summary": "Diretta scoppiettante per l'annuncio dei cantanti del prossimo Festival. Tra i nomi di spicco compaiono Annalisa, Massimo Pericolo, Bertè e la grande sorpresa dello storico ritorno del duo vincitore nel 1997.",
-      "details": "La kermesse musicale più amata d'Italia svela le sue carte. Tra i Big in gara al prossimo Festival di Sanremo figurano artisti di primissimo piano come Ghali, Salmo, Achille Lauro, Annalisa e Loredana Bertè. A completare il quadro delle sorprese c'è l'attesissimo ritorno sul palco dell'Ariston dei Jalisse, accolti con entusiasmo dai fan di tutte le generazioni.",
+      "id": "scoperta-struttura-sistema-solare",
+      "title": "Scoperta un'enigmatica struttura ai confini del Sistema Solare",
+      "category": "scienza-tech",
+      "subCategory": null,
+      "summary": "Individuato dai ricercatori un filamento sottilissimo ai margini estremi del nostro sistema planetario.",
+      "details": "Un gruppo di astronomi ha annunciato una scoperta destinata a far discutere la comunità scientifica internazionale: un'insolita e sottilissima struttura definita 'filamento' ai confini più remoti del Sistema Solare. L'oggetto misterioso apre nuovi interrogativi sulla formazione e sulla reale morfologia delle regioni periferiche dello spazio circumsolare, dove la gravità del Sole cede il passo al mezzo interstellare.",
       "keyPoints": [
-        "Confermati big della musica italiana come Annalisa, Salmo, Ghali e Loredana Bertè.",
-        "Clamoroso ritorno in gara per i Jalisse dopo anni di attesa."
+        "Struttura definita dagli esperti come un 'filamento' sottilissimo",
+        "Si trova ai confini estremi del Sistema Solare"
       ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "14 Dic • 21:00",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/12/ghali-lauro-salmo-annalisa-berte-tra-i-big-di-sanremo.-tornano-i-jalisse_95acc344-dcb0-449c-855a-9414631282f3.html",
-      "category": "politica",
+      "importance": 90,
       "isShocking": false,
-      "importance": 80
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 14:15",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/15/scoperta-unenigmatica-struttura-ai-confini-del-sistema-solare-video_b3b8e32e-8c24-48ba-ae89-eaab2dfb2dac.html",
+      "location": null
     },
     {
-      "id": "spielberg-80-anni",
-      "title": "Steven Spielberg compie 80 anni e guarda a un nuovo western",
-      "summary": "Il leggendario regista festeggia lo storico traguardo anagrafico con lo sguardo rivolto al futuro del cinema e a un imminente progetto nel genere western.",
-      "details": "Celebrazioni in tutto il mondo per gli ottant'anni di Steven Spielberg. Il maestro di capolavori come Schindler's List e E.T. non ha alcuna intenzione di fermarsi e sta lavorando allo sviluppo di un nuovo film di stampo western, confermando una vitalità artistica straordinaria che continua a segnare la storia della settima arte.",
+      "id": "bologna-palermo-coppa-italia",
+      "title": "Coppa Italia: il Bologna batte il Palermo ai rigori e vola ai quarti",
+      "category": "sport",
+      "subCategory": "calcio",
+      "summary": "Decisivo il portiere Skorupski dopo l'1-1 dei tempi regolamentari. I rossoblù sfideranno l'Inter.",
+      "details": "Il Bologna conquista l'accesso ai quarti di finale di Coppa Italia superando il Palermo al termine di una sfida intensa e combattuta. Dopo il pareggio per 1-1 maturato al termine dei tempi regolamentari, la contesa si è decisa alla lotteria dei calci di rigore, dove il portiere Skorupski è risultato decisivo neutralizzando i tiri chiave. Ora per la formazione felsinea si profone il prestigioso scontro diretto contro l'Inter.",
       "keyPoints": [
-        "Il regista festeggia 80 anni tra omaggi internazionali e retrospettive.",
-        "È in cantiere un nuovo progetto cinematografico di genere western."
+        "Risultato di 1-1 al termine dei tempi regolamentari",
+        "Skorupski decisivo nella serie dei calci di rigore",
+        "Il Bologna affronterà l'Inter nel prossimo turno"
       ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "14 Dic • 19:30",
-      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html",
-      "category": "cronaca",
+      "importance": 85,
       "isShocking": false,
-      "importance": 70
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 23:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html",
+      "location": null
     },
     {
-      "id": "portofino-hotel-miglior-mondo",
-      "title": "Il Telegraph incorona 'Lo Splendido' di Portofino miglior hotel al mondo",
-      "summary": "Prestigioso riconoscimento internazionale per la struttura ligure. L'autorevole quotidiano britannico premia l'eccellenza dell'ospitalità italiana.",
-      "details": "Il celebre albergo ligure 'Lo Splendido' di Portofino si è aggiudicato il primo posto nella classifica dei migliori hotel al mondo stilata dal quotidiano britannico The Telegraph. Un trionfo che valorizza l'alta hôtellerie italiana e premia la qualità dell'accoglienza, del paesaggio e dei servizi turistici offerti sulla Riviera.",
+      "id": "emendamento-governo-ires-banche",
+      "title": "Manovra, emendamento del governo cancella l'aumento dell'Ires per banche e assicurazioni",
+      "category": "economia",
+      "subCategory": null,
+      "summary": "Saltano i tre punti di incremento dell'imposta previsti in precedenza, arriva una stretta sui costi deducibili.",
+      "details": "Nel corso dell'esame della legge di bilancio alla Camera, il governo ha depositato una serie di modifiche rilevanti. Tra queste spicca la cancellazione dell'aumento di tre punti dell'Ires originariamente previsto per banche e compagnie di assicurazione. Per compensare l'intervento, il pacchetto normativo introduce una nuova e mirata stretta sui costi deducibili per gli stessi istituti finanziari.",
       "keyPoints": [
-        "Il Telegraph elegge Lo Splendido di Portofino come miglior hotel al mondo.",
-        "Un riconoscimento che esalta l'eccellenza del turismo di lusso in Liguria."
+        "Eliminato l'aumento di 3 punti dell'imposta per banche e assicurazioni",
+        "Inserita una stretta mirata sui costi deducibili in manovra"
       ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "12 Dic • 15:00",
-      "url": "https://www.ansa.it/canale_viaggi/regione/liguria/2026/12/12/il-telegraph-incorona-lo-splendido-di-portofino-miglior-hotel-al-mondo_c169a8ee-9286-4c35-a435-f3b299a7bbcc.html",
-      "category": "cronaca",
+      "importance": 82,
       "isShocking": false,
-      "importance": 65
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 17:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-cancella-laumento-dellires-per-banche-e-assicurazioni_c536a3b0-0383-4e23-b249-c84b4695fcbb.html",
+      "location": null
+    },
+    {
+      "id": "trump-defamation-lawsuit-bbc",
+      "title": "Trump accetta di rispondere alle domande sotto giuramento nella causa contro la BBC",
+      "category": "esteri",
+      "subCategory": null,
+      "summary": "L'ex presidente degli Stati Uniti deporrà a partire dal 19 gennaio dopo l'accordo tra i legali.",
+      "details": "Svolta legale negli Stati Uniti dove Donald Trump ha acconsentito a sottoporsi a una deposizione formale sotto giuramento nell'ambito della causa per diffamazione intentata contro la BBC. L'accordo tra le parti, raggiunto nella giornata di martedì, fissa l'inizio delle udienze e degli interrogatori a partire dal prossimo 19 gennaio, catalizzando l'attenzione mediatica internazionale.",
+      "keyPoints": [
+        "Deposition fissata a partire dal 19 gennaio",
+        "Accordo raggiunto dai legali delle parti coinvolte"
+      ],
+      "importance": 84,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "15 Dic • 16:20",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Washington D.C., Stati Uniti",
+        "lat": 38.8951,
+        "lon": -77.0364
+      }
     },
     {
       "id": "voyager-1-torna-a-inviare-dati",
-      "title": "La storica sonda Voyager 1 torna a comunicare con la Terra",
-      "summary": "Nuovo successo per la missione spaziale della NASA. Dalla sbalorditiva distanza di quasi 26 miliardi di chilometri, il veicolo ha ripreso a inviare flussi di dati.",
-      "details": "Nonostante si trovi a un giorno luce di distanza dal nostro pianeta, la sonda Voyager 1 continua a stupire la comunità scientifica internazionale. Il team della NASA ha confermato che il veicolo spaziale ha ripreso a trasmettere dati corretti verso la Terra, superando l'ennesimo ostacolo tecnico in questo incredibile viaggio ai confini dello spazio interstellare.",
-      "keyPoints": [
-        "Ripresa la trasmissione dei dati da una distanza record di 25,9 miliardi di chilometri.",
-        "La storica sonda spaziale conferma una straordinaria longevità operativa."
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "14 Dic • 18:00",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0.html",
+      "title": "La sonda Voyager 1 torna a inviare dati scientifici verso la Terra",
       "category": "scienza-tech",
+      "subCategory": null,
+      "summary": "La storica sonda della NASA comunica da una distanza record di un giorno luce, pari a 25,9 miliardi di km.",
+      "details": "Un nuovo e straordinario capitolo per la missione spaziale più longeva dell'umanità. La sonda Voyager 1 ha ripreso a trasmettere regolarmente flussi di dati verso il nostro pianeta. Il segnale viaggia da una distanza sbalorditiva di ben 25,9 miliardi di chilometri, equivalente a circa un giorno luce di distanza, confermando l'incredibile resilienza dei sistemi di bordo progettati decenni fa.",
+      "keyPoints": [
+        "Ripresa regolare delle trasmissioni verso la Terra",
+        "Distanza attuale di 25,9 miliardi di chilometri"
+      ],
+      "importance": 88,
       "isShocking": false,
-      "importance": 82
-    },
-    {
-      "id": "stellantis-tagli-produzione",
-      "title": "Stellantis: stop produttivi in nove stabilimenti nordamericani e titolo in calo",
-      "summary": "Il gruppo automotive annuncia una frenata della produzione per l'inizio del 2027. Piazza Affari reagisce negativamente registrando pesanti ribassi.",
-      "details": "Pesanti nubi si addensano sul settore automotive: Stellantis ha comunicato lo stop delle attività produttive in nove impianti del Nord America per il primo trimestre del 2027. La decisione industriale ha innescato un'immediata reazione a Piazza Affari, dove il titolo ha ceduto terreno arrivando a registrare perdite significative intorno al sei percento.",
-      "keyPoints": [
-        "Fermate produttive programmate in 9 stabilimenti nordamericani per inizio 2027.",
-        "Forte contraccolpo a Piazza Affari con il titolo in deciso calo."
-      ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "14 Dic • 17:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/stellantis-stop-produttivi-in-9-stabilimenti-nordamericani-nel-primo-trimestre-2027_7845c201-6df3-4eb2-957e-b194a69e840f.html",
-      "category": "economia",
-      "isShocking": true,
-      "importance": 87
-    },
-    {
-      "id": "unicredit-rating-sp",
-      "title": "S&P alza il rating di UniCredit a 'A', superando il livello sovrano italiano",
-      "summary": "L'agenzia di rating migliora la valutazione sull'istituto di credito con outlook stabile. Promosse anche le controllate estere in Germania e Austria.",
-      "details": "Importante promozione per UniCredit da parte di Standard & Poor's, che ha alzato il rating di lungo termine a 'A', posizionandolo ben due livelli al di sopra di quello attribuito all'Italia. L'agenzia ha confermato un outlook stabile, estendendo i miglioramenti di giudizio anche alle principali controllate operative nei mercati tedesco e austriaco.",
-      "keyPoints": [
-        "Rating di UniCredit innalzato a 'A' con outlook stabile.",
-        "La valutazione supera di due gradini quella assegnata all'Italia."
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "14 Dic • 16:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 81
-    },
-    {
-      "id": "gas-sotto-settanta-euro",
-      "title": "Il prezzo del gas scivola sotto i 70 euro al Megawattora per la prima volta da settembre",
-      "summary": "Boccata d'ossigeno per i mercati energetici europei. Le quotazioni registrano una flessione del sei percento, tornando ai livelli della fine dell'estate.",
-      "details": "I mercati energetici registrano una flessione incoraggiante: il prezzo del gas naturale è sceso al di sotto della soglia psicologica dei 70 euro al MWh. Si tratta del valore più basso registrato dallo scorso mese di settembre, offrendo un sollievo temporaneo alle borse europee e alle prospettive di spesa per famiglie e imprese.",
-      "keyPoints": [
-        "Il gas cede il 6% e scende sotto i 70 euro al MWh.",
-        "Tornano i prezzi minimi che non si vedevano da settembre."
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "14 Dic • 16:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora-77f973ef-56ab-4b58-b2f9-37c125acebf3.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 76
-    },
-    {
-      "id": "borsa-tokyo-apertura-ribasso",
-      "title": "Borsa di Tokyo: apertura in calo dello 0,61% frenata dai titoli tecnologici",
-      "summary": "Avvio di settimana negativo per i listini giapponesi. Pesa la debolezza del comparto hi-tech in attesa dei prossimi dati macroeconomici statunitensi sull'inflazione.",
-      "details": "La piazza finanziaria di Tokyo ha iniziato la seduta in territorio negativo, segnando una flessione dello 0,61% a causa delle vendite che hanno colpito i titoli legati all'alta tecnologia. Gli investitori mantengono un atteggiamento prudente e attendono la pubblicazione dei prossimi dati ufficiali sull'inflazione negli Stati Uniti.",
-      "keyPoints": [
-        "Tokyo apre in ribasso del 0,61% zavorrata dall'hi-tech.",
-        "Attesa per i dati macroeconomici in arrivo dagli Stati Uniti."
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "15 Dic • 06:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 68
-    },
-    {
-      "id": "spacex-starship-lancio",
-      "title": "SpaceX fissa il nuovo volo di Starship con modifiche millimetriche alla discesa",
-      "summary": "Elon Musk e il suo team puntano a perfezionare la cattura del booster. I motori principali si spegneranno un secondo prima per gestire al meglio i residui di carburante.",
-      "details": "Tutto pronto per il prossimo test di volo del gigantesco sistema Starship di SpaceX. Gli ingegneri hanno introdotto variazioni tecniche nei protocolli di spegnimento dei motori principali del booster, anticipandolo di un secondo per ottimizzare le manovre di recupero e garantire una precisione millimetrica nella fase di atterraggio.",
-      "keyPoints": [
-        "Spegnimento anticipato di un secondo per i motori principali del booster.",
-        "Nuovo test cruciale per perfezionare il sistema di recupero della struttura."
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
+      "source": "ANSA.it",
       "publishedAt": "14 Dic • 15:30",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "category": "scienza-tech",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0.html",
+      "location": null
+    },
+    {
+      "id": "borsa-milano-chiude-in-calo",
+      "title": "Piazza Affari chiude in calo zavorrata dalle banche, scivola Cucinelli",
+      "category": "economia",
+      "subCategory": null,
+      "summary": "In controtendenza Leonardo e Nexi. Lo spread tra Btp e Bund scende a quota 101 punti base.",
+      "details": "Giornata negativa per la Borsa di Milano, che archivia la seduta in territorio negativo a causa delle vendite che hanno colpito il comparto bancario e dei beni di lusso, con un particolare scivolone per le azioni Cucinelli. In controtendenza si sono invece mosse Leonardo e Nexi, sostenute da acquisti mirati. Sul fronte dei titoli di Stato, lo spread tra i Btp decennali italiani e i benchmark tedeschi si è contratto a 101 punti base.",
+      "keyPoints": [
+        "Settore bancario e lusso penalizzati dalle vendite",
+        "Lo spread Btp-Bund scende a 101 punti base"
+      ],
+      "importance": 78,
       "isShocking": false,
-      "importance": 74
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 17:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-chiude-in-calo-con-le-banche-scivola-cucinelli_dccb28a4-f4c9-472c-b1b7-d4f0bfa54289.html",
+      "location": null
     },
     {
-      "id": "microsoft-azure-outage",
-      "title": "Nuovo prolungato blackout per Microsoft Azure dopo la stretta sui controlli",
-      "summary": "Un'altra interruzione dei servizi cloud colpisce il colosso di Redmond. Problemi di permessi e strumenti hanno rallentato i tempi di recupero automatizzato.",
-      "details": "A distanza di un mese dalla dichiarazione di 'codice rosso' per la stabilità dei sistemi, Microsoft fa i conti con un nuovo e significativo disservizio sulla piattaforma cloud Azure. Un blocco durato diverse ore ha evidenziato criticità nei permessi e nei tool di gestione interna, ritardando l'intervento dei sistemi di ripristino automatico.",
+      "id": "afd-remigration-office-germany",
+      "title": "Germania, l'AfD pianifica un ufficio per organizzare la 'rimigrazione' in Sassonia-Anhalt",
+      "category": "esteri",
+      "subCategory": null,
+      "summary": "Il leader statale Ulrich Siegmund annuncia politiche fortemente restrittive nel suo primo discorso.",
+      "details": "Tensioni politiche in Germania dopo il primo discorso ufficiale del leader dell'AfD in Sassonia-Anhalt, Ulrich Siegmund. Il politico ha annunciato l'intenzione di istituire un ufficio speciale dedicato all'organizzazione di un piano di 'rimigrazione', scatenando immediate polemiche in tutto il panorama politico tedesco riguardo alla compatibilità di tali misure con i principi costituzionali democratici.",
       "keyPoints": [
-        "Disservizio prolungato sui server cloud di Microsoft Azure.",
-        "Problemi di permessi e gestione interna che allungano i tempi di recupero."
+        "Annunciata la creazione di un ufficio per la rimigrazione",
+        "Fiere polemiche nel panorama politico federale tedesco"
       ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "14 Dic • 14:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "category": "scienza-tech",
+      "importance": 80,
       "isShocking": false,
-      "importance": 77
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "15 Dic • 13:40",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Magdeburgo, Germania",
+        "lat": 52.1205,
+        "lon": 11.6276
+      }
     },
     {
-      "id": "windows-vulnerabilita-critica",
-      "title": "Allarme sicurezza: continuano gli attacchi contro una delle più gravi vulnerabilità di Windows",
-      "summary": "Gli esperti di cybersecurity segnalano tentativi continui di sfruttare falle storiche nel sistema operativo. Le scorie del caso NemesIIS restano attive.",
-      "details": "Il panorama della sicurezza informatica rimane in fibrillazione a causa dei continui tentativi di attacco mirati a sfruttare una vulnerabilità critica scoperta nei sistemi Windows. Gli analisti sottolineano come le ripercussioni legate a vecchie falle sistemiche continuino a rappresentare un bersaglio privilegiato per gruppi di hacker malevoli.",
+      "id": "prezzo-gas-sale-amsterdam",
+      "title": "Il prezzo del gas sale a 71,25 euro al megawattora sulla piazza di Amsterdam",
+      "category": "economia",
+      "subCategory": null,
+      "summary": "L'indice di riferimento europeo Ttf registra un incremento dell'1,22% nella seduta odierna.",
+      "details": "Tornano a salire le quotazioni del gas naturale sui mercati energetici europei. Sulla piazza di Amsterdam, il contratto future principale (indice Ttf) ha chiuso la giornata attestandosi a quota 71,25 euro al megawattora, segnando un rialzo dell'1,22%. L'andamento riflette la variabilità climatica stagionale e la costante attenzione degli operatori alle dinamiche di stoccaggio in vista della parte centrale dell'inverno.",
       "keyPoints": [
-        "Raffica di attacchi informatici sfruttando una falla critica di Windows.",
-        "Richiesto il massimo livello di attenzione e patch di sicurezza aggiornate."
+        "Indice Ttf in rialzo dell'1,22% ad Amsterdam",
+        "Quotazioni attestate a 71,25 euro per megawattora"
       ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "14 Dic • 13:00",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "category": "scienza-tech",
+      "importance": 75,
       "isShocking": false,
-      "importance": 79
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 17:20",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/il-prezzo-gas-sale-a-7125-euro-al-megawattora_01e380b9-63a0-43ac-b2b1-910d28887404.html",
+      "location": null
     },
     {
-      "id": "juventus-monza-serie-a",
-      "title": "Serie A: clamoroso alcol allo Stadium, il Monza batte la Juventus 2-1",
-      "summary": "I bianconeri passano in vantaggio con Woltemade ma subiscono la rimonta dei brianzoli nel finale. Contestazione dei tifosi sugli spalti.",
-      "details": "Serata da incubo per la Juventus, sconfitta in casa per 1-2 dal Monza nel turno di Serie A. Dopo aver sbloccato il match grazie alla rete di Woltemade, la squadra di Spalletti ha ceduto alla distanza, subendo il ritorno dei brianzoli che hanno ribaltato il punteggio. Al triplice fischio sono piovuti fischi dai tifosi presenti allo Stadium.",
-      "keyPoints": [
-        "La Juventus cade in casa facendosi rimontare dal Monza nel finale.",
-        "Gol inutile di Woltemade per i bianconeri, contestati dai propri tifosi."
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 23:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": true,
-      "importance": 86
-    },
-    {
-      "id": "atalanta-genoa-serie-a",
-      "title": "Serie A: l'Atalanta di Sarri non si ferma, 3-0 senza appello al Genoa",
-      "summary": "I bergamaschi dominano la sfida e consolidano le proprie ambizioni in classifica. Per i rossoblù di De Rossi pesa l'inerzia negativa della ripresa.",
-      "details": "Continua la marcia trionfale dell'Atalanta guidata da Maurizio Sarri, che si è imposta con un netto 3-0 ai danni del Genoa. La formazione nerazzurra ha controllato il match dall'inizio alla fine, mentre il tecnico rossoblù Daniele De Rossi ha recriminato per il calo di tensione accusato dai suoi giocatori nella seconda metà dell'incontro.",
-      "keyPoints": [
-        "L'Atalanta cala il tris contro il Genoa e continua a volare in classifica.",
-        "De Rossi ammette il black-out dei suoi dopo il secondo gol subito."
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 22:15",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/genoa-de-rossi-bene-nei-primi-55-minuti-il-2-0-ci-ha-spenti_b2fe595d-5a37-47bd-b320-e2851fa2429b.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 75
-    },
-    {
-      "id": "torino-infortunio-belghali",
-      "title": "Torino in emergenza: operato Belghali alla spalla, stop di due mesi",
-      "summary": "Brutta tegola per i granata che perdono l'esterno algerino fino a metà febbraio. Salterà anche il derby cittadino.",
-      "details": "Il Torino dovrà fare a meno di Belghali per le prossime settimane. Il calciatore algerino è stato sottoposto a un intervento chirurgico alla spalla per risolvere un infortunio riscontrato nell'ultimo turno. I tempi di recupero stimati obbligheranno il giocatore a rimanere ai box fino a metà febbraio, saltando così appuntamenti cruciali tra cui il derby.",
-      "keyPoints": [
-        "Intervento chirurgico perfettamente riuscito alla spalla per Belghali.",
-        "Due mesi di stop forzato: il laterale granata salterà anche il derby."
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 20:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/torino-belghali-operato-alla-spalla-circa-due-mesi-di-stop_8bc9e1a1-2812-4850-88be-9d59655d7dae.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 62
-    },
-    {
-      "id": "eurolega-basket-israele",
-      "title": "Eurolega di basket: obiettivo ritorno in Israele fissato per gennaio 2027",
-      "summary": "La competizione continentale pianifica le prossime tappe e conferma l'espansione a 24 squadre con modifiche alla formula dei play-in.",
-      "details": "L'Eurolega guarda al futuro e delinea le novità organizzative per la prossima stagione. Tra le decisioni principali figura l'espansione a 24 squadre e la revisione del regolamento dei play-in, oltre alla programmazione del ritorno delle partite casalinghe in Israele a partire da metà gennaio 2027, subordinatamente alle condizioni di sicurezza.",
-      "keyPoints": [
-        "L'Eurolega punta a riprendere a giocare in Israele da metà gennaio 2027.",
-        "Ufficiale l'ampliamento del torneo a 24 squadre con nuove regole per i play-in."
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 18:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/14/leurolega-punta-a-tornare-a-giocare-in-israele-dopo-meta-gennaio-2027_1de929cf-f843-472e-8b1e-beb6d7360117.html",
+      "id": "olimpiadi-brisbane-sport-in-bilico",
+      "title": "Olimpiadi di Brisbane 2032: diverse discipline in bilico, tra cui equitazione e pentathlon",
       "category": "sport",
       "subCategory": "generale",
+      "summary": "Confermate 38 discipline al momento, mentre altre 9 posizioni saranno decise tra aprile e i prossimi mesi.",
+      "details": "In vista dei Giochi Olimpici estivi di Brisbane 2032, il Comitato Olimpico Internazionale e gli organizzatori hanno fatto il punto sulle discipline ammesse. Al momento sono 38 gli sport confermati nel programma ufficiale, con la scherma che mantiene il suo posto. Restano invece in bilico ben 18 candidature per gli ultimi 9 slot disponibili, una selezione finale che verrà definita nel dettaglio nel corso del mese di aprile.",
+      "keyPoints": [
+        "Confermate 38 discipline nel programma iniziale",
+        "Equitazione e pentathlon tra gli sport in attesa di verdetto",
+        "Decisione finale sui posti rimanenti prevista ad aprile"
+      ],
+      "importance": 72,
       "isShocking": false,
-      "importance": 67
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 11:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/15/olimpiadi-per-brisbane-2032-tanti-sport-in-bilico-anche-equitazione-e-pentathlon_fc55b576-4fe0-4a1c-a40f-f7a3c9c886f7.html",
+      "location": null
     },
     {
-      "id": "pentathlon-federazione-celebrazioni",
-      "title": "Pentathlon moderno: la Federazione celebra i successi di una stagione da incorniciare",
-      "summary": "Il presidente federale Vescio traccia un bilancio trionfale dell'anno agonistico, ribadendo la centralità del percorso di preparazione in ottica olimpica.",
-      "details": "La Federazione Italiana Pentathlon Moderno si è riunita per celebrare i prestigiosi traguardi raggiunti nel corso dell'annata agonistica. Nel corso dell'evento, il presidente della Fipm ha evidenziato l'eccellente stato di salute della disciplina, sottolineando come l'intero movimento stia lavorando con determinazione per confermare i risultati di rilievo in vista dei prossimi appuntamenti a cinque cerchi.",
+      "id": "belgium-raids-dr-congo-president",
+      "title": "Il Belgio conferma perquisizioni in abitazioni legate al presidente della Repubblica Democratica del Congo",
+      "category": "esteri",
+      "subCategory": null,
+      "summary": "Nove parenti di Félix Tshisekedi sono accusati di presunto riciclaggio di denaro.",
+      "details": "Le autorità giudiziarie belghe hanno confermato l'esecuzione di una serie di perquisizioni domiciliari in immobili collegati alla famiglia del presidente della Repubblica Democratica del Congo, Félix Tshisekedi. L'indagine coinvolge nove parenti del capo dello Stato, accusati a vario titolo di presunti reati di riciclaggio di denaro, accuse che i legali della famiglia avevano in precedenza respinto fermamente.",
       "keyPoints": [
-        "Celebrati i risultati agonistici della stagione durante l'evento federale.",
-        "Fissato l'obiettivo principale nella preparazione e qualificazione olimpica."
+        "Perquisizioni condotte in Belgio su immobili legati a familiari di Tshisekedi",
+        "Ipotesi di reato legate al riciclaggio di denaro"
       ],
+      "importance": 76,
+      "isShocking": false,
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "14 Dic • 17:15",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/le-stelle-del-pentathlon-la-federazione-celebra-i-successi-2026_68e661f1-2bd3-485b-9f24-f0aaa1e8b69c.html",
+      "source": "BBC News",
+      "publishedAt": "15 Dic • 12:10",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Bruxelles, Belgio",
+        "lat": 50.8503,
+        "lon": 4.3517
+      }
+    },
+    {
+      "id": "merriam-webster-word-of-the-year-agency",
+      "title": "'Agency' è la parola dell'anno per il Merriam-Webster: il valore della capacità di agire",
+      "category": "scienza-tech",
+      "subCategory": null,
+      "summary": "Il celebre dizionario americano sceglie un termine chiave per contrastare i timori apocalittici legati all'IA.",
+      "details": "Il prestigioso dizionario statunitense Merriam-Webster ha eletto 'Agency' (la capacità di agire e di esercitare il proprio libero arbitrio) come parola dell'anno. La scelta racchiude il profondo dibattito culturale contemporaneo, ponendosi come antidoto concettuale e rassicurazione contro i timori di scenari apocalittici paventati dall'avvento e dalla diffusione pervasiva dell'intelligenza artificiale.",
+      "keyPoints": [
+        "'Agency' scelta come parola dell'anno dal Merriam-Webster",
+        "Riflessione sul ruolo dell'uomo di fronte all'intelligenza artificiale"
+      ],
+      "importance": 70,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 10:00",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/14/agency-e-la-parola-dellanno-per-il-merriam-webster-la-capacita-di-agire_e9c80122-5575-441d-a003-f7b806c5573d.html",
+      "location": null
+    },
+    {
+      "id": "marquez-intervista-motogp",
+      "title": "MotoGP, Marquez: 'Da Valentino Rossi ho imparato come ottenere sempre il massimo'",
       "category": "sport",
-      "subCategory": "generale",
+      "subCategory": "formula1",
+      "summary": "Il campione si racconta dopo il ritiro: 'Ora ho bisogno di tempo per me, ma non scomparirò'.",
+      "details": "In una lunga riflessione rilasciata dopo l'addio alle corse, il fuoriclasse del motociclismo Marc Marquez è tornato a parlare del suo storico rapporto con i rivali e in particolare di Valentino Rossi. Marquez ha ammesso di aver tratto grande ispirazione dal campione italiano, carpendo i segreti per mantenere la massima competitività nel corso degli anni. Ha poi rassicurato i tifosi sul suo futuro, pur ammettendo di volersi concedere una pausa di riflessione.",
+      "keyPoints": [
+        "Parole di stima per la mentalità agonistica di Valentino Rossi",
+        "Riflessioni sul futuro e sulla necessità di una pausa dopo il ritiro"
+      ],
+      "importance": 68,
       "isShocking": false,
-      "importance": 55
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 16:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/15/motogp-marquez-da-valentino-rossi-ho-imparato-come-ottenere-sempre-il-massimo_1e5d5a88-ca9b-4182-a4a2-ea4d41f78a15.html",
+      "location": null
     },
     {
-      "id": "ponte-tiberio-rimini",
-      "title": "Rimini, completato il restauro del millenario Ponte di Tiberio con un nuovo impianto luci",
-      "summary": "Il sindaco inaugura la nuova illuminazione artistica del celebre monumento romano, restituito in tutto il suo splendore alla cittadinanza e ai visitatori.",
-      "details": "L'amministrazione comunale di Rimini ha presentato il nuovo sistema di illuminazione architetturale dedicato al Ponte di Tiberio, recentemente oggetto di interventi di restauro conservativo. L'opera valorizza le pietre storiche del monumento romano, esaltandone la maestosità e offrendo un colpo d'occhio straordinario nel cuore della città romagnola.",
+      "id": "emendamento-governo-iperammortamento",
+      "title": "Manovra, prorogato l'iperammortamento per gli investimenti tecnologici fino a giugno 2029",
+      "category": "economia",
+      "subCategory": null,
+      "summary": "Depositata alla Camera una nuova modifica mirata a sostenere la transizione e lo sviluppo industriale.",
+      "details": "Prosegue l'iter di messa a punto della legge di bilancio alla Camera con il deposito di un nuovo emendamento governativo di rilievo economico. La misura prevede la proroga dell'iperammortamento, lo strumento fiscale pensato per incentivare la digitalizzazione e l'innovazione tecnologica delle imprese, estendendone l'operatività per gli investimenti effettuati fino al mese di giugno del 2029.",
       "keyPoints": [
-        "Inaugurate le nuove luci artistiche sul restaurato Ponte di Tiberio.",
-        "Il sindaco esprime orgoglio per la valorizzazione del patrimonio storico."
+        "Proroga ufficiale dell'agevolazione fiscale per l'industria",
+        "Copertura estesa per gli investimenti fino a metà 2029"
       ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "13 Dic • 18:30",
-      "url": "https://www.ansa.it/canale_viaggi/regione/emiliaromagna/2026/12/13/nuove-luci-per-il-ponte-di-tiberio-di-rimini-restaurato_1faf7e80-0024-43ba-b668-6065ffd4bc50.html",
-      "category": "cronaca",
+      "importance": 73,
       "isShocking": false,
-      "importance": 60
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 14:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-prorogato-iperammortamento-per-investimenti-fino-a-giugno-2029_144443cd-d8e8-47d6-a3ff-5f83a4981695.html",
+      "location": null
     },
     {
-      "id": "ozpetek-nuovo-film",
-      "title": "Ferzan Ozpetek torna al cinema con 'Nella gioia e nel dolore', un inno al melò",
-      "summary": "Il celebre regista firma una nuova pellicola incentrata sui legami affettivi complessi, arricchita dalla colonna sonora e dalle indimenticabili canzoni di Mina.",
-      "details": "Arriva nelle sale cinematografiche italiane il nuovo attesissimo film di Ferzan Ozpetek, intitolato 'Nella gioia e nel dolore'. Interpretato da un cast d'eccezione che include la partecipazione di Scalera, il lungometraggio esplora le dinamiche dell'amore, dell'amicizia e del ricordo, impreziosito dalle suggestive atmosfere sonore e vocali della grande Mina.",
+      "id": "south-africa-court-consent-rape-law",
+      "title": "Il massimo tribunale del Sudafrica dichiara incostituzionale la vecchia legge sullo stupro in una sentenza storica",
+      "category": "esteri",
+      "subCategory": null,
+      "summary": "Una decisione epocale sulla definizione del consenso che colma una grave lacuna legale per le vittime.",
+      "details": "Sentenza storica emessa dalla Corte Suprema del Sudafrica, che ha ribaltato i precedenti orientamenti giuridici ridefinendo i confini legali dello stupro e del consenso. La pronuncia di carattere epocale elimina una lacuna normativa che in passato aveva impedito a numerose sopravvissute a violenze sessuali di ottenere giustizia nei tribunali del Paese.",
       "keyPoints": [
-        "Esce al cinema il nuovo film di Ferzan Ozpetek con Scalera.",
-        "Le musiche e le canzoni di Mina fanno da colonna sonora alla pellicola."
+        "Pronuncia storica della Corte Suprema sudafricana",
+        "Risolta una grave lacuna giuridica in materia di violenza e consenso"
       ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "10 Dic • 14:00",
-      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
-      "category": "cronaca",
+      "importance": 79,
       "isShocking": false,
-      "importance": 63
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "15 Dic • 11:30",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Johannesburg, Sudafrica",
+        "lat": -26.2041,
+        "lon": 28.0473
+      }
+    },
+    {
+      "id": "autotrasporto-bonus-patente",
+      "title": "Autotrasporto, dal 17 dicembre torna il bonus patente con contributi fino a 2.500 euro",
+      "category": "economia",
+      "subCategory": null,
+      "summary": "Il Ministero dei Trasporti rilancia l'incentivo per favorire l'inserimento lavorativo dei giovani.",
+      "details": "Torna operativo a partire dal 17 dicembre il bonus patente per l'autotrasporto, un incentivo economico che prevede un contributo a fondo perduto fino a 2.500 euro per il conseguimento delle abilitazioni professionali. L'iniziativa, promossa dal ministero guidato da Matteo Salvini, punta a sostenere concretamente i giovani in cerca di occupazione e a colmare la carenza di autisti lamentata dalle imprese del settore.",
+      "keyPoints": [
+        "Contributo fino a 2.500 euro per il conseguimento delle patenti",
+        "Misura attiva a partire da mercoledì 17 dicembre"
+      ],
+      "importance": 65,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 13:10",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/autotrasporto-dal-17-dicembre-torna-il-bonus-patente-fino-a-2.500-euro_20766421-b985-47af-9c6e-fdb8346e9035.html",
+      "location": null
+    },
+    {
+      "id": "europe-independent-space-programme",
+      "title": "I ministri europei votano per un programma spaziale autonomo senza la NASA o SpaceX",
+      "category": "esteri",
+      "subCategory": null,
+      "summary": "L'Unione avvia i piani per una strategia di volo umano indipendente nello spazio profondo.",
+      "details": "In un vertice chiave per le politiche aerospaziali europee, i ministri del continente hanno approvato lo sviluppo di un programma regionale autonomo volto a inviare astronauti nello spazio senza la necessità di fare affidamento sulle agenzie statunitensi come la NASA o su operatori privati del calibro di SpaceX. Una mossa strategica per consolidare la sovranità tecnologica europea nel settore.",
+      "keyPoints": [
+        "Voto favorevole dei ministri europei per lo spazio autonomo",
+        "Riduzione della dipendenza da vettori statunitensi e SpaceX"
+      ],
+      "importance": 83,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "15 Dic • 14:00",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Parigi, Francia",
+        "lat": 48.8566,
+        "lon": 2.3522
+      }
+    },
+    {
+      "id": "cenacolo-milano-nuovi-ingressi",
+      "title": "Cenacolo Vinciano più accessibile: dal nuovo anno più ingressi giornalieri e rincaro dei biglietti",
+      "category": "cronaca",
+      "subCategory": null,
+      "summary": "Presentato il nuovo percorso di visita a Milano che alza la quota giornaliera di visitatori.",
+      "details": "Novità importanti per il celebre capolavoro di Leonardo da Vinci a Milano. A partire dal nuovo anno, il museo che ospita l'Ultima Cena incrementerà i visitatori ammessi quotidianamente di duecento unità e adeguerà le tariffe dei biglietti d'ingresso. La direzione ha spiegato che l'operazione mira a migliorare l'accessibilità complessiva al sito monumentale allineandosi agli standard dei musei d'arte europei.",
+      "keyPoints": [
+        "Aumento di 200 visitatori ammessi ogni giorno",
+        "Rincaro dei biglietti per allineare i prezzi agli standard esteri"
+      ],
+      "importance": 67,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 12:45",
+      "url": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/14/a-milano-dal-nuovo-anno-200-visitatori-al-giorno-in-piu-al-cenacolo_601c2866-4e1a-4fdc-8f1a-f8c2ffc00be6.html",
+      "location": null
+    },
+    {
+      "id": "coppa-italia-napoli-fiorentina",
+      "title": "Coppa Italia: Napoli e Fiorentina si sfidano mercoledì sera in un match cruciale",
+      "category": "sport",
+      "subCategory": "calcio",
+      "summary": "Entrambe le squadre arrivano alla sfida orfane di pedine importanti per via di recenti infortuni.",
+      "details": "Tutto pronto per il prossimo turno di Coppa Italia, che vedrà scendere in campo mercoledì alle ore 21:00 le formazioni di Napoli e Fiorentina in una gara secca tutta da seguire. La vigilia della partita è però segnata da alcune defezioni di rilievo per i tecnici, che dovranno fare a meno di giocatori chiave come Beukema e De Bruyne, costretti a fermarsi per problemi fisici rimediati nell'ultimo turno di campionato contro il Milan.",
+      "keyPoints": [
+        "Fischio d'inizio programmato per mercoledì alle ore 21:00",
+        "Napoli e Fiorentina prive di importanti titolari infortunati"
+      ],
+      "importance": 71,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 18:10",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-napoli-fiorentina-in-campo-mercoledi-alle-21-diretta_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
+      "location": null
+    },
+    {
+      "id": "salmo-lebonski-park-milano-2027",
+      "title": "Salmo annuncia il 'Lebonski Park 2027' a Fiera Milano: concerto evento a fine maggio",
+      "category": "cronaca",
+      "subCategory": null,
+      "summary": "L'artista si esibirà il 29 maggio nell'ambito del festival From Milano Live, dopo la parentesi sanremese.",
+      "details": "Grandi novità per i fan del rap italiano: Salmo ha ufficializzato le date del suo prossimo grande evento live, fissato per il 29 maggio 2027 negli spazi di Fiera Milano in occasione della rassegna From Milano Live. L'annuncio arriva a breve distanza dalla conferma della sua partecipazione come concorrente in gara alla prossima edizione del Festival di Sanremo prevista nel mese di febbraio.",
+      "keyPoints": [
+        "Concerto evento il 29 maggio 2027 a Fiera Milano",
+        "Artista in gara al prossimo Festival di Sanremo a febbraio"
+      ],
+      "importance": 60,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 11:15",
+      "url": "https://www.ansa.it/sito/notizie/cultura/agenda/2026/12/14/salmo-il-29-maggio-lebonski-park-2027-a-fiera-milano_e4dfe4aa-5210-415c-828f-cf73b9bba135.html",
+      "location": null
+    },
+    {
+      "id": "effetto-gta-6-game-transfer",
+      "title": "Effetto GTA 6 e rischi di confusione tra realtà e videogame: torna l'allarme degli esperti",
+      "category": "scienza-tech",
+      "subCategory": null,
+      "summary": "Le lunghe sessioni di gioco possono amplificare il fenomeno del transfer comportamentale.",
+      "details": "Con l'enorme attesa generata dall'uscita di titoli di portata colossale come GTA 6, la comunità scientifica torna a interrogarsi sui rischi legati alle maratone videoludiche prolungate. Gli studiosi evidenziano il ritorno al centro del dibattito del cosiddetto 'game transfer phenomenon' — un processo psicologico già studiato all'epoca dei fenomeni di massa come Tetris —, che potrebbe aumentare temporaneamente la confusione percettiva tra eventi vissuti su schermo e vita reale in caso di sessioni eccessive.",
+      "keyPoints": [
+        "Riflettori puntati sul 'game transfer phenomenon'",
+        "I rischi legati a sessioni di gioco estremamente prolungate"
+      ],
+      "importance": 63,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 16:40",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/gaming_sport/2026/12/14/effetto-gta-6-lunghe-sessioni-potrebbero-aumentare-la-confusione-tra-gioco-e-realta_bb9c7158-9796-4e3a-a948-59b47283f028.html",
+      "location": null
     }
   ]
 }
