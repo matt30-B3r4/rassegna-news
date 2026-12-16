@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T11:42:47.650895+01:00",
-  "editionLabel": "Aggiornato 16/12/2026 • 11:42",
+  "updatedAt": "2026-12-16T13:43:58.470232+01:00",
+  "editionLabel": "Aggiornato 16/12/2026 • 13:43",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,424 +271,335 @@
   },
   "articles": [
     {
-      "id": "russia-ukraine-largest-prisoner-exchange",
-      "title": "Russia e Ucraina avviano il più grande scambio di prigionieri della guerra",
-      "summary": "La prima fase dello scambio si è svolta in Bielorussia in seguito all'accordo raggiunto durante i colloqui di Abu Dhabi.",
-      "details": "Le autorità russe e ucraine hanno dato il via al più imponente scambio di prigionieri dall'inizio del conflitto. L'operazione è stata concordata durante i negoziati diplomatici svoltisi lo scorso mese ad Abu Dhabi e rappresenta un raro momento di intesa umanitaria tra le parti coinvolte direttamente nella crisi.",
+      "id": "trump-chiude-g20-putin-zelensky",
+      "title": "Trump chiude il G20: \"Putin vuole un accordo, Zelensky no\"",
+      "summary": "Si è concluso il vertice del G20 dominato dalla questione ucraina e dalle divergenze sulla regolamentazione dell'intelligenza artificiale.",
+      "details": "Nel corso della giornata conclusiva del vertice internazionale, Donald Trump ha dichiarato che Vladimir Putin sarebbe pronto a trattare, puntando il dito contro la posizione di Kiev. Il summit ha inoltre messo in luce forti divisioni tra gli Stati Uniti e i propri alleati storici, evidenziando tensioni diplomatiche che si riflettono anche sui tavoli multilaterali.",
       "keyPoints": [
-        "Primo lotto di prigionieri scambiato in territorio bielorusso",
-        "Accordo nato dai colloqui diplomatici di Abu Dhabi",
-        "Segno tangibile di dialogo umanitario in corso"
+        "Il vertice si è chiuso tra le polemiche sulla gestione della crisi in Europa orientale.",
+        "Nessun progresso concreto è stato raggiunto sul fronte della regolamentazione globale dell'AI.",
+        "Forti divergenze diplomatiche sono emerse tra gli Stati Uniti e i partner occidentali."
       ],
       "readTime": "2 min",
       "source": "BBC News",
       "publishedAt": "16 Dic • 10:15",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Johannesburg, Sudafrica",
+        "lat": -26.2041,
+        "lon": 28.0473
+      },
+      "importance": 92,
+      "isShocking": true
+    },
+    {
+      "id": "russia-ucraina-scambio-prigionieri",
+      "title": "Russia e Ucraina avviano il più grande scambio di prigionieri della guerra",
+      "summary": "In corso in Bielorussia il secondo giorno del maxiscambio di detenuti concordato dopo i colloqui di Abu Dhabi.",
+      "details": "Le autorità di Mosca e Kiev hanno dato il via al più imponente scambio di prigionieri dall'inizio del conflitto armato. L'operazione, coordinata anche grazie alla presenza di inviati speciali statunitensi tra cui Jared Kushner e Witkoff, rappresenta un raro momento di tregua diplomatica e concreta cooperazione umanitaria tra le parti belligeranti.",
+      "keyPoints": [
+        "L'accordo è stato finalizzato dopo i precedenti colloqui segreti tenuti ad Abu Dhabi.",
+        "La prima fase delle operazioni logistiche si è svolta in territorio bielorusso."
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 09:30",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
         "name": "Minsk, Bielorussia",
         "lat": 53.9,
         "lon": 27.5667
       },
-      "importance": 95,
-      "isShocking": true
-    },
-    {
-      "id": "antropic-human-pace-with-ai",
-      "title": "Superata la soglia critica: inizia l'era in cui l'uomo non tiene più il passo dell'IA",
-      "summary": "Secondo Anthropic, la cosiddetta singolarità tecnologica prevista dai pionieri del settore è ora ufficialmente in corso.",
-      "details": "Il co-fondatore Jack Clark ha dichiarato che il punto di non ritorno in cui le capacità dell'intelligenza artificiale superano definitivamente il ritmo di adattamento umano è ormai iniziato. La crescita esponenziale dei modelli pone interrogativi urgenti sulla governance globale e sul futuro del lavoro.",
-      "keyPoints": [
-        "Dichiarazioni ufficiali dei vertici di Anthropic sulla singolarità",
-        "Crescita dei sistemi oltre la velocità di elaborazione umana",
-        "Necessità di nuove regole per il controllo tecnologico"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "16 Dic • 09:30",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-      "category": "scienza-tech",
-      "importance": 92,
-      "isShocking": true
-    },
-    {
-      "id": "istat-inflazione-novembre",
-      "title": "Istat: inflazione di novembre rivista al ribasso al 5,4%, rallenta il carrello della spesa",
-      "summary": "L'indice Nic segna un calo congiunturale dello 0,4%, mentre i beni alimentari ad alta frequenza frenano al più 2,2%.",
-      "details": "L'Istituto nazionale di statistica ha confermato la decelerazione dei prezzi al consumo per il mese di novembre, con una stima definitiva leggermente inferiore alle attese preliminari. Segnali positivi arrivano dal carrello della spesa, i cui aumenti su base annua mostrano una marcata attenuazione.",
-      "keyPoints": [
-        "Tasso d'inflazione generale ridotto al 5,4% annuo",
-        "Carrello della spesa in frenata al più 2,2%",
-        "Variazione congiunturale mensile negativa dello 0,4%"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 11:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/istat-inflazione-novembre-a-54-stime-riviste-al-ribasso_9354568d-7daa-420a-b1d2-1734f818dde3.html",
-      "category": "economia",
       "importance": 88,
       "isShocking": false
     },
     {
-      "id": "inps-deliveroo-contributi",
-      "title": "L'Inps chiede 700 milioni a Deliveroo per contributi omessi ai fattorini",
-      "summary": "L'azienda respinge con forza la richiesta definendola irragionevole e non conforme al quadro normativo italiano.",
-      "details": "Una maxi richiesta da parte dell'Istituto previdenziale si abbatte sul colosso del food delivery. L'accusa riguarda il mancato versamento dei contributi previdenziali per i rider nel corso degli anni passati, ma la società ha annunciato battaglia legale per contestare la legittimità della pretesa.",
+      "id": "anthropic-singolarita-intelligenza-artificiale",
+      "title": "Anthropic: \"Iniziato il punto di non ritorno in cui l'uomo non tiene il passo dell'IA\"",
+      "summary": "Il co-fondatore Jack Clark conferma l'avvio della cosiddetta singolarità tecnologica prevista dagli esperti.",
+      "details": "Secondo quanto dichiarato dai vertici di Anthropic, il momento in cui le capacità dei sistemi di intelligenza artificiale superano definitivamente la velocità di adattamento e comprensione umana è ufficialmente iniziato. Un traguardo che apre scenari inediti e solleva interrogativi urgenti sulla governance globale di queste tecnologie.",
       "keyPoints": [
-        "Contestazione Inps di circa 700 milioni di euro",
-        "Verifica sui contributi previdenziali dei lavoratori della piattaforma",
-        "Netta chiusura dell'azienda che parla di richiesta infondata"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 10:45",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/inps-chiede-700-milioni-a-deliveroo-contributi-omessi_44bd0315-ebac-4c80-8e7a-97190695a008.html",
-      "category": "economia",
-      "importance": 85,
-      "isShocking": false
-    },
-    {
-      "id": "cagliari-calcio-proprieta-americana",
-      "title": "Il Cagliari Calcio passa interamente alla cordata americana guidata da Gupta",
-      "summary": "Conclusa l'acquisizione del club rossoblù, mentre il presidente uscente Giulini rimarrà all'interno del consiglio di amministrazione.",
-      "details": "È stato formalizzato il passaggio di proprietà del Cagliari Calcio nelle mani di investitori statunitensi, con Phrasant Gupta che assume la carica di presidente. La gestione operativa continuerà a mantenere un forte legame con il territorio sardo, garantendo continuità alla struttura societaria.",
-      "keyPoints": [
-        "Intero capitale sociale ceduto al gruppo statunitense",
-        "Phrasant Gupta nominato nuovo presidente del club",
-        "Tommaso Giulini confermato nel consiglio di amministrazione"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 11:10",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/agli-americani-intero-capitale-cagliari-calcio-phrasant-gupta-presidente_c119c3f4-bc44-4073-a73e-916d61c78b48.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 82,
-      "isShocking": false
-    },
-    {
-      "id": "nba-spurs-wemby",
-      "title": "Nba, show di Wembanyama: quindici punti consecutivi e vittoria per i San Antonio Spurs",
-      "summary": "Il talento francese domina l'ultimo quarto di gioco, mentre a Portland si registrano le espulsioni di Jokic e Morant.",
-      "details": "Una prestazione straordinaria del giovane fenomeno dei San Antonio Spurs ha ribaltato le sorti dell'incontro grazie a un parziale impressionante nel finale di gara. La notte NBA è stata inoltre caratterizzata da momenti di grande tensione in Oregon, culminati con l'allontanamento dal campo di due stelle.",
-      "keyPoints": [
-        "Parziale decisivo di 15 punti firmato da Wembanyama",
-        "Spurs trascinati al successo nel quarto periodo",
-        "Espulsioni eccellenti di Nikola Jokic e Ja Morant"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 09:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/16/nba-15-punti-di-fila-per-chiudere-il-match-wemby-fa-volare-spurs_7f31e7ed-a804-4e16-9daf-51cd346f3518.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "importance": 79,
-      "isShocking": false
-    },
-    {
-      "id": "trump-g20-summit-russia-ukraine",
-      "title": "Trump chiude il G20: \"Putin vuole un accordo, Zelensky invece no\"",
-      "summary": "Il vertice internazionale si è concluso con accesi dibattiti sull'Ucraina e profondhe divisioni sulla regolamentazione dell'intelligenza artificiale.",
-      "details": "Durante la conferenza stampa di chiusura del G20, l'ex presidente statunitense Donald Trump ha puntato il dito contro la leadership di Kiev, sostenendo che Mosca sarebbe pronta a trattare. Il vertice ha evidenziato notevoli spaccature tra gli Stati Uniti e i tradizionali alleati occidentali.",
-      "keyPoints": [
-        "Dichiarazioni al vetriolo sulla disponibilità negoziale ucraina",
-        "Stallo sui temi legati alla regolamentazione globale dell'IA",
-        "Emerse forti distanze geopolitiche tra Washington e gli alleati"
+        "La previsione teorica della singolarità tecnologica starebbe trovando riscontro nella realtà operativa.",
+        "Cresce la pressione sulla comunità internazionale per definire standard di controllo più rigidi."
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "16 Dic • 08:30",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+      "publishedAt": "16 Dic • 08:45",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
-        "name": "Rio de Janeiro, Brasile",
-        "lat": -22.9068,
-        "lon": -43.1729
+        "name": "San Francisco, Stati Uniti",
+        "lat": 37.7749,
+        "lon": -122.4194
       },
       "importance": 90,
-      "isShocking": false
+      "isShocking": true
     },
     {
-      "id": "afd-remigration-office-saxony-anhalt",
-      "title": "Germania, l'AfD annuncia la creazione di un ufficio per la 'rimigrazione' in Sassonia-Anhalt",
-      "summary": "Il nuovo leader statale Ulrich Siegmund ha presentato un pacchetto di misure restrittive nel suo primo discorso ufficiale.",
-      "details": "La svolta politica in Sassonia-Anhalt prende una piega controversa con l'annuncio della fondazione di un dipartimento governativo dedicato all'allontanamento dei migranti. La proposta ha scatenato immediate proteste e dure critiche da parte delle opposizioni democratiche in tutto il Paese.",
-      "keyPoints": [
-        "Annuncio ufficiale del premier regionale dell'AfD",
-        "Contenuti fortemente restrittivi sul fronte dell'immigrazione",
-        "Forte preoccupazione espressa dai partiti di governo federali"
-      ],
+      "id": "afd-rimigrazione-sassonia-anhalt",
+      "title": "Germania, leader AfD in Sassonia-Anhalt annuncia un ufficio per la 'rimigrazione'",
+      "summary": "Ulrich Siegmund presenta linee guida radicali e piani migratori controversi nel suo primo discorso ufficiale.",
+      "details": "Il panorama politico tedesco registra nuove tensioni dopo l'insediamento del leader dell'AfD in Sassonia-Anhalt, Ulrich Siegmund. Nel suo primo intervento programmatico, ha annunciato la creazione di un dipartimento specifico volto a organizzare politiche di rimigrazione, scatenando immediate reazioni di condanna da parte delle opposizioni e dei partiti di governo a Berlino.",
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "16 Dic • 09:15",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+      "publishedAt": "16 Dic • 07:20",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
         "name": "Magdeburgo, Germania",
         "lat": 52.1205,
         "lon": 11.6276
       },
+      "importance": 79,
+      "isShocking": false
+    },
+    {
+      "id": "leonardo-ultima-cena-biglietti-prezzi",
+      "title": "Ultima Cena di Leonardo: accesso più semplice ma tariffe più alte a Milano",
+      "summary": "Il museo che ospita il capolavoro rinascimentale aumenterà i posti giornalieri applicando un rincaro sui biglietti.",
+      "details": "Per far fronte alla massiccia richiesta turistica internazionale, la gestione del celebre cenacolo vinciano ha annunciato un piano di riorganizzazione degli ingressi. Saranno aumentati i posti disponibili ogni giorno, ma la misura sarà accompagnata da un incremento del costo dei tagliandi d'accesso per sostenere la tutela del sito.",
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 06:10",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Milano, Italia",
+        "lat": 45.4642,
+        "lon": 9.19,
+        "country": "Italia"
+      },
+      "importance": 72,
+      "isShocking": false
+    },
+    {
+      "id": "emendamento-governo-lavoratrici-madri",
+      "title": "Manovra, il governo dimezza la maxi-deduzione per le lavoratrici madri",
+      "summary": "Con un emendamento esecutivo l'agevolazione passa dal 180 al 140%, recuperando circa 280 milioni di euro.",
+      "details": "Novità nei conti pubblici con l'intervento dell'esecutivo sulla legge di bilancio. La riduzione della misura premiale dedicata alle madri lavoratrici consentirà di liberare risorse finanziarie stimate in quasi 280 milioni di euro, mossa che ha immediatamente riacceso il dibattito politico sulla tenuta del welfare familiare.",
+      "keyPoints": [
+        "La percentuale della deduzione fiscale scende dal 180% al 140%.",
+        "L'operazione punta a riequilibrare i fondi stanziati nel testo della manovra."
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 11:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/emendamento-governo-alla-manovra-si-dimezza-maxi-deduzione-per-le-lavoratrici-madri_a8174202-9692-45bf-ac83-34498ad4844a.html",
+      "category": "economia",
+      "importance": 84,
+      "isShocking": false
+    },
+    {
+      "id": "infrazione-ue-italia-vigilanza-bancaria",
+      "title": "Nuove norme di vigilanza bancaria, Bruxelles apre una procedura d'infrazione contro l'Italia",
+      "summary": "La Commissione Europea contesta il recepimento insufficiente della direttiva comunitaria Crd6.",
+      "details": "L'Unione Europea ha formalizzato un nuovo rilievo nei confronti dell'Italia in merito all'adeguamento normativo del settore creditizio. Secondo i tecnici comunitari, le misure adottate finora per recepire la direttiva Crd6 sulla vigilanza bancaria non risultano pienamente conformi agli standard richiesti dal mercato unico.",
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 10:40",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/infrazione-ue-allitalia-sulle-nuove-norme-di-vigilanza-bancaria_421f7dfe-2c09-4399-aca4-0b35eba98c38.html",
+      "category": "economia",
+      "importance": 80,
+      "isShocking": false
+    },
+    {
+      "id": "ue-procedura-case-green",
+      "title": "Direttiva 'Case Green', Bruxelles fa avanzare la procedura d'infrazione contro l'Italia",
+      "summary": "Coinvolti altri nove Paesi membri. Il governo italiano avrà due mesi di tempo per evitare il rinvio alla Corte di Giustizia.",
+      "details": "La stretta ecologica europea non accenna a rallentare. La Commissione ha deciso di far progredire l'iter di infrazione sul dossier relativo all'efficientamento energetico degli edifici, accomunando l'Italia ad altre nove nazioni inadempienti. Si apre ora una finestra temporale di sessanta giorni per presentare osservazioni e scongiurare l'apertura di un contenzioso legale.",
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 10:12",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lue-porta-avanti-linfrazione-allitalia-sulle-case-green_f95f34ab-6aac-4612-b7a9-eacaa9435f57.html",
+      "category": "economia",
       "importance": 83,
       "isShocking": false
     },
     {
-      "id": "israel-eu-repair-relations",
-      "title": "Israele e Unione Europea: i capi della diplomazia promettono di riparare i rapporti",
-      "summary": "Incontro all'insegna del dialogo costruttivo sulla crisi a Gaza e sulle tensioni legate ai coloni in Cisgiordania.",
-      "details": "Il capo della politica estera dell'UE e il ministro degli Esteri israeliano hanno tenuto colloqui definiti costruttivi per rilanciare la cooperazione bilaterale. L'obiettivo comune è attenuare le divergenze diplomatiche e affrontare con maggiore coordinamento l'emergenza umanitaria in Medio Oriente.",
-      "keyPoints": [
-        "Clima disteso tra i rappresentanti diplomatici europei e israeliani",
-        "Focus sul conflitto nella Striscia di Gaza",
-        "Riapertura del canale di dialogo sui territori della Cisgiordania"
-      ],
+      "id": "sviluppo-sostenibile-nord-sud-asvis",
+      "title": "ASviS: \"Sviluppo sostenibile, il Nord frena mentre il Sud recupera solo in parte\"",
+      "summary": "Secondo l'ultimo report dell'alleanza, l'Italia rischia una fase di stagnazione generale dopo la spinta del Pnrr.",
+      "details": "Il quadro dello sviluppo sostenibile nel Paese evidenzia forti disuguaglianze territoriali. Mentre le regioni settentrionali mostrano segnali di rallentamento economico e ambientale, il Mezzogiorno registra una ripresa disomogenea che non basta a colmare il divario strutturale, lasciando intravedere rischi di stagnazione complessiva post-Pnrr.",
       "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "16 Dic • 07:45",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-      "category": "esteri",
-      "location": {
-        "name": "Bruxelles, Belgio",
-        "lat": 50.8503,
-        "lon": 4.3517
-      },
-      "importance": 78,
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 09:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/sviluppo-sostenibile-il-nord-rallenta-sud-recupera-solo-in-parte_c440aa78-0a0f-4d6d-a7ca-c39f69999be7.html",
+      "category": "economia",
+      "importance": 76,
       "isShocking": false
     },
     {
-      "id": "bianca-balti-adhd",
-      "title": "Bianca Balti si racconta: \"La vita mi ha stupito, ho scoperto di avere l'Adhd\"",
-      "summary": "La modella si confessa in un'intervista parlando del suo percorso di accettazione e di riconciliazione con il passato.",
-      "details": "In una profonda riflessione pubblica, Bianca Balti ha condiviso la diagnosi di deficit di attenzione e iperattività ricevuta in età adulta. Un tassello che le ha permesso di comprendere meglio se stessa e di perdonare episodi e dinamiche della propria vita personale.",
-      "keyPoints": [
-        "La diagnosi di Adhd arrivata in età adulta",
-        "Il racconto intimo pubblicato su Vanity Fair",
-        "Un percorso di guarigione e riconciliazione interiore"
-      ],
+      "id": "aliexpress-piano-prodotti-illegali-ue",
+      "title": "AliExpress presenta un piano anti-contraffazione, via libera dalla Commissione Europea",
+      "summary": "Misure più rigide sui controlli dei venditori terzi in Europa entro il mese di settembre del 2027.",
+      "details": "La piattaforma di e-commerce globale ha sottoscritto un accordo con Bruxelles per potenziare la sicurezza dei consumatori digitali. Il programma prevede verifiche stringenti sull'identità dei commercianti e sistemi automatizzati per arginare la diffusione di merci illegali e contraffatte all'interno del mercato comunitario.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 18:30",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 09:15",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/da-aliexpress-piano-contro-vendita-di-prodotti-illegali-in-ue-ok-da-bruxelles_b1bb7174-534e-46f0-88ab-001bac2bfe63.html",
+      "category": "economia",
+      "importance": 75,
+      "isShocking": false
+    },
+    {
+      "id": "bianca-balti-rivelazione-adhd",
+      "title": "Bianca Balti si racconta: \"La vita mi ha stupito, ho scoperto di avere l'ADHD\"",
+      "summary": "In una lunga intervista la modella spiega come questa diagnosi le abbia permesso di riconciliarsi con il proprio passato.",
+      "details": "La nota modella italiana ha condiviso con il pubblico una pagina molto intima della sua vita personale, rivelando di aver ricevuto in età adulta una diagnosi di deficit di attenzione e iperattività. Un percorso di consapevolezza che l'ha aiutata a rielaborare le esperienze vissute e a trovare una nuova serenità interiore.",
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 12:00",
       "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html",
       "category": "cronaca",
       "importance": 65,
       "isShocking": false
     },
     {
-      "id": "raffaella-carra-mostra-roma",
-      "title": "Raffaella Carrà in una grande mostra a Roma al Museo delle Civiltà",
-      "summary": "Dal 26 gennaio al 15 aprile un percorso espositivo celebra l'icona che ha rivoluzionato la televisione e la cultura italiana.",
-      "details": "La capitale si prepara a rendere omaggio all'indimenticabile showgirl con una rassegna inedita che ripercorre la sua straordinaria carriera artistica e il costume nazionale. Abiti di scena, materiali multimediali e testimonianze racconteranno l'impatto culturale globale della Carrà.",
-      "keyPoints": [
-        "Mostra ufficiale al Museo delle Civiltà di Roma",
-        "Apertura al pubblico dal 26 gennaio al 15 aprile",
-        "Omaggio ai costumi e alle tappe storiche della televisione"
-      ],
+      "id": "met-new-york-mostra-omero-ulisse",
+      "title": "Il mare di Omero in mostra al Metropolitan Museum di New York",
+      "summary": "Protagonisti i reperti archeologici italiani, con il debutto negli Stati Uniti dello Zeus di Ugento.",
+      "details": "L'arte e la storia antica del Bel Paese conquistano la scena internazionale nella prestigiosa sede museale di New York. L'esposizione ripercorre le rotte mitologiche di Ulisse ed Ercole attraverso tesori inestimabili provenienti da siti archeologici d'eccellenza come Selinunte e Vulci, celebrando il patrimonio culturale classico.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 16:00",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/15/raffaella-carra-mostra-a-roma-per-raccontare-lartista-che-ha-cambiato-tv-e-cultura_172acc00-74dd-4af2-b86e-133a5add91ae.html",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 11:30",
+      "url": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/15/al-met-in-mostra-il-mare-omero-sulle-rotte-di-ulisse-ed-ercole_85979288-360e-49a7-9d6a-9b9632cbfad2.html",
       "category": "cronaca",
       "importance": 70,
       "isShocking": false
     },
     {
-      "id": "dionne-warwick-retirement",
-      "title": "Dionne Warwick dice addio alle scene dopo oltre sessant'anni di carriera",
-      "summary": "La celebre cantante, 86 anni, aveva già annullato un concerto lo scorso autunno a New York per motivi di salute.",
-      "details": "Una delle voci più amate della musica internazionale ha deciso di ritirarsi ufficialmente dall'attività dal vivo. Con una carriera costellata di successi senza tempo, la leggendaria interprete chiude un capitolo fondamentale della storia della musica pop e soul.",
-      "keyPoints": [
-        "Ritiro ufficiale dalle scene musicali all'età di 86 anni",
-        "Oltre sei decenni di successi e brani immortali",
-        "I problemi di salute che avevano già portato alla cancellazione dei live"
-      ],
+      "id": "ioleggoperche-record-donazioni-libri",
+      "title": "#ioleggoperché, nuovo record storico con oltre 713mila volumi donati",
+      "summary": "Grande successo per la campagna nazionale di promozione della lettura nelle scuole italiane.",
+      "details": "L'iniziativa solidale dedicata alle biblioteche scolastiche ha superato ogni precedente risultato, registrando donazioni record di libri in tutto il Paese. Tra i titoli più scelti dai lettori figurano opere per ragazzi e romanzi di grande popolarità, confermando l'attenzione crescente della cittadinanza verso la cultura giovanile.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 15:20",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/15/dionne-warwick-va-in-pensione-dopo-oltre-60-anni_7f70b0af-9907-4649-9913-d29a65a5e3ff.html",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 11:15",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/ioleggoperche-nuovo-record-di-donazioni-per-un-totale-di-oltre-713.000-volumi_a6fb08f8-7753-4aa5-8731-be970b6c6164.html",
       "category": "cronaca",
-      "importance": 72,
+      "importance": 68,
       "isShocking": false
     },
     {
-      "id": "amplifon-marchio-storico",
-      "title": "Amplifon inserita nel registro dei marchi storici di interesse nazionale",
-      "summary": "Il prestigioso riconoscimento premia oltre settantacinque anni di eccellenza nell'innovazione e nei servizi dedicati all'udito.",
-      "details": "Il Ministero delle Imprese e del Made in Italy ha ufficializzato l'ingresso del marchio nel registro speciale dedicato alle aziende che hanno fatto la storia economica del Paese. Un traguardo che certifica la solidità e la leadership globale del gruppo italiano.",
-      "keyPoints": [
-        "Riconoscimento ufficiale come marchio storico nazionale",
-        "Celebrazione di oltre 75 anni di attività industriale",
-        "Orgoglio italiano per l'innovazione nel settore sanitario"
-      ],
+      "id": "dionne-warwick-ritiro-scene",
+      "title": "Dionne Warwick dice addio alle scene dopo oltre sessant'anni di carriera",
+      "summary": "La celebre cantante statunitense si ritira ufficialmente all'età di 86 anni.",
+      "details": "La leggendaria voce della musica internazionale ha annunciato la sua decisione di chiudere la sfolgorante carriera artistica. La scelta arriva dopo mesi di riflessione e la cancellazione di alcuni impegni dal vivo programmati nei mesi scorsi, ponendo fine a un percorso musicale durato più di sei decenni.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 10:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/amplifon-diventa-marchio-storico-di-interesse-nazionale_803003d4-8e20-47e1-98c3-e15869a061e8.html",
-      "category": "economia",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 10:50",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/15/dionne-warwick-va-in-pensione-dopo-oltre-60-anni_7f70b0af-9907-4649-9913-d29a65a5e3ff.html",
+      "category": "cronaca",
       "importance": 74,
       "isShocking": false
     },
     {
-      "id": "adusbef-caroviveri-natale",
-      "title": "Adusbef lancia l'allarme: sul pranzo di Natale si abbatte una stangata da cento milioni",
-      "summary": "A causa dell'inflazione dei beni alimentari freschi, ortaggi e frutta registrano rincari record che pesano sulle feste.",
-      "details": "Le associazioni dei consumatori denunciano i forti rincari dei prodotti tipici della tradizione natalizia. Pomodori, peperoni e fragole guidano i listini dei prezzi al rialzo, mettendo a dura prova il budget delle famiglie italiane in vista delle festività di fine anno.",
-      "keyPoints": [
-        "Stangata stimata in 100 milioni di euro complessivi",
-        "Impennata dei prezzi per ortaggi freschi e primizie",
-        "Richiesta di maggiori controlli sui canali di distribuzione"
-      ],
+      "id": "raffaella-carra-mostra-roma",
+      "title": "Roma celebra Raffaella Carrà con una grande mostra al Museo delle Civiltà",
+      "summary": "Dal 26 gennaio al 15 aprile un percorso espositivo per raccontare l'icona che ha rivoluzionato la televisione.",
+      "details": "La capitale si prepara a rendere omaggio a una delle figure più amate dello spettacolo italiano e internazionale. La rassegna ripercorrerà l'impatto culturale, lo stile inconfondibile e la carriera pionieristica della showgirl che ha saputo ridefinire i codici della televisione e del costume.",
       "readTime": "2 min",
-      "source": "ANSA.it",
+      "source": "Primo piano ANSA - ANSA.it",
       "publishedAt": "16 Dic • 09:40",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/adusbef-sul-pranzo-di-natale-si-abbatte-una-stangata-da-100-milioni-di-euro_4d18744c-7912-42e7-8318-8402e95de146.html",
-      "category": "economia",
-      "importance": 76,
-      "isShocking": false
-    },
-    {
-      "id": "google-lyria-music-ai",
-      "title": "Google annuncia Lyria 4: la nuova intelligenza artificiale musicale con più controllo creativo",
-      "summary": "Il team di DeepMind rilascia un modello avanzato pensato per offrire agli artisti strumenti espressivi inediti.",
-      "details": "La tecnologia generativa applicata alla musica fa un ulteriore balzo in avanti con l'introduzione di Lyria 4. Google punta a fornire ai produttori e ai creativi un controllo granulare sulle composizioni, bilanciando innovazione tecnologica e tutela del diritto d'autore.",
-      "keyPoints": [
-        "Sviluppato dal team avanzato di Google DeepMind",
-        "Maggiore personalizzazione e controllo sulle melodie",
-        "Nuove opportunità per la produzione artistica digitale"
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "16 Dic • 08:00",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "category": "scienza-tech",
-      "importance": 80,
-      "isShocking": false
-    },
-    {
-      "id": "fda-blood-test-cancer",
-      "title": "Test del sangue per tumori multipli approvato dalla FDA, ma gli esperti frenano",
-      "summary": "L'esame da ottocento dollari solleva timori nella comunità scientifica per il rischio elevato di falsi positivi e negativi.",
-      "details": "L'agenzia federale statunitense ha dato il via libera a un innovativo test diagnostico precoce su base ematica per vari tipi di cancro. Numerosi oncologi hanno tuttavia espresso perplessità circa l'affidabilità clinica e le possibili conseguenze psicologiche per i pazienti.",
-      "keyPoints": [
-        "Approvazione controversa da parte della FDA statunitense",
-        "Costo del test fissato intorno agli ottocento dollari",
-        "Preoccupazioni mediche sui rischi legati a diagnosi errate"
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "16 Dic • 07:30",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "category": "scienza-tech",
-      "importance": 84,
-      "isShocking": false
-    },
-    {
-      "id": "khelif-pugilato-professionismo",
-      "title": "Pugilato, Imane Khelif torna sul ring e vince all'esordio tra i professionisti",
-      "summary": "La campionessa olimpica supera il momento di grande sofferenza e bagna il debutto con un successo: \"È un sogno\".",
-      "details": "A due anni di distanza dalle polemiche che l'avevano travolta ai Giochi olimpici di Parigi, la pugile algerina ha inaugurato la sua nuova carriera professionistica con una vittoria convincente. Un traguardo che ripaga i sacrifici affrontati fuori e dentro il quadrato.",
-      "keyPoints": [
-        "Esordio vincente nel circuito del pugilato professionistico",
-        "Il riscatto dopo le polemiche e le difficoltà del 2024",
-        "Dichiarazioni cariche di emozione nel post-match"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 11:15",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/pugilato-khelif-torna-dopo-due-anni-e-vince-allesordio-tra-le-pro_3b25fe6c-70bf-4edf-b6a6-4b49ce5c6091.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "importance": 81,
-      "isShocking": false
-    },
-    {
-      "id": "bremer-juventus-messaggio",
-      "title": "Juventus, Bremer rompe il silenzio: \"Difficile trovare le parole, ma lotterò ancora per questi colori\"",
-      "summary": "Il difensore brasiliano affida ai social un messaggio di incoraggiamento dopo il delicato momento vissuto dalla squadra.",
-      "details": "Attraverso un post pubblicato sui propri canali ufficiali, il difensore bianconero ha voluto serrare i ranghi e ringraziare i tifosi. Un'attestazione di attaccamento alla maglia in un frangente stagionale particolarmente complesso per il club.",
-      "keyPoints": [
-        "Messaggio social condiviso dal centrale brasiliano",
-        "Rinnovato impegno per la causa della Juventus",
-        "Attestato di vicinanza all'ambiente bianconero"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 10:20",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/serie-a-bremer-difficile-trovare-le-parole-ma-lottero-ancora-per-la-juve_aef6a2d4-7bcc-49cf-a4b6-ac911dff2d33.html",
-      "category": "sport",
-      "subCategory": "calcio",
+      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/15/raffaella-carra-mostra-roma-per-raccontare-lartista-che-ha-cambiato-tv-e-cultura_172acc00-74dd-4af2-b86e-133a5add91ae.html",
+      "category": "cronaca",
       "importance": 73,
       "isShocking": false
     },
     {
-      "id": "principe-william-premier-league",
-      "title": "Principe William critico sulla Premier League: \"Le regole finanziarie non sono adeguate\"",
-      "summary": "Il celebre tifoso dell'Aston Villa interviene nel dibattito sulla sostenibilità economica del calcio inglese.",
-      "details": "Nel corso di un intervento pubblico, il principe William ha espresso forti perplessità sull'attuale sistema di regolamentazione finanziaria del massimo campionato inglese, sottolineando come le normative vigenti non garantiscano equità e parità di condizioni tra tutti i club.",
-      "keyPoints": [
-        "Critiche aperte alle regole economiche della Premier League",
-        "Riferimento alla disparità di trattamento tra le squadre",
-        "Intervento del duca di Cambridge in veste di grande appassionato"
-      ],
+      "id": "fda-approva-test-sangue-cancro",
+      "title": "La FDA approva un test del sangue per molteplici tumori ma gli esperti frenano",
+      "summary": "Il nuovo esame dal costo di 800 dollari solleva perplessità nella comunità scientifica per il rischio di falsi positivi.",
+      "details": "L'agenzia federale statunitense ha dato il via libera a uno strumento diagnostico avanzato in grado di rilevare diversi tipi di cancro attraverso un semplice prelievo ematico. Tuttavia, numerosi specialisti hanno espresso preoccupazione per l'affidabilità clinica, evidenziando il pericolo di generare inutili allarmi o pericolose omissioni.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 09:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/il-principe-william-le-regole-finanziarie-della-premier-non-sono-adeguate_e9f6ed9b-51a5-4876-800f-786082195a6d.html",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 11:20",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "category": "scienza-tech",
+      "importance": 85,
+      "isShocking": false
+    },
+    {
+      "id": "google-annuncia-lyria-quattro-ai",
+      "title": "Google DeepMind svelata Lyria 4, l'intelligenza artificiale dedicata alla musica",
+      "summary": "Il nuovo modello offre agli autori un controllo creativo senza precedenti nella produzione sonora.",
+      "details": "La divisione di ricerca avanzata di Google ha introdotto una nuova versione del proprio software generativo musicale. Progettato per integrarsi nei flussi di lavoro degli artisti, il sistema punta a espandere le possibilità espressive offrendo parametri di personalizzazione avanzati e maggiore aderenza stilistica.",
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 10:05",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "category": "scienza-tech",
+      "importance": 78,
+      "isShocking": false
+    },
+    {
+      "id": "wikipedia-costi-server-intelligenza-artificiale",
+      "title": "Wikipedia in difficoltà: l'uso massiccio dell'IA triplica i costi di gestione",
+      "summary": "La Wikimedia Foundation fa i conti con l'aumento delle spese per mantenere operativi i propri server.",
+      "details": "L'aumento della domanda di dati da parte dei sistemi di intelligenza artificiale sta avendo ripercussioni pesanti sulle infrastrutture digitali del sapere libero. Lo scraping intensivo e la richiesta di hardware avanzato hanno fatto impennare i costi di manutenzione per la fondazione che gestisce le migliaia di server nel mondo.",
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 09:00",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "category": "scienza-tech",
+      "importance": 81,
+      "isShocking": false
+    },
+    {
+      "id": "artico-2026-record-acidificazione-oceani",
+      "title": "Clima, l'Artico registra nuovi record di verde e preoccupante acidificazione nel 2026",
+      "summary": "Il bacino pacifico dell'oceano artico mostra per la prima volta condizioni estese di corrosività delle acque.",
+      "details": "Il report sullo stato dell'ecosistema artico conferma l'accelerazione dei mutamenti climatici nella regione boreale. Oltre all'aumento della vegetazione legata al riscaldamento delle temperature, gli scienziati segnalano un peggioramento critico dell'acidificazione marina che minaccia la biodiversità locale.",
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 08:15",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "category": "scienza-tech",
+      "importance": 86,
+      "isShocking": false
+    },
+    {
+      "id": "serie-a-designazioni-arbitrali-sedicesima",
+      "title": "Serie A, designazioni arbitrali della 16ª giornata: Colombo per Roma-Juves, Marinelli a San Siro",
+      "summary": "Scelti i direttori di gara per il prossimo turno di campionato, con big match delicati in vetta e in coda.",
+      "details": "L'AIA ha reso note le designazioni arbitrali per il turno imminente del massimo campionato di calcio italiano. Sarà Colombo a dirigere la supersfida tra Roma e Juventus, mentre a Marinelli è affidato il match tra Milan e Como. L'atteso posticipo tra Atalanta e Napoli vedrà invece in campo la direzione di Mariani.",
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 12:10",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/serie-a-ce-colombo-per-roma-juventus-marinelli-arbitrera-milan-como_0a298988-4572-47e0-be1a-bc6047aa150f.html",
+      "category": "sport",
+      "subCategory": "calcio",
+      "importance": 82,
+      "isShocking": false
+    },
+    {
+      "id": "conference-league-sarri-atalanta",
+      "title": "Conference League, Sarri avvisa l'Atalanta: \"I playoff sarebbero una trappola mortale\"",
+      "summary": "Il tecnico nerazzurro richiama la squadra alla massima concentrazione in vista della doppia sfida contro il Mjällby.",
+      "details": "Alla vigilia dei prossimi impegni europei, l'allenatore dell'Atalanta Maurizio Sarri ha voluto mantenere alta la tensione all'interno dello spogliatoio. Nelle sue dichiarazioni alla stampa, ha sottolineato l'importanza di affrontare gli avversari svedesi con umiltà e determinazione assoluta per evitare complicazioni impreviste nel cammino continentale.",
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 11:45",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/conference-league-sarri-i-playoff-sarebbero-una-trappola-mortale_7e527700-5e44-40a6-85db-b52972cc3b31.html",
       "category": "sport",
       "subCategory": "calcio",
       "importance": 77,
       "isShocking": false
     },
     {
-      "id": "met-museum-mostra-omerica",
-      "title": "Il mare di Omero e le rotte di Ulisse sbarcano al Metropolitan Museum di New York",
-      "summary": "Il prestigioso Zeus di Ugento debutta negli Stati Uniti, ponendo l'archeologia italiana al centro della scena culturale globale.",
-      "details": "Una grande esposizione inaugurata al MET celebra i miti omerici attraverso reperti straordinari provenienti dai siti archeologici di Selinunte e Vulci. L'iniziativa conferma il ruolo trainante della diplomazia culturale italiana Oltreoceano.",
-      "keyPoints": [
-        "Debutto americano per il celebre reperto del Zeus di Ugento",
-        "Coinvolgimento dei tesori archeologici di Selinunte e Vulci",
-        "Grande affluenza di pubblico e critica a New York"
-      ],
+      "id": "malago-risposta-buonfiglio-cimici",
+      "title": "Caso cimici, Malagò replica: \"Ho denunciato subito, questione di stile\"",
+      "summary": "Il presidente del Coni risponde alle polemiche sulle modalità di gestione della vicenda giudiziaria.",
+      "details": "Il dibattito interno al mondo dello sport italiano si infiamma attorno alle dichiarazioni incrociate tra i vertici istituzionali. Dopo le osservazioni di Buonfiglio, Giovanni Malagò ha difeso la propria linea di condotta ribadendo di aver scelto la via della denuncia immediata alle autorità competenti senza ricorrere alla cassa di risonanza mediatica.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 17:00",
-      "url": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/15/al-met-in-mostra-il-mare-di-omero-sulle-rotte-di-ulisse-ed-ercole_85979288-360e-49a7-9d6a-9b9632cbfad2.html",
-      "category": "cronaca",
-      "importance": 71,
-      "isShocking": false
-    },
-    {
-      "id": "wikipedia-ai-hardware-costs",
-      "title": "Wikipedia travolta dai costi dell'IA: triplicata la spesa per l'hardware e i server",
-      "summary": "La Wikimedia Foundation deve far fronte a pesanti investimenti per gestire migliaia di macchine messe a dura prova dallo scraping.",
-      "details": "L'enorme mole di dati richiesta per addestrare i modelli di intelligenza artificiale sta gravando pesantemente sulle infrastrutture di Wikipedia. I costi di gestione dei duemilacinquecento server di proprietà sono quadruplicati, costringendo la fondazione a ripensare le strategie di sostenibilità.",
-      "keyPoints": [
-        "Costi hardware triplicati a causa della domanda tecnologica",
-        "Pressione insostenibile sui server causata dallo scraping dei dati",
-        "Necessità di nuove tutele per l'enciclopedia libera online"
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "16 Dic • 06:45",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "category": "scienza-tech",
-      "importance": 86,
-      "isShocking": false
-    },
-    {
-      "id": "arctic-greening-acidification-2026",
-      "title": "Artico da record nel 2026: registrati livelli storici di inverdimento e acidificazione oceanica",
-      "summary": "Il Bacino del Pacifico artico diventa la prima area marina estesa a subire gravi condizioni corrosive per gli ecosistemi.",
-      "details": "Il nuovo rapporto scientifico sull'Artico evidenzia l'accelerazione dei cambiamenti climatici nella regione polare. L'aumento della vegetazione si accompagna a un preoccupante deterioramento della chimica delle acque oceaniche, con impatti diretti sulla fauna marina.",
-      "keyPoints": [
-        "Inverdimento record registrato su tutta la fascia artica",
-        "Acidificazione acuta rilevata nel Bacino del Pacifico settentrionale",
-        "Allarme degli scienziati per la rapidità del riscaldamento polare"
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "16 Dic • 06:15",
-      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "category": "scienza-tech",
-      "importance": 89,
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 10:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/malago-cimici-ho-denunciato-subito-non-ho-reso-pubblico-per-questione-di-stile_f4dd64b7-f556-4e27-bcbf-189ecc8c7ac6.html",
+      "category": "sport",
+      "subCategory": "generale",
+      "importance": 75,
       "isShocking": false
     }
   ]
