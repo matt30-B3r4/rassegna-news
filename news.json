@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T03:38:35.239407+01:00",
-  "editionLabel": "Aggiornato 16/12/2026 • 03:38",
+  "updatedAt": "2026-12-16T05:40:18.734008+01:00",
+  "editionLabel": "Aggiornato 16/12/2026 • 05:40",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,22 +271,81 @@
   },
   "articles": [
     {
-      "id": "russia-ukraine-prisoner-exchange",
-      "title": "Russia e Ucraina avviano il più grande scambio di prigionieri della guerra",
-      "summary": "La prima fase dello scambio si è svolta in Bielorussia, dopo l'accordo raggiunto durante i colloqui ad Abu Dhabi.",
-      "details": "Un nuovo spiraglio di dialogo si apre sul fronte orientale con l'avvio del più grande scambio di prigionieri dall'inizio del conflitto. L'accordo, siglato nelle scorse settimane negli Emirati Arabi, ha trovato concreta attuazione in territorio bielorusso, coinvolgendo centinaia di detenuti in un momento di particolare tensione diplomatica internazionale.",
+      "id": "scoperta-struttura-confini-sistema-solare",
+      "title": "Scoperta un'enigmatica struttura ai confini del Sistema Solare",
+      "category": "scienza-tech",
+      "summary": "I ricercatori hanno identificato una struttura sottilissima definita 'filamento' ai margini del nostro sistema planetario. Una scoperta che apre nuovi scenari cosmologici.",
+      "details": "Gli astronomi hanno individuato una formazione straordinaria e sottilissima ai confini estremi del Sistema Solare. Gli studiosi l'hanno battezzata 'filamento' per via della sua morfologia insolita. L'analisi di questa struttura potrebbe rivelare dinamiche finora sconosciute sulla periferia del nostro sistema e sulla materia interstellare.",
       "keyPoints": [
-        "Primo blocco di prigionieri scambiato in Bielorussia",
-        "Intesa raggiunta dopo i negoziati ad Abu Dhabi",
-        "Il più grande scambio dall'inizio delle ostilità"
+        "Individuato un filamento sottilissimo ai margini del sistema",
+        "Potrebbe ridefinire la comprensione dei confini spaziali",
+        "Osservazioni in corso per chiarire la natura della struttura"
       ],
       "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "16 Dic • 03:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "importance": 85,
+      "isShocking": false,
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 20:30",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/15/scoperta-unenigmatica-struttura-ai-confini-del-sistema-solare-video_b3b8e32e-8c24-48ba-ae89-eaab2dfb2dac"
+    },
+    {
+      "id": "sonda-voyager-1-torna-a-inviare-dati",
+      "title": "La sonda Voyager 1 torna a inviare dati verso la Terra",
+      "category": "scienza-tech",
+      "summary": "La storica sonda della NASA ha ripreso le trasmissioni da una distanza impressionante, pari a un giorno luce e 25,9 miliardi di chilometri.",
+      "details": "Un nuovo successo per la missione spaziale più longeva della storia. Voyager 1 è tornata a comunicare regolarmente con il nostro pianeta, superando l'incredibile distanza di 25,9 miliardi di chilometri, l'equivalente di circa un giorno luce. Gli ingegneri della NASA continuano a monitorare i sistemi di bordo.",
+      "keyPoints": [
+        "Riprese le comunicazioni dalla distanza record di 25,9 miliardi di km",
+        "La sonda conferma la stabilità dei sistemi energetici primari",
+        "Nuovi dati preziosi per lo studio dello spazio interstellare"
+      ],
+      "readTime": "2 min",
+      "importance": 88,
+      "isShocking": false,
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 18:15",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0"
+    },
+    {
+      "id": "trump-g20-miami-putin-zelensky",
+      "title": "Vertice G20 a Miami: Trump auspica un'intesa con Putin",
       "category": "esteri",
+      "summary": "Si è concluso il vertice del G20 ospitato nel resort di Donald Trump. Al centro dei colloqui la guerra in Ucraina e le divisioni sulla regolamentazione dell'IA.",
+      "details": "Il summit di due giorni a Miami ha evidenziato profonde divergenze tra gli Stati Uniti e i partner occidentali. Donald Trump ha dichiarato che Vladimir Putin sarebbe favorevole a un accordo, puntando il dito contro la posizione del presidente ucraino Volodymyr Zelensky. Il vertice ha inoltre mostrato scarsi progressi sulle politiche globali per l'intelligenza artificiale.",
+      "keyPoints": [
+        "Chiuso il vertice G20 nel resort di Miami",
+        "Tensioni e divisioni tra Washington e gli alleati europei",
+        "Il nodo della crisi in Ucraina domina l'agenda internazionale"
+      ],
+      "readTime": "2 min",
+      "importance": 92,
       "isShocking": true,
-      "importance": 95,
+      "source": "BBC News",
+      "publishedAt": "15 Dic • 21:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Miami, Stati Uniti",
+        "lat": 25.7617,
+        "lon": -80.1918
+      }
+    },
+    {
+      "id": "russia-ucraina-grande-scambio-prigionieri",
+      "title": "Russia e Ucraina avviano il più grande scambio di prigionieri della guerra",
+      "category": "esteri",
+      "summary": "Le operazioni sono iniziate in territorio bieloruso, suggellando l'accordo raggiunto durante i negoziati preliminari tenuti ad Abu Dhabi il mese scorso.",
+      "details": "Un importante passo avanti diplomatico e umanitario tra Mosca e Kiev. Le autorità hanno dato il via alla prima fase del più massiccio scambio di prigionieri dall'inizio del conflitto armato. L'operazione logistica si sta svolgendo in Bielorussia, implementando quanto stabilito nei colloqui segreti di Abu Dhabi.",
+      "keyPoints": [
+        "In corso il più grande scambio di prigionieri del conflitto",
+        "Operazioni logistiche coordinate in Bielorussia",
+        "Frutto dei negoziati avanzati ad Abu Dhabi"
+      ],
+      "readTime": "2 min",
+      "importance": 90,
+      "isShocking": true,
+      "source": "BBC News",
+      "publishedAt": "15 Dic • 16:30",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "location": {
         "name": "Minsk, Bielorussia",
         "lat": 53.9,
@@ -294,324 +353,315 @@
       }
     },
     {
-      "id": "nvidia-capitalizzazione-crolla",
-      "title": "Nvidia dimezza la capitalizzazione e brucia 2.900 miliardi a Wall Street",
-      "summary": "La società di Jensen Huang attraversa un periodo di forte difficoltà, registrando un calo superiore al 3%.",
-      "details": "Pesanti contraccolpi sui mercati finanziari globali per il gigante dei semiconduttori e dell'intelligenza artificiale. Nvidia ha visto dimezzare il proprio valore rispetto ai massimi storici, bruciando ben 2.900 miliardi di dollari in Borsa, a causa dei crescenti dubbi sulla redditività a lungo termine degli investimenti nel settore tech.",
+      "id": "israele-ue-riparare-relazioni",
+      "title": "Israele e Unione Europea pronte a riparare le relazioni diplomatiche",
+      "category": "esteri",
+      "summary": "Clima disteso nell'incontro tra i massimi diplomatici europei e israeliani, incentrato sulla situazione a Gaza e sulle tensioni in Cisgiordania.",
+      "details": "L'alto rappresentante per la politica estera dell'UE e il ministro degli Esteri israeliano hanno tenuto un colloquio dai toni positivi, volto a ristabilire un canale di dialogo costruttivo. Sul tavolo delle trattative la gestione della crisi umanitaria nella Striscia di Gaza e il contenimento della violenza dei coloni in Cisgiordania.",
       "keyPoints": [
-        "Perdita di oltre il 3% nella seduta di Wall Street",
-        "Bruciati 2.900 miliardi di capitalizzazione",
-        "Crescono i timori sulla bolla degli investimenti in IA"
+        "Clima costruttivo tra i vertici diplomatici UE e Israele",
+        "Esaminata la situazione umanitaria a Gaza",
+        "Attenzione puntata sulla sicurezza in Cisgiordania"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 21:15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html",
-      "category": "economia",
-      "isShocking": true,
-      "importance": 92
+      "importance": 78,
+      "isShocking": false,
+      "source": "BBC News",
+      "publishedAt": "14 Dic • 19:45",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Gerusalemme, Israele",
+        "lat": 31.7683,
+        "lon": 35.2137
+      }
     },
     {
-      "id": "anthropic-ia-singolarita",
-      "title": "Per Anthropic è iniziata la singolarità: l'uomo non tiene il passo dell'IA",
-      "summary": "Il co-fondatore Jack Clark conferma che il traguardo a lungo previsto dai leader tecnologici è ormai in corso.",
-      "details": "Il dibattito sull'intelligenza artificiale raggiunge un nuovo punto di non ritorno. Secondo i vertici di Anthropic, la cosiddetta 'singolarità' — ovvero il momento in cui le capacità dei sistemi intelligenti superano definitivamente la velocità di adattamento umana — non è più una proiezione futuristica ma una realtà in fase di svolgimento.",
+      "id": "borsa-tokyo-apertura-ribasso",
+      "title": "Borsa di Tokyo in forte calo: pesano i tassi e i dubbi sull'IA",
+      "category": "economia",
+      "summary": "La piazza finanziaria giapponese apre la seduta con un ribasso dell'1,35%, condizionata dalle prospettive di tassi alti prolungati e dai rendimenti tecnologici.",
+      "details": "Giornata negativa per i mercati asiatici, guidati al ribasso dalla Borsa di Tokyo che cede l'1,35%. Gli investitori mostrano crescente nervosismo per il mantenimento di tassi di interesse elevati a lungo termine e per la sostenibilità dei massicci investimenti legati all'intelligenza artificiale.",
       "keyPoints": [
-        "Dichiarazioni ufficiali del co-fondatore Jack Clark",
-        "Superato il limite di controllo e passo umano",
-        "Nuove sfide etiche e sociali per la tecnologia"
+        "Indice di Tokyo in calo dell'1,35% in apertura",
+        "Preoccupazioni globali per la politica monetaria restrittiva",
+        "Rallentano i titoli tecnologici legati all'IA"
       ],
       "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "16 Dic • 02:30",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-      "category": "scienza-tech",
+      "importance": 76,
+      "isShocking": false,
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 03:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html"
+    },
+    {
+      "id": "nvidia-brucia-miliardi-wall-street",
+      "title": "Nvidia dimezza la capitalizzazione e brucia 2.900 miliardi",
+      "category": "economia",
+      "summary": "Il colosso dei semiconduttori guidato da Jensen Huang attraversa una fase di forte turbolenza a Wall Street, cedendo oltre il 3%.",
+      "details": "Pesanti contraccolpi per Nvidia nei mercati statunitensi. La società simbolo del boom dell'intelligenza artificiale ha visto dimezzare la propria capitalizzazione rispetto ai massimi storici, bruciando ben 2.900 miliardi di dollari di valore complessivo e accentuando i timori di una bolla tecnologica.",
+      "keyPoints": [
+        "Perdite superiori al 3% nella seduta di Wall Street",
+        "Bruciati 2.900 miliardi di dollari di capitalizzazione",
+        "Forte scetticismo sulla tenuta dei titoli tech"
+      ],
+      "readTime": "2 min",
+      "importance": 89,
       "isShocking": true,
-      "importance": 90
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 22:15",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html"
+    },
+    {
+      "id": "manovra-cancella-aumento-ires-banche",
+      "title": "Manovra: il governo cancella l'aumento dell'Ires per banche e assicurazioni",
+      "category": "economia",
+      "summary": "Depositato un emendamento che elimina l'incremento di tre punti dell'imposta sul reddito, introducendo tuttavia una stretta sui costi deducibili.",
+      "details": "Novità rilevanti per la legge di bilancio in corso di esame alla Camera. L'esecutivo ha fatto un passo indietro sull'aumento dell'Ires originariamente previsto per gli istituti bancari e le compagnie di assicurazione, compensando la misura con una revisione rigorosa dei criteri di deducibilità dei costi aziendali.",
+      "keyPoints": [
+        "Eliminato l'aumento di 3 punti dell'Ires per banche e assicurazioni",
+        "Prevista una compensazione tramite la stretta sui costi deducibili",
+        "Emendamento depositato ufficialmente dal governo"
+      ],
+      "readTime": "2 min",
+      "importance": 82,
+      "isShocking": false,
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 17:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-cancella-laumento-dellires-per-banche-e-assicurazioni_c536a3b0-0383-4e23-b249-c84b4695fcbb.html"
+    },
+    {
+      "id": "prezzo-gas-sale-amsterdam",
+      "title": "Il prezzo del gas sale a 71,25 euro al megawattora",
+      "category": "economia",
+      "summary": "Nuovo rialzo sulla piazza energetica di Amsterdam. L'indice di riferimento europeo Ttf registra un incremento dell'1,22%.",
+      "details": "I mercati energetici europei registrano una nuova fiammata dei prezzi. Sulla borsa di Amsterdam, il future del gas naturale scambiato sull'indice Ttf ha chiuso la sessione a quota 71,25 euro al megawattora, segnando un guadagno percentuale dell'1,22% spinto dalle previsioni meteorologiche invernali.",
+      "keyPoints": [
+        "Quotazione del gas a 71,25 euro al megawattora",
+        "Indice Ttf in rialzo dell'1,22% ad Amsterdam",
+        "Massima attenzione sulle scorte in vista del pieno inverno"
+      ],
+      "readTime": "2 min",
+      "importance": 74,
+      "isShocking": false,
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 18:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/il-prezzo-gas-sale-a-7125-euro-al-megawattora_01e380b9-63a0-43ac-b2b1-910d28887404.html"
+    },
+    {
+      "id": "google-annuncia-lyria-4-music-ai",
+      "title": "Google annuncia Lyria 4: intelligenza artificiale musicale con maggiore controllo",
+      "category": "scienza-tech",
+      "summary": "Il team DeepMind svela il nuovo modello generativo audio, progettato per offrire agli artisti strumenti creativi avanzati e personalizzabili.",
+      "details": "L'innovazione nell'ambito della generazione multimediale fa un ulteriore balzo in avanti. Google DeepMind ha presentato ufficialmente Lyria 4, un sistema di intelligenza artificiale per la musica pensato per garantire agli autori un controllo creativo senza precedenti sulle composizioni e sulle sfumature sonore.",
+      "keyPoints": [
+        "Presentato da DeepMind il nuovo modello Lyria 4",
+        "Maggiore controllo creativo per musicisti e produttori",
+        "Integrazione di filtri avanzati per la proprietà intellettuale"
+      ],
+      "readTime": "2 min",
+      "importance": 80,
+      "isShocking": false,
+      "source": "Ars Technica",
+      "publishedAt": "15 Dic • 14:20",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "location": {
+        "name": "Mountain View, Stati Uniti",
+        "lat": 37.3861,
+        "lon": -122.0839
+      }
+    },
+    {
+      "id": "wikipedia-costi-hardware-crisi-ia",
+      "title": "Costi hardware triplicati per Wikipedia a causa dell'assalto dei dati IA",
+      "category": "scienza-tech",
+      "summary": "La Wikimedia Foundation denuncia spese insostenibili per gestire i server, messe a dura prova dallo scraping massiccio dei bot di intelligenza artificiale.",
+      "details": "Il boom dei modelli generativi sta creando gravi problemi infrastrutturali al web aperto. La Wikimedia Foundation ha comunicato che la necessità di potenziare l'hardware per mantenere operativi i propri server ha fatto triplicare i costi di gestione, a causa dell'intenso traffico generato dai sistemi di scraping per l'addestramento dei chatbot.",
+      "keyPoints": [
+        "Costi dei server triplicati per la Wikimedia Foundation",
+        "Forte impatto del data scraping massiccio per l'IA",
+        "Necessità di nuove tutele per l'ecosistema enciclopedico online"
+      ],
+      "readTime": "2 min",
+      "importance": 77,
+      "isShocking": false,
+      "source": "Ars Technica",
+      "publishedAt": "15 Dic • 11:10",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "location": {
+        "name": "San Francisco, Stati Uniti",
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "antropocene-articolo-verdeggiamento-record",
+      "title": "Artico: registrato un record di verdeggiamento e acidificazione degli oceani",
+      "category": "scienza-tech",
+      "summary": "Il rapporto scientifico annuale evidenzia trasformazioni climatiche senza precedenti nella regione artica, con impatti severi sugli ecosistemi marini.",
+      "details": "I cambiamenti climatici continuano a colpire duramente le regioni polari. Nel corso del 2026 l'Artico ha registrato livelli record di vegetazione e un peggioramento drastico dell'acidificazione oceanica, con il Bacino del Pacifico artico che mostra ormai estese condizioni corrosive per la fauna marina.",
+      "keyPoints": [
+        "Segnato un record storico di verdeggiamento nella tundra",
+        "Accelerazione dell'acidificazione nelle acque artiche",
+        "Ecosistemi marini locali fortemente a rischio"
+      ],
+      "readTime": "2 min",
+      "importance": 83,
+      "isShocking": false,
+      "source": "Ars Technica",
+      "publishedAt": "14 Dic • 15:00",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "location": {
+        "name": "Anchorage, Stati Uniti",
+        "lat": 61.2181,
+        "lon": -149.9003
+      }
     },
     {
       "id": "bologna-palermo-coppa-italia",
       "title": "Coppa Italia: il Bologna batte il Palermo ai rigori e vola ai quarti",
-      "summary": "Decisivo il portiere Skorupski dopo l'1-1 dei tempi regolamentari. I rossoblù affronteranno l'Inter.",
-      "details": "Spettacolo e sofferenza negli ottavi di finale di Coppa Italia, dove il Bologna riesce a superare il Palermo solamente al termine della lotteria dei calci di rigore. Dopo il pareggio maturato nei novanta minuti regolamentari, l'estremo difensore Skorupski è diventato l'eroe della serata neutralizzando i tiri dal dischetto decisivi.",
+      "category": "sport",
+      "subCategory": "calcio",
+      "summary": "Decisivo il portiere Skorupski nella lotteria dei penalty dopo l'1-1 dei tempi regolamentari. I rossoblù sfideranno l'Inter nel prossimo turno.",
+      "details": "Spettacolo e sofferenza negli ottavi di finale di Coppa Italia. Il Bologna riesce a superare l'ostacolo Palermo solamente ai calci di rigore, dopo che la sfida si era chiusa sull'1-1 al termine dei tempi regolamentari. Protagonista assoluto della serata è stato il portiere Skorupski, autore di interventi decisivi dagli undici metri. Ora per i felsinei ci sarà il prestigioso quarto di finale contro l'Inter.",
       "keyPoints": [
         "Risultato di 1-1 al termine dei tempi regolamentari",
-        "Parate decisive di Skorupski ai calci di rigore",
-        "Il Bologna accede ai quarti dove troverà l'Inter"
+        "Skorupski decisivo nella sequenza dei calci di rigore",
+        "Il Bologna accede ai quarti dove affronterà l'Inter"
       ],
       "readTime": "2 min",
+      "importance": 81,
+      "isShocking": false,
       "source": "ANSA.it",
-      "publishedAt": "15 Dic • 23:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html",
+      "publishedAt": "15 Dic • 23:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html"
+    },
+    {
+      "id": "passaggio-proprietari-cagliari-calcio",
+      "title": "Cagliari Calcio, concluso il passaggio di proprietà alla cordata americana",
       "category": "sport",
       "subCategory": "calcio",
+      "summary": "Tommaso Giulini lascia la presidenza dopo dodici anni. Nelle prossime ore sono attesi i comunicari ufficiali sul nuovo assetto societario.",
+      "details": "Si chiude un'era per il club sardo. È stato ufficialmente completato il passaggio del Cagliari Calcio alla nuova proprietà guidata da una cordata di investitori statunitensi. Tommaso Giulini ha salutato l'ambiente con un messaggio sui social, ponendo fine a dodici anni di presidenza caratterizzati da grande passione sportiva. La società comunicherà a breve i dettagli del nuovo consiglio di amministrazione.",
+      "keyPoints": [
+        "Completata la cessione del club a investitori americani",
+        "Tommaso Giulini lascia la presidenza dopo 12 anni",
+        "Attese comunicazioni ufficiali sul nuovo organigramma"
+      ],
+      "readTime": "2 min",
+      "importance": 79,
       "isShocking": false,
-      "importance": 85
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 05:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/calcio-concluso-il-passaggio-del-cagliari-alla-cordata-americana_7326cbad-e7a2-4932-aa12-25e1da8860db.html"
     },
     {
-      "id": "cagliari-acquistato-cordata-usa",
-      "title": "Calcio, concluso il passaggio del Cagliari alla cordata americana",
-      "summary": "Tommaso Giulini lascia la presidenza dopo 12 anni. Nelle prossime ore i dettagli sul nuovo assetto societario.",
-      "details": "Svolta storica per il club sardo che passa ufficialmente di mano a un gruppo di investitori nordamericani. Tommaso Giulini ha salutato i tifosi con un messaggio social, chiudendo un ciclo durato dodici anni caratterizzato da una forte passione viscerale per i colori rossoblù e l'apertura a una nuova era gestionale.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 01:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/calcio-concluso-il-passaggio-del-cagliari-alla-cordata-americana_7326cbad-e7a2-4932-aa12-25e1da8860db.html",
+      "id": "olimpiadi-brisbane-discipline-in-bilico",
+      "title": "Olimpiadi di Brisbane 2032: equitazione e pentathlon tra gli sport in bilico",
       "category": "sport",
-      "subCategory": "calcio",
+      "subCategory": "generale",
+      "summary": "Confermate 38 discipline per i Giochi australiani, mentre altre nove posizioni verranno decise dal CIO nel mese di aprile tra diciotto candidate.",
+      "details": "Il Comitato Olimpico Internazionale delinea il programma ufficiale per le Olimpiadi di Brisbane 2032. Al momento sono state confermate 38 discipline, tra cui la scherma. Restano invece in forte bilico sport storici come l'equitazione e il pentathlon moderno, il cui destino definitivo verrà stabilito ad aprile dopo un'attenta valutazione delle federazioni.",
+      "keyPoints": [
+        "Confermate 38 discipline nel programma iniziale",
+        "Equitazione e pentathlon in attesa di giudizio definitivo",
+        "Scelta finale del CIO prevista per il mese di aprile"
+      ],
+      "readTime": "2 min",
+      "importance": 75,
       "isShocking": false,
-      "importance": 82
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 16:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/15/olimpiadi-per-brisbane-2032-tanti-sport-in-bilico-anche-equitazione-etpentathlon_fc55b576-4fe0-4a1c-a40f-f7a3c9c886f7.html"
     },
     {
-      "id": "voyager-1-torna-a-inviare-dati",
-      "title": "La sonda Voyager 1 torna a inviare dati verso la Terra",
-      "summary": "La storica comunicazione arriva da una distanza record di un giorno luce, pari a 25,9 miliardi di chilometri.",
-      "details": "Un nuovo successo per la storica missione spaziale della NASA. La sonda Voyager 1 ha ripreso a trasmettere flussi di dati stabili verso il nostro pianeta nonostante si trovi a una distanza quasi inimmaginabile, confermando la straordinaria longevità dell'ingegneria spaziale del secolo scorso.",
+      "id": "marquez-lezione-valentino-rossi",
+      "title": "MotoGP, Marc Marquez: 'Da Valentino Rossi ho imparato a ottenere sempre il massimo'",
+      "category": "sport",
+      "subCategory": "formula1",
+      "summary": "Il campione spagnolo riflette sulla sua carriera e sul rapporto con il rivale storico, annunciando una pausa per rigenerarsi dopo l'addio alle corse.",
+      "details": "In un'intervista riflessiva sul suo percorso nel motociclismo professionistico, Marc Marquez ha speso parole di stima per Valentino Rossi. Lo spagnolo ha ammesso di aver carpito dal fuoriclasse italiano la determinazione feroce per ottenere sempre il massimo in pista. Marquez ha inoltre confermato l'intenzione di prendersi un periodo di riposo personale senza uscire definitivamente dal mondo dei motori.",
+      "keyPoints": [
+        "Omaggio di Marquez alla mentalità agonistica di Valentino Rossi",
+        "Annunciato un periodo sabbatico per ricaricare le energie",
+        "Il pilota conferma che rimarrà vicino all'ambiente del motorsport"
+      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "14 Dic • 18:00",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0.html",
-      "category": "scienza-tech",
+      "importance": 72,
       "isShocking": false,
-      "importance": 88
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 14:40",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/15/motogp-marquez-da-valentino-rossi-ho-imparato-come-ottenere-sempre-il-massimo_1e5d5a88-ca9b-4182-a4a2-ea4d41f78a15.html"
     },
     {
-      "id": "scoperta-struttura-sistema-solare",
-      "title": "Scoperta un'enigmatica struttura ai confini del Sistema Solare",
-      "summary": "Gli astronomi hanno individuato un filamento sottilissimo che apre nuovi scenari sulla periferia della nostra galassia.",
-      "details": "Una scoperta astronomica affascinante sta catturando l'attenzione della comunità scientifica internazionale. I ricercatori hanno identificato una struttura incredibilmente sottile, ribattezzata 'filamento', situata nelle remote propaggini del Sistema Solare, un reperto cosmico che richiederà ulteriori analisi per comprenderne l'origine.",
+      "id": "salmo-lebonski-park-milano-2027",
+      "title": "Salmo annuncia il Lebonski Park 2027 a Fiera Milano",
+      "category": "cronaca",
+      "summary": "Il celebre artista si esibirà il 29 maggio all'interno della rassegna From Milano Live. In precedenza, a febbraio, calcherà il palco del Festival di Sanremo.",
+      "details": "Grandi novità per gli amanti della musica rap e live in vista della prossima stagione estiva. Salmo ha confermato ufficialmente il suo mega concerto al Lebonski Park 2027, in programma il prossimo 29 maggio a Fiera Milano nell'ambito del festival From Milano Live. Un appuntamento imperdibile che anticiperà un periodo di intenso fermento artistico per il rapper, atteso in gara al Festival di Sanremo a febbraio.",
+      "keyPoints": [
+        "Concerto evento il 29 maggio 2027 a Fiera Milano",
+        "L'appuntamento rientra nel cartellone di From Milano Live",
+        "Il cantante sarà in gara al Festival di Sanremo a febbraio"
+      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 10:00",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/15/scoperta-unenigmatica-struttura-ai-confini-del-sistema-solare-video_b3b8e32e-8c24-48ba-ae89-eaab2dfb2dac.html",
-      "category": "scienza-tech",
+      "importance": 70,
       "isShocking": false,
-      "importance": 84
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 15:30",
+      "url": "https://www.ansa.it/sito/notizie/cultura/agenda/2026/12/14/salmo-il-29-maggio-lebonski-park-2027-a-fiera-milano_e4dfe4aa-5210-415c-828f-cf73b9bba135.html"
+    },
+    {
+      "id": "cenacolo-milano-accessibilita-prezzi",
+      "title": "Cenacolo Vinciano più accessibile: aumentano ingressi e costo del biglietto",
+      "category": "cronaca",
+      "summary": "Presentato il nuovo percorso di visita a Milano: previsti duecento ingressi giornalieri in più ma con tariffe ritoccate per allinearsi agli standard esteri.",
+      "details": "Modifiche importanti per la fruizione di una delle opere d'arte più celebri al mondo. A partire dal nuovo anno, il Cenacolo di Leonardo a Milano garantirà duecento visitatori in ogni giorno in più, incrementando l'accessibilità complessiva. Contestualmente, la direzione ha annunciato un ritocco al rialzo del prezzo del biglietto, giustificato dalla necessità di allineare i costi alle principali istituzioni museali internazionali.",
+      "keyPoints": [
+        "Aumento di 200 visitatori giornalieri al museo milanese",
+        "Adeguamento delle tariffe d'ingresso agli standard europei",
+        "Presentato il nuovo e rinnovato percorso di visita"
+      ],
+      "readTime": "2 min",
+      "importance": 71,
+      "isShocking": false,
+      "source": "ANSA.it",
+      "publishedAt": "14 Dic • 14:00",
+      "url": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/14/a-milano-dal-nuovo-anno-200-visitatori-al-giorno-in-piu-al-cenacolo_601c2866-4e1a-4fdc-8f1a-f8c2ffc00be6.html"
+    },
+    {
+      "id": "autotrasporto-bonus-patente-dicembre",
+      "title": "Autotrasporto, dal 17 dicembre torna il bonus patente fino a 2.500 euro",
+      "category": "economia",
+      "summary": "Il Ministero delle Infrastrutture e dei Trasporti rilancia l'agevolazione economica per sostenere i giovani in cerca di occupazione e le aziende del settore.",
+      "details": "Un aiuto concreto per favorire l'inserimento lavorativo nel settore della logistica. A partire da mercoledì 17 dicembre sarà nuovamente attivo il bonus patente, un incentivo economico che copre fino a 2.500 euro delle spese sostenute per il conseguimento delle abilitazioni alla guida professionale, rispondendo alle richieste delle imprese di autotrasporto.",
+      "keyPoints": [
+        "Il bonus patente riparte ufficialmente il 17 dicembre",
+        "Contributo statale fino a un massimo di 2.500 euro",
+        "Misura mirata a colmare la carenza di autisti professionisti"
+      ],
+      "readTime": "2 min",
+      "importance": 73,
+      "isShocking": false,
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 17:10",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/autotrasporto-dal-17-dicembre-torna-il-bonus-patente-fino-a-2.500-euro_20766421-b985-47af-9c6e-fdb8346e9035.html"
     },
     {
       "id": "merriam-webster-parola-anno-agency",
-      "title": "'Agency' è la parola dell'anno per il Merriam-Webster",
-      "summary": "Il dizionario sceglie 'la capacità di agire' in contrapposizione ai timori apocalittici legati all'intelligenza artificiale.",
-      "details": "Nel bel mezzo del dibattito globale sull'ascesa dell'automazione e dei sistemi intelligenti, il celebre dizionario americano Merriam-Webster ha eletto 'Agency' come parola simbolo del 2026. Un riconoscimento alla volontà umana di mantenere il controllo e la facoltà di autodeterminazione di fronte agli scenari tecnologici più complessi.",
+      "title": "Merriam-Webster sceglie 'Agency' come parola dell'anno 2026",
+      "summary": "Il celebre dizionario americano premia il termine 'capacità di agire', in contrapposizione ai timori apocalittici legati al dominio dell'intelligenza artificiale.",
+      "details": "In un'epoca dominata dal rapido sviluppo tecnologico e dai timori legati all'automazione estrema, il prestigioso dizionario Merriam-Webster ha incoronato 'Agency' (capacità di agire) come parola dell'anno 2026. La scelta riflette il bisogno collettivo di riaffermare l'autonomia umana e la responsabilità personale di fronte agli scenari complessi dominati dai sistemi intelligenti.",
+      "keyPoints": [
+        "La parola 'Agency' eletta termine dell'anno 2026",
+        "Il riconoscimento sottolinea il valore dell'azione e dell'autonomia umana",
+        "Una risposta culturale alle ansie collettive generate dall'IA"
+      ],
       "readTime": "2 min",
+      "importance": 76,
+      "isShocking": false,
       "source": "ANSA.it",
-      "publishedAt": "14 Dic • 14:30",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/14/agency-e-la-parola-dellanno-per-il-merriam-webster-la-capacita-di-agire_e9c80122-5575-441d-a003-f7b806c5573d.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 75
-    },
-    {
-      "id": "governo-cancella-aumento-ires",
-      "title": "Manovra: il governo cancella l'aumento dell'Ires per banche e assicurazioni",
-      "summary": "Saltano i tre punti percentuali in più sull'imposta, arrivano però nuove strette mirate sui costi deducibili.",
-      "details": "Importante novità all'interno del percorso parlamentare della legge di bilancio. L'esecutivo ha depositato un emendamento che elimina l'incremento dell'Ires inizialmente previsto per gli istituti di credito e le compagnie assicurative, compensando la misura con una revisione rigorosa dei criteri di deducibilità dei costi aziendali.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 19:20",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-cancella-laumento-dellires-per-banche-e-assicurazioni_c536a3b0-0383-4e23-b249-c84b4695fcbb.html",
-      "category": "politica",
-      "isShocking": false,
-      "importance": 83
-    },
-    {
-      "id": "tokyo-borsa-apertura-ribasso",
-      "title": "Borsa di Tokyo: apertura in ribasso dell'1,35% tra tassi e timori IA",
-      "summary": "Pesa sulle contrattazioni la prospettiva di tassi di interesse elevati a lungo e i dubbi sui rendimenti tecnologici.",
-      "details": "Avvio di settimana in territorio negativo per il listino azionario di Tokyo. Gli investitori continuano a mostrare prudenza a causa delle indicazioni macroeconomiche orientate verso una stretta monetaria prolungata, unita alle recenti incertezze legate alla tenuta del comparto legato all'intelligenza artificiale.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 02:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 78
-    },
-    {
-      "id": "prezzo-gas-sale-amsterdam",
-      "title": "Il prezzo del gas sale a 71,25 euro al megawattora ad Amsterdam",
-      "summary": "L'indice di riferimento europeo Ttf registra un incremento dell'1,22% nelle ultime contrattazioni.",
-      "details": "Nuova spinta al rialzo per le quotazioni del gas naturale sui mercati energetici del Vecchio Continente. Sulla piazza di Amsterdam, il contratto Ttf ha chiuso la seduta segnando un progresso percentuale moderato ma costante, mantenendo alta l'attenzione sulle scorte e sulle dinamiche climatiche stagionali.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 17:40",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/il-prezzo-gas-sale-a-7125-euro-al-megawattora_01e380b9-63a0-43ac-b2b1-910d28887404.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 76
-    },
-    {
-      "id": "g20-rifts-trump-allies",
-      "title": "G20: emergono profonde spaccature tra Trump e gli alleati sulla Russia",
-      "summary": "I colloqui del vertice mettono in luce i disaccordi diplomatici tra gli Stati Uniti e i partner storici.",
-      "details": "Il recente vertice del G20 ha evidenziato divisioni significative sul dossier geopolitico russo. Le posizioni espresse dall'amministrazione statunitense guidata da Donald Trump e quelle dei principali alleati occidentali hanno mostrato divergenze marcate riguardo alle strategie di gestione e dialogo diplomatico.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "15 Dic • 12:00",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 87,
-      "location": {
-        "name": "Rio de Janeiro, Brasile",
-        "lat": -22.9068,
-        "lon": -43.1729
-      }
-    },
-    {
-      "id": "afd-remigration-office-germany",
-      "title": "Germania, leader AfD in Sassonia-Anhalt annuncia l'ufficio per la 'remigrazione'",
-      "summary": "Ulrich Siegmund presenta una serie di misure restrittive e il discusso piano migratorio nel suo primo discorso.",
-      "details": "Il panorama politico tedesco registra forti polemiche in seguito al discorso inaugurale di Ulrich Siegmund, leader della destra radicale in Sassonia-Anhalt. Tra i punti annunciati spicca la creazione di un organismo specifico dedicato a promuovere politiche di 'remigrazione', scatenando immediate reazioni di condanna da parte delle opposizioni.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "15 Dic • 16:10",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 81,
-      "location": {
-        "name": "Magdeburgo, Germania",
-        "lat": 52.1205,
-        "lon": 11.6276
-      }
-    },
-    {
-      "id": "israel-eu-repair-relations",
-      "title": "Israele e Unione Europea promettono di riparare le relazioni tese",
-      "summary": "Clima costruttivo nell'incontro tra l'alto rappresentante UE e il ministro degli Esteri israeliano.",
-      "details": "Segnali di distensione diplomatica arrivano dal vertice tra la diplomazia europea e il governo israeliano. Nel corso del colloquio sono stati affrontati i temi cruciali legati alla situazione nella Striscia di Gaza e agli episodi di violenza in Cisgiordania, ponendo le basi per un rinnovato canale di cooperazione.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "15 Dic • 15:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 79,
-      "location": {
-        "name": "Bruxelles, Belgio",
-        "lat": 50.8503,
-        "lon": 4.3517
-      }
-    },
-    {
-      "id": "cenacolo-milano-biglietti-rincari",
-      "title": "Il Cenacolo di Milano aumenta gli ingressi e ritocca il costo del biglietto",
-      "summary": "Presentato il nuovo percorso di visita per accogliere più visitatori e allinearsi agli standard europei.",
-      "details": "Novità importanti per chi desidera ammirare l'Ultima Cena di Leonardo da Vinci a Milano. A partire dal nuovo anno, il museo garantirà duecento ingressi giornalieri in più grazie a una riorganizzazione dei flussi, accompagnata tuttavia da un incremento delle tariffe dei ticket d'ingresso per adeguarsi ai costi dei musei internazionali.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "14 Dic • 11:20",
-      "url": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/14/a-milano-dal-nuovo-anno-200-visitatori-al-giorno-in-piu-al-cenacolo_601c2866-4e1a-4fdc-8f1a-f8c2ffc00be6.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 70
-    },
-    {
-      "id": "autotrasporto-bonus-patente",
-      "title": "Autotrasporto, dal 17 dicembre torna il bonus patente fino a 2.500 euro",
-      "summary": "Il Ministero dei Trasporti rilancia l'agevolazione per sostenere i giovani in cerca di occupazione nel settore.",
-      "details": "Torna operativo l'incentivo statale volto a coprire le spese per il conseguimento della patente di guida professionale. Il provvedimento, fortemente voluto dal dicastero guidato da Matteo Salvini, punta a colmare la cronica carenza di autisti che penalizza le imprese di logistica e offre nuove opportunità lavorative ai candidati.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 16:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/autotrasporto-dal-17-dicembre-torna-il-bonus-patente-fino-a-2.500-euro_20766421-b985-47af-9c6e-fdb8346e9035.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 72
-    },
-    {
-      "id": "google-announces-lyria-4",
-      "title": "Google annuncia Lyria 4: l'intelligenza artificiale musicale con più controllo",
-      "summary": "Il team DeepMind rilascia un nuovo modello avanzato pensato per potenziare l'espressione artistica.",
-      "details": "L'innovazione nel campo della generazione multimediale fa un ulteriore passo in avanti con il lancio di Lyria 4 da parte di Google DeepMind. Il software introduce strumenti di controllo creativo più granulari, offrendo ad artisti e produttori nuove modalità per integrare l'intelligenza artificiale nei processi compositivi.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "15 Dic • 14:00",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 77
-    },
-    {
-      "id": "fda-approves-blood-test-cancer",
-      "title": "La FDA approva un test del sangue per molteplici tumori: scetticismo tra gli esperti",
-      "summary": "Il costo del test si aggira sugli ottanta dollari, ma crescono i timori per falsi positivi e negativi.",
-      "details": "Decisione controversa da parte dell'agenzia sanitaria statunitense riguardo a un nuovo esame ematico diagnostico in grado di individuare diversi tipi di cancro. Sebbene l'accessibilità economica del test rappresenti un vantaggio potenziale, la comunità medica avverte sui rischi legati a possibili diagnosi errate o ingiustificati allarmi.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "15 Dic • 13:30",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 80
-    },
-    {
-      "id": "olimpiadi-brisbane-sport-in-bilico",
-      "title": "Olimpiadi Brisbane 2032: discipline in bilico, equitazione e pentathlon a rischio",
-      "summary": "Confermate 38 discipline tra cui la scherma, mentre altre nove posizioni verranno decise in primavera.",
-      "details": "Il CIO delinea la mappa preliminare degli sport che faranno parte del programma ufficiale dei Giochi Olimpici di Brisbane 2032. Mentre la scherma ottiene la conferma insieme ad altri trentasette sport, storiche discipline come l'equitazione e il pentathlon moderno restano in attesa di un verdetto definitivo previsto per il prossimo aprile.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 11:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/15/olimpiadi-per-brisbane-2032-tanti-sport-in-bilico-anche-equitazione-e-pentathlon_fc55b576-4fe0-4a1c-a40f-f7a3c9c886f7.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 74
-    },
-    {
-      "id": "marquez-valentino-rossi-insegnamenti",
-      "title": "MotoGP, Marc Marquez: 'Da Valentino Rossi ho imparato a ottenere sempre il massimo'",
-      "summary": "Il campione riflette sul passato e sul futuro dopo il ritiro, escludendo una scomparsa definitiva dal paddock.",
-      "details": "In una lunga riflessione sulla sua carriera e sui grandi rivali del passato, Marc Marquez ha speso parole di stima per Valentino Rossi, riconoscendo l'importanza dei suoi insegnamenti agonistici. Il pilota ha inoltre ribadito la necessità di una pausa rigenerante prima di valutare i suoi prossimi impegni nel mondo dei motori.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "15 Dic • 12:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/15/motogp-marquez-da-valentino-rossi-ho-imparato-come-ottenere-sempre-il-massimo_1e5d5a88-ca9b-4182-a4a2-ea4d41f78a15.html",
-      "category": "sport",
-      "subCategory": "formula1",
-      "isShocking": false,
-      "importance": 73
-    },
-    {
-      "id": "milano-fashion-week-zegna",
-      "title": "Occhi puntati sulla Milano Fashion Week: sarà Zegna ad aprire la rassegna",
-      "summary": "L'evento si terrà dal 15 al 19 gennaio, in un contesto che vede la moda italiana registrare una flessione dell'1,8%.",
-      "details": "Tutto pronto nel capoluogo lombardo per la nuova edizione della Milano Fashion Week maschile, inaugurata dalla prestigiosa maison Zegna. La kermesse arriva in un momento di riflessione economica per il settore tessile-moda nazionale, chiamato a rilanciare la competitività sui mercati internazionali dopo la lieve contrazione di fatturato registrata nell'anno.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "14 Dic • 15:45",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/14/occhi-puntati-sulla-milano-fashion-week-apre-zegna_5307d46e-d9f5-48f1-b18d-4b95a1f6aa2e.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 69
-    },
-    {
-      "id": "salmo-lebonski-park-milano",
-      "title": "Salmo annuncia il 'Lebonski Park 2027' a Fiera Milano per il 29 maggio",
-      "summary": "Il celebre artista si esibirà nell'ambito del festival From Milano Live, dopo la partecipazione a Sanremo.",
-      "details": "Grandi novità per gli appassionati di musica rap e live concert. Salmo ha ufficializzato la data del suo imponente show estivo all'interno della Fiera di Milano, un appuntamento attesissimo dai fan che precederà di pochi mesi anche l'attesa e discussa presenza del rapper in gara sul palco del Festival di Sanremo a febbraio.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "14 Dic • 16:30",
-      "url": "https://www.ansa.it/sito/notizie/cultura/agenda/2026/12/14/salmo-il-29-maggio-lebonski-park-2027-a-fiera-milano_e4dfe4aa-5210-415c-828f-cf73b9bba135.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 71
-    },
-    {
-      "id": "regalo-natale-ansia-esame",
-      "title": "Il regalo perfetto non esiste: i consigli della psicologa contro l'ansia da dono",
-      "summary": "Spesso i doni natalizi si trasformano in un esame di gradimento: ecco come vivere le feste senza pressioni.",
-      "details": "Con l'avvicinarsi delle festività natalizie torna d'attualità il tema dello stress psicologico legato alla ricerca del regalo ideale. Gli esperti ricordano che l'ansia di dover stupire a tutti i costi rischia di svuotare il gesto del suo autentico significato affettivo, trasformando un momento di condivisione in una fonte di inutile tensione.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "11 Dic • 09:00",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/11/il-regalo-perfetto-non-esiste-e-spesso-diventa-un-esame_76fb661a-8709-4e12-946b-bad87717b945.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 65
+      "publishedAt": "14 Dic • 16:45",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/14/agency-e-la-parola-dellanno-per-il-merriam-webster-la-capacita-di-agire_e9c80122-5575-441d-a003-f7b806c5573d.html"
     }
   ]
 }
