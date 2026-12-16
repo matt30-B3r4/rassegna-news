@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T20:13:37.291527+01:00",
-  "editionLabel": "Aggiornato 16/12/2026 • 20:13",
+  "updatedAt": "2026-12-16T20:59:52.333341+01:00",
+  "editionLabel": "Aggiornato 16/12/2026 • 20:59",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,461 +271,426 @@
   },
   "articles": [
     {
-      "id": "psg-vince-coppa-intercontinentale",
-      "title": "Il PSG conquista la Coppa Intercontinentale battendo il Mamelodi per 2-0",
-      "summary": "I parigini trionfano nella competizione grazie alle reti di Ferran Torres nel primo tempo e Ndjantou nella ripresa, superando la formazione avversaria con una prestazione solida e concreta.",
-      "details": "La finale della Coppa Intercontinentale ha visto il Paris Saint-Germain imporsi con autorità. Il vantaggio iniziale è arrivato nel primo tempo grazie a una splendida giocata finalizzata da Ferran Torres. Nella ripresa, il giovane Ndjantou ha chiuso i conti siglando il raddoppio e mettendo al sicuro il prestigioso trofeo internazionale per i parigini.",
+      "id": "unione-europea-approva-pillola-obesita-diabete",
+      "category": "cronaca",
+      "title": "Obesità e diabete, l'Ue approva la pillola a somministrazione giornaliera",
+      "summary": "Ok della Commissione Europea a orforglipron, la prima piccola molecola agonista di Glp-1 per il trattamento.",
+      "details": "La Commissione Europea ha ufficialmente dato il via libera a orforglipron, segnando una svolta epocale nella gestione terapeutica dell'obesità e del diabete di tipo 2. Si tratta della prima piccola molecola agonista del recettore del Glp-1 disponibile in comode somministrazioni giornaliere orali. Questa innovazione promette di semplificare notevolmente la terapia per milioni di pazienti europei, superando la barriera delle iniezioni tradizionali.",
       "keyPoints": [
-        "Vittoria netta per 2-0 del PSG",
-        "Reti decisive di Ferran Torres e Ndjantou",
-        "Trionfo internazionale per la squadra parigina"
+        "Primo farmaco orale a piccola molecola della categoria",
+        "Approvazione ufficiale della Commissione Europea",
+        "Semplificazione drastica delle terapie quotidiane per i pazienti"
       ],
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 85,
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 19:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/mamelodi-battuto-2-0-il-psg-vince-la-coppa-intercontinentale_a1baaeba-cdae-4fce-9901-1e3fad276986.html"
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "15 Dic • 10:30",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html",
+      "isShocking": false,
+      "importance": 85
     },
     {
-      "id": "ferrari-sf-27-presentazione",
-      "title": "Formula 1, la nuova Ferrari si chiamerà SF-27: data ufficiale per il lancio",
-      "summary": "La scuderia di Maranello ha annunciato la data ufficiale per la presentazione della monoposto che affronterà il prossimo campionato mondiale.",
-      "details": "L'attesa per i tifosi della Rossa ha una data cerchiata in rosso: il 17 febbraio la Scuderia Ferrari svelerà al mondo la sua nuova monoposto, battezzata ufficialmente SF-27. Con lo slogan 'Una squadra, una data', il team di Maranello si prepara a mostrare la vettura con cui punta a recitare un ruolo da protagonista nella massima serie automobilistica.",
+      "id": "ia-scova-studi-scientifici-anomali-nobel",
+      "category": "scienza-tech",
+      "title": "L'IA scova centinaia di studi scientifici anomali, coinvolto anche un Nobel",
+      "summary": "Negli articoli analizzati emergono dati non reali, creati sistematicamente da generatori di numeri casuali.",
+      "details": "Un'indagine condotta tramite intelligenza artificiale ha permesso di individuare centinaia di studi scientifici caratterizzati da gravi anomalie e dati falsati. Tra le pubblicazioni finite nel mirino figurano anche lavori legati a premi Nobel, evidenziando una falla sistemica nella peer review tradizionale. L'uso di generatori di numeri casuali per produrre dati di laboratorio fittizi mette in discussione l'affidabilità di interi settori della ricerca accademica.",
       "keyPoints": [
-        "La nuova monoposto si chiamera SF-27",
-        "Presentazione ufficiale fissata per il 17 febbraio",
-        "Grandi attese per la nuova stagione della scuderia"
+        "Centinaia di paper scientifici invalidati da controlli digitali",
+        "Coinvolti anche accademici di altissimo profilo, inclusi premi Nobel",
+        "Allarme sulla vulnerabilità dei processi di revisione paritaria"
       ],
-      "category": "sport",
-      "subCategory": "formula1",
-      "isShocking": false,
-      "importance": 88,
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 18:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/f1-la-nuova-ferrari-sara-sf-27-il-17-febbraio-la-presentazione_a270ac3b-b873-4974-958f-537daffb2f81.html"
-    },
-    {
-      "id": "taekwondo-molin-bronzo-europei",
-      "title": "Taekwondo, bronzo europeo Under 21 per l'azzurro Molin",
-      "summary": "Terza medaglia continentale in tre anni per il giovane talento azzurro, che esprime grande orgoglio per il traguardo raggiunto.",
-      "details": "Continua la striscia di successi internazionali per il taekwondo italiano giovanile. Agli Europei Under 21, l'azzurro Molin ha conquistato una splendida medaglia di bronzo, confermando il suo valore sul tatami europeo. Per l'atleta si tratta del terzo podio continentale consecutivo in tre anni, a testimonianza di una costanza di rendimento straordinaria.",
-      "keyPoints": [
-        "Medaglia di bronzo agli Europei Under 21",
-        "Terzo podio continentale in tre anni per l'azzurro",
-        "Grande soddisfazione espressa dall'atleta"
-      ],
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 72,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 17:15",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/taekwondo-molin-bronzo-agli-europei-under-21_25a4fafa-a513-4355-8b16-0dd9a238f630.html"
-    },
-    {
-      "id": "un-peacekeepers-killed-syria",
-      "title": "Due caschi blu dell'ONU uccisi da artiglieria israeliana nel sud della Siria",
-      "summary": "Il Segretario Generale Guterres conferma la morte dei peacekeepers nepalesi. Israele parla di fuoco colpito in modo involontario.",
-      "details": "Un drammatico incidente nel sud della Siria ha causato la morte di due caschi blu delle Nazioni Unite appartenenti al contingente nepalese. Secondo quanto riferito dal segretario generale Guterres, i militari sono stati colpiti da tiri di artiglieria. L'esercito israeliano ha dichiarato che la struttura dell'ONU è stata colpita in modo involontario durante le operazioni militari nella zona.",
-      "keyPoints": [
-        "Due caschi blu nepalesi uccisi in Siria",
-        "Conferma ufficiale da parte delle Nazioni Unite",
-        "I militari israeliani parlano di errore involontario"
-      ],
-      "category": "esteri",
-      "location": {
-        "name": "Damasco, Siria",
-        "lat": 33.5138,
-        "lon": 36.2765
-      },
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 11:15",
+      "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html",
       "isShocking": true,
-      "importance": 95,
+      "importance": 92
+    },
+    {
+      "id": "dunesday-box-office-record-storico",
+      "category": "cronaca",
+      "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
+      "summary": "Il debutto congiunto di 'Avengers: Doomsday' e 'Dune - Parte Tre' punta a polverizzare ogni record.",
+      "details": "Il mondo del cinema si prepara a un evento senza precedenti ribattezzato 'Dunesday'. L'uscita in contemporanea nelle sale di due colossi come 'Avengers: Doomsday' e 'Dune - Parte Tre' promette di generare incassi globali stimati oltre i 500 milioni di dollari nel solo fine settimana d'esordio. Gli esercenti di tutto il mondo registrano già una prevendita record di biglietti.",
+      "keyPoints": [
+        "Uscita in contemporanea di due blockbuster mondiali",
+        "Incassi previsti per oltre 500 milioni di dollari",
+        "Prevendite record in tutte le principali sale cinematografiche"
+      ],
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 14:20",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+      "isShocking": false,
+      "importance": 78
+    },
+    {
+      "id": "onu-caschi-blu-uccisi-siria",
+      "category": "esteri",
+      "title": "Tre caschi blu dell'ONU uccisi da fuoco d'artiglieria israeliano in Siria",
+      "summary": "L'esercito israeliano ammette che i militari nepalesi sono stati colpiti inavvertitamente sulle Alture del Golan.",
+      "details": "Tragedia sulle Alture del Golan meridionali, dove tre caschi blu nepalesi della missione delle Nazioni Unite sono deceduti in seguito a un attacco d'artiglieria. Le forze armate israeliane hanno dichiarato che la postazione dell'Onu è stata colpita per errore durante operazioni militari nella zona. Il governo di Kathmandu e i vertici internazionali hanno chiesto un'inchiesta immediata per chiarire le dinamiche esatte dell'accaduto.",
+      "keyPoints": [
+        "Tre peacekeeper delle Nazioni Unite deceduti sul colpo",
+        "Ammissione israeliana di fuoco 'inavvertito' sulle posizioni Onu",
+        "Tensioni crescenti al confine meridionale siriano"
+      ],
       "readTime": "2 min",
       "source": "BBC News",
       "publishedAt": "16 Dic • 16:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "isShocking": true,
+      "importance": 96,
+      "location": {
+        "name": "Golan Heights, Siria",
+        "lat": 33.0,
+        "lon": 35.8
+      }
     },
     {
-      "id": "ukraine-russia-prisoner-swap",
-      "title": "Maxi scambio di prigionieri tra Ucraina e Russia con la mediazione di inviati statunitensi",
-      "summary": "Oltre 2.000 prigionieri di guerra scambiati tra martedì e mercoledì in Bielorussia, nel più grande accordo dall'inizio del conflitto.",
-      "details": "La Bielorussia ha ospitato quello che viene definito il più grande scambio di prigionieri di guerra dall'inizio del conflitto russo-ucraino. Più di duemila detenuti sono stati liberati nell'ambito di un'operazione complessa che ha visto la partecipazione e la presenza degli inviati statunitensi Kushner e Witkoff, segnando un momento diplomatico di rilievo nella crisi.",
-      "keyPoints": [
-        "Scambio di oltre 2.000 prigionieri di guerra",
-        "Operazione svoltasi in territorio bielorusso",
-        "Presenza degli inviati USA Kushner e Witkoff"
-      ],
+      "id": "ucraina-russia-maxi-scambio-prigionieri",
       "category": "esteri",
-      "location": {
-        "name": "Minsk, Bielorussia",
-        "lat": 53.9006,
-        "lon": 27.559
-      },
-      "isShocking": true,
-      "importance": 92,
+      "title": "Inviati USA alle prese con il più grande scambio di prigionieri tra Ucraina e Russia",
+      "summary": "Oltre 2.000 prigionieri di guerra scambiati tra martedì e mercoledì in Bielorussia, un record storico dall'inizio del conflitto.",
+      "details": "Con la mediazione e la presenza di inviati speciali statunitensi tra cui Jared Kushner e Steve Witkoff, si è concretizzato in Bielorussia il più grande scambio di prigionieri di guerra dall'inizio del conflitto russo-ucraino. Oltre duemila persone sono state liberate e riconsegnate ai rispettivi Paesi nel corso di una complessa operazione logistica durata due giorni. L'accordo rappresenta un raro spiraglio diplomatico in un contesto bellico ancora altamente infuocato.",
+      "keyPoints": [
+        "Oltre 2.000 prigionieri coinvolti nell'operazione in Bielorussia",
+        "Partecipazione attiva degli emissari diplomatici statunitensi",
+        "Il più grande rilascio di detenuti dall'inizio delle ostilità"
+      ],
       "readTime": "2 min",
       "source": "BBC News",
       "publishedAt": "16 Dic • 15:30",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "isShocking": true,
+      "importance": 95,
+      "location": {
+        "name": "Minsk, Bielorussia",
+        "lat": 53.9,
+        "lon": 27.5667
+      }
     },
     {
-      "id": "trump-supreme-court-carroll",
-      "title": "Corte Suprema degli Stati Uniti accoglie il ricorso di Trump nel caso E. Jean Carroll",
-      "summary": "Il massimo organo giudiziario esaminerà l'appello del presidente USA contro la condanna al pagamento di 83 milioni di dollari per diffamazione.",
-      "details": "La battaglia legale che vede contrapposto il presidente degli Stati Uniti alla scrittrice E. Jean Carroll approda alla Corte Suprema. I giudici hanno accettato di esaminare l'appello presentato dai legali di Trump contro la sentenza del 2024, che lo aveva condannato al pagamento di 83 milioni di dollari per aver diffamato la giornalista.",
-      "keyPoints": [
-        "La Corte Suprema esaminera il ricorso di Trump",
-        "In discussione la condanna a 83 milioni di dollari",
-        "La causa riguarda le accuse di diffamazione della scrittrice Carroll"
-      ],
+      "id": "trump-appello-e-jean-carroll",
       "category": "esteri",
+      "title": "Corte Suprema USA accetta di esaminare l'appello di Trump nel caso Carroll",
+      "summary": "Il presidente eletto era stato condannato nel 2024 a pagare 83 milioni di dollari alla scrittrice per diffamazione.",
+      "details": "La Corte Suprema degli Stati Uniti ha formalmente accettato di ascoltare l'appello presentato da Donald Trump riguardo alla condanna per diffamazione emessa a favore della scrittrice E. Jean Carroll. Nel 2024 un tribunale aveva imposto al tycoon un risarcimento record di 83 milioni di dollari. La decisione della massima corte federale riapre ufficialmente un contenzioso legale di altissimo profilo istituzionale.",
+      "keyPoints": [
+        "La Corte Suprema accoglie il ricorso legale del presidente",
+        "In discussione la condanna civile da 83 milioni di dollari",
+        "Forte impatto sulle vicende giudiziarie della presidenza"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 12:45",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "isShocking": false,
+      "importance": 80,
       "location": {
         "name": "Washington D.C., Stati Uniti",
         "lat": 38.8951,
         "lon": -77.0364
-      },
-      "isShocking": false,
-      "importance": 80,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "16 Dic • 14:10",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+      }
     },
     {
-      "id": "cuba-liberazione-prigionieri",
-      "title": "Cuba annuncia la liberazione di oltre 700 detenuti in vista delle festività natalizie",
-      "summary": "Il governo cubano avvia le scarcerazioni, mentre i media di opposizione segnalano il rilascio di un primo gruppo ristretto che include prigionieri politici.",
-      "details": "Le autorità cubane hanno confermato l'avvio del processo di scarcerazione per oltre 700 detenuti in occasione del Natale. Tuttavia, i media legati all'opposizione locale sottolineano che al momento solo un numero limitato di persone ha effettivamente riacquistato la liberta, tra cui figurano alcuni attivisti classificati come prigionieri politici.",
-      "keyPoints": [
-        "Annunciata la liberazione di oltre 700 prigionieri",
-        "Provvedimento legato alle festività natalizie",
-        "Segnalati i primi rilasci di dissidenti politici"
-      ],
+      "id": "cuba-rilascio-oltre-700-detenuti",
       "category": "esteri",
+      "title": "Cuba annuncia la liberazione di oltre 700 prigionieri in vista del Natale",
+      "summary": "Fonti dell'opposizione segnalano tuttavia che solo un esiguo numero di detenuti politici ha finora riacquistato la libertà.",
+      "details": "Il governo cubano ha reso noto l'avvio delle procedure per la scarcerazione di oltre settecento detenuti in occasione delle festività natalizie. Nonostante l'annuncio ufficiale delle autorità governative, i gruppi d'opposizione e i media indipendenti denunciano che al momento solo una minima parte di essi ha effettivamente lasciato le celle, inclusi pochissimi prigionieri di coscienza. La comunità internazionale monitora con attenzione l'evoluzione dei rilasci.",
+      "keyPoints": [
+        "Oltre 700 prigionieri interessati dal provvedimento governativo",
+        "Scetticismo delle associazioni d'opposizione sui reali numeri",
+        "Coinvolgimento parziale dei detenuti di natura politica"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 11:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "isShocking": false,
+      "importance": 68,
       "location": {
         "name": "L'Avana, Cuba",
         "lat": 23.1136,
         "lon": -82.3666
-      },
-      "isShocking": false,
-      "importance": 74,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "16 Dic • 13:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+      }
     },
     {
-      "id": "prezzo-gas-scende-minimi",
-      "title": "Il prezzo del gas crolla ad Amsterdam: calo del 5,7% a 67,74 euro, ai minimi da agosto",
-      "summary": "Nuova boccata d'ossigeno per i mercati energetici europei con la discesa delle quotazioni del gas naturale sulla piazza olandese.",
-      "details": "I mercati energetici registrano una seduta particolarmente positiva sul fronte dei prezzi. Ad Amsterdam, l'indice di riferimento europeo TTF ha segnato un ribasso del 5,7%, portando le quotazioni del gas a 67,74 euro al megawattora. Si tratta del livello piu basso registrato dallo scorso mese di agosto, riducendo parzialmente le pressioni sulle bollette.",
-      "keyPoints": [
-        "Prezzo del gas in calo del 5,7% ad Amsterdam",
-        "Quotazioni scese a 67,74 euro per megawattora",
-        "Livelli minimi che non si vedevano da agosto"
-      ],
+      "id": "petrolio-rialzo-new-york-78-dollari",
       "category": "economia",
-      "isShocking": false,
-      "importance": 87,
+      "title": "Il petrolio chiude in deciso rialzo a New York a quota 78,59 dollari",
+      "summary": "Le quotazioni del greggio registrano un incremento del 3,3% spinte dalle dinamiche dei mercati energetici.",
+      "details": "Chiusura in netto territorio positivo per le quotazioni del petrolio greggio sulla piazza di New York. I contratti futures hanno archiviato la seduta a 78,59 dollari al barile, segnando un balzo percentuale del 3,3%. Il movimento rialzista riflette le nuove tensioni sulle scorte globali e l'andamento della domanda internazionale in vista della stagione invernale.",
+      "keyPoints": [
+        "Prezzo del petrolio a 78,59 dollari al barile",
+        "Guadagno giornaliero pari al 3,3%",
+        "Riflessi immediati sui listini energetici globali"
+      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 17:50",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html"
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 18:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html",
+      "isShocking": false,
+      "importance": 72
     },
     {
-      "id": "armani-cessione-quote",
-      "title": "Patto Armani: il 15% del gruppo a L'Oreal, Essilux ed eredi in linea con la visione del fondatore",
-      "summary": "Leo Dell'Orco conferma le scelte di prestigio dettate dal testamento, con la fondazione che mantiene saldamente la maggioranza.",
-      "details": "Viene delineato il futuro azionario del gruppo Giorgio Armani nel pieno rispetto delle volontà espresse dal fondatore. Il 15% delle quote viene suddiviso tra L'Oreal, EssilorLuxottica e gli eredi, garantendo partner industriali di altissimo profilo. La Fondazione Armani resta saldamente azionista di maggioranza per preservare l'indipendenza della maison.",
-      "keyPoints": [
-        "Assegnato il 15% del gruppo a partner di prestigio",
-        "Coinvolti L'Oreal, EssilorLuxottica e gli eredi",
-        "La Fondazione Armani resta azionista di maggioranza"
-      ],
+      "id": "gas-prezzo-scende-minimi-agosto",
       "category": "economia",
-      "isShocking": false,
-      "importance": 89,
+      "title": "Il prezzo del gas scende a 67,74 euro, toccando i minimi da agosto scorso",
+      "summary": "Alla Borsa di Amsterdam l'indice di riferimento Ttf archivia una flessione marcata del 5,7%.",
+      "details": "Buone notizie per i mercati del gas naturale in Europa. Sulla piazza virtuale Ttf di Amsterdam, le quotazioni hanno subito un ribasso del 5,7%, portando il prezzo a 67,74 euro per megawattora. Si tratta dei valori minimi registrati dallo scorso mese di agosto, offrendo un parziale sollievo alle bollette di industrie e consumatori domestici prima del picco dei consumi.",
+      "keyPoints": [
+        "Indice Ttf in calo del 5,7% ad Amsterdam",
+        "Prezzo fissato a 67,74 euro per MWh",
+        "Minimi da agosto per il mercato europeo del gas"
+      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 17:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html"
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 17:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html",
+      "isShocking": false,
+      "importance": 75
     },
     {
-      "id": "borsa-milano-chiusura-rosso",
-      "title": "Borsa di Milano chiude in calo insieme alle piazze europee, pesano Stellantis e Cucinelli",
-      "summary": "Seduta negativa per i listini del Vecchio Continente frenati dai timori sulle banche centrali e sull'intelligenza artificiale. Spread a 103 punti.",
-      "details": "Chiusura in territorio negativo per Piazza Affari e per le principali borse europee, influenzate dalle incertezze macroeconomiche globali e dai timori legati all'impatto dell'intelligenza artificiale. A Milano soffrono in particolare i titoli del comparto industriale e del lusso come Stellantis e Cucinelli, mentre si muovono in controtendenza Stm e Unipol. Lo spread Btp-Bund si attesta a quota 103 punti.",
-      "keyPoints": [
-        "Piazza Affari chiude in calo con l'Europa",
-        "Vendite su Stellantis e Cucinelli, bene Stm",
-        "Differenziale Btp-Bund stabile a 103 punti"
-      ],
+      "id": "borsa-milano-chiude-in-calo-stellantis",
       "category": "economia",
-      "isShocking": false,
-      "importance": 78,
+      "title": "Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli",
+      "summary": "Sessione negativa per Piazza Affari in linea con i listini europei; bene invece Stm e Unipol.",
+      "details": "Giornata di vendite per la Borsa di Milano, che ha terminato le contrattazioni in territorio negativo seguendo il trend fiacco delle principali piazze europee. A pesare sul listino milanese sono state soprattutto le vendite registrate sui titoli del settore industriale e del lusso, con Stellantis e Brunello Cucinelli in forte calo. In controtendenza si sono mosse Stm e Unipol, mentre lo spread tra Btp e Bund si è attestato a 103 punti base.",
+      "keyPoints": [
+        "Chiusura in rosso per Piazza Affari e l'Europa",
+        "Flessioni marcate per Stellantis e Cucinelli",
+        "Spread Btp-Bund stabile a quota 103 punti"
+      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 17:35",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html"
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "16 Dic • 18:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
+      "isShocking": false,
+      "importance": 70
     },
     {
-      "id": "famiglie-poverta-energetica-calo",
-      "title": "Oipe: in calo a 2,2 milioni le famiglie in povertà energetica nel corso del 2025",
-      "summary": "I dati indicano una contrazione del fenomeno nel Paese, offrendo segnali di miglioramento sul fronte del benessere economico domestico.",
-      "details": "Il quadro della povertà energetica in Italia registra segnali incoraggianti. Secondo i dati diffusi dall'Oipe, nel corso del 2025 il numero delle famiglie italiane che si trovano in questa condizione si è ridotto a 2,2 milioni, evidenziando un percorso di graduale attenuazione delle difficoltà economiche legate alle forniture domestiche rispetto agli anni precedenti.",
-      "keyPoints": [
-        "Famiglie in povertà energetica scese a 2,2 milioni",
-        "Rilevazione riferita ai dati del 2025",
-        "Segnale di sollievo per i bilanci domestici"
-      ],
+      "id": "armani-testamento-quote-loreal-essilux",
       "category": "economia",
-      "isShocking": false,
-      "importance": 70,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 15:15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html"
-    },
-    {
-      "id": "google-ftc-settlement-ai-schools",
-      "title": "Google patteggia con la FTC e pagherà un miliardo di dollari per la ricerca IA nelle scuole",
-      "summary": "L'accordo arriva dopo le forti pressioni dei genitori per consentire l'esclusione degli strumenti di intelligenza artificiale negli istituti scolastici.",
-      "details": "Una mossa da un miliardo di dollari per chiudere il contenzioso con la Federal Trade Commission statunitense. Google ha accettato di pagare la sanzione e di introdurre opzioni di opt-out dedicate ai genitori che non desiderano l'utilizzo di motori di ricerca basati sull'intelligenza artificiale all'interno dei programmi scolastici dei propri figli.",
+      "title": "Il 15% di Armani a L'Oréal, Essilux ed eredi in linea con la visione del fondatore",
+      "summary": "Leo Dell'Orco conferma che la Fondazione resta saldamente azionista di maggioranza del gruppo.",
+      "details": "Vengono definiti i dettagli successori del gruppo Giorgio Armani, con l'assegnazione del 15% delle quote a partner industriali strategici come L'Oréal ed EssilorLuxottica, oltre che agli eredi designati. Leo Dell'Orco ha sottolineato come tali scelte rispondano esattamente alle volontà espresse dal fondatore nel testamento. La Fondazione Armani manterrà comunque il controllo assoluto e la maggioranza azionaria della maison.",
       "keyPoints": [
-        "Accordo da un miliardo di dollari con la FTC",
-        "Introdotta la possibilita di opt-out per i genitori",
-        "Fari puntati sull'uso dell'IA nell'istruzione"
+        "Assegnazione del 15% delle quote a L'Oréal ed Essilux",
+        "Conferma della Fondazione come azionista di maggioranza",
+        "Piena continuità con le disposizioni testamentarie di Giorgio Armani"
       ],
-      "category": "scienza-tech",
-      "isShocking": true,
-      "importance": 90,
       "readTime": "2 min",
-      "source": "Ars Technica",
+      "source": "RSS di Economia - ANSA.it",
       "publishedAt": "16 Dic • 16:30",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
+      "isShocking": false,
+      "importance": 83
     },
     {
-      "id": "russia-ai-tools-recruitment",
-      "title": "Inchiesta Tech: la Russia ha usato strumenti IA della Silicon Valley per reclutare mercenari",
-      "summary": "Le aziende tecnologiche statunitensi hanno scoperto l'utilizzo improprio dei propri modelli di intelligenza artificiale per scopi di guerra.",
-      "details": "Un'indagine approfondita condotta da diverse aziende tecnologiche americane ha rivelato che reti di reclutamento russe hanno sfruttato strumenti di intelligenza artificiale generativa e piattaforme social create da colossi come OpenAI, Anthropic e Meta per attrarre cittadini stranieri da inviare a combattere nel conflitto in Ucraina.",
-      "keyPoints": [
-        "Sfruttati strumenti IA di aziende della Silicon Valley",
-        "Coinvolti modelli di OpenAI, Anthropic e Meta",
-        "Finalità di reclutamento per il conflitto ucraino"
-      ],
+      "id": "google-patto-ftc-intelligenza-artificiale-scuole",
       "category": "scienza-tech",
+      "title": "Google paga 1 miliardo alla FTC per l'uso dell'IA nelle scuole",
+      "summary": "L'accordo milionario arriva dopo le forti proteste dei genitori e le pressioni normative sulla ricerca scolastica potenziata.",
+      "details": "Una maxi sanzione da un miliardo di dollari è stata patteggiata da Google con la Federal Trade Commission statunitense. L'accordo giunge a seguito delle pressanti richieste dei comitati dei genitori, contrari all'integrazione forzata di strumenti di intelligenza artificiale all'interno dei motori di ricerca scolastici. La società si impegna ora a introdurre opzioni di opt-out dedicate ai minori nelle aule.",
+      "keyPoints": [
+        "Transazione economica da un miliardo di dollari con la FTC",
+        "Maggiore tutela e diritto di opt-out per gli studenti",
+        "Stretta regolamentazione sull'IA nei dispositivi scolastici"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 15:00",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "isShocking": true,
-      "importance": 93,
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "16 Dic • 14:00",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+      "importance": 90
     },
     {
-      "id": "fda-approves-blood-test-cancer",
-      "title": "La FDA approva un test del sangue per molteplici tumori ma gli esperti invitano alla prudenza",
-      "summary": "Il test da 800 dollari solleva dubbi nella comunita scientifica a causa del rischio di falsi positivi e falsi negativi potenzialmente pericolosi.",
-      "details": "L'agenzia sanitaria statunitense FDA ha dato il via libera a un nuovo esame ematico in grado di individuare diversi tipi di cancro attraverso un unico prelievo. Nonostante la novità tecnologica, la comunità oncologica ha espresso forti perplessità riguardo all'affidabilità clinica del test da 800 dollari, evidenziando il pericolo di generare ansie immotivate o diagnosi tardive.",
-      "keyPoints": [
-        "Approvato dalla FDA un test del sangue oncologico",
-        "Costo stimato intorno agli 800 dollari",
-        "Esperti preoccupati per l'affidabilità dei risultati"
-      ],
+      "id": "russia-reclutamento-stranieri-strumenti-ia",
       "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 82,
+      "title": "La Russia ha usato gli strumenti IA di Silicon Valley per reclutare combattenti",
+      "summary": "Le aziende tech statunitensi hanno scoperto l'utilizzo improprio dei propri modelli da parte di reclutatori russi.",
+      "details": "Un'indagine interna condotta da diverse aziende tecnologiche della Silicon Valley ha rivelato che reti di reclutamento russe hanno sfruttato i modelli linguistici e i social media occidentali per attrarre mercenari stranieri da mandare a combattere in Ucraina. L'uso strumentale di piattaforme basate su intelligenza artificiale solleva gravi interrogativi etici sulla sicurezza e sui controlli preventivi dei colossi digitali.",
+      "keyPoints": [
+        "Sfruttamento di strumenti IA commerciali per scopi bellici",
+        "Indagini avviate dai giganti tecnologici della Silicon Valley",
+        "Coinvolgimento di reti di reclutamento estere"
+      ],
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "16 Dic • 12:20",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+      "publishedAt": "16 Dic • 13:30",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "isShocking": false,
+      "importance": 84
     },
     {
-      "id": "wikipedia-ai-hardware-costs",
-      "title": "Wikipedia in crisi di costi per l'IA: la domanda di hardware triplica le spese di gestione",
-      "summary": "La Wikimedia Foundation fa i conti con l'aumento dei prezzi dei server e del traffico dati generato dai bot di scansione.",
-      "details": "L'esplosione dei data center dedicati all'intelligenza artificiale sta avendo ripercussioni inaspettate sulle infrastrutture digitali storiche. La Wikimedia Foundation ha comunicato che i costi per mantenere operativi i propri server sono triplicati, a causa dell'aumento dei prezzi dell'hardware e dell'intenso scraping di dati effettuato dai sistemi di machine learning.",
-      "keyPoints": [
-        "Spese hardware triplicate per Wikimedia",
-        "Impatto pesante dei data center IA sui costi di gestione",
-        "Pressione crescente sulle infrastrutture dei server"
-      ],
+      "id": "fda-approva-test-sangue-cancro-esperti-perplessi",
       "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 76,
+      "title": "FDA approva un test del sangue per molteplici tumori ma gli esperti sono scettici",
+      "summary": "Il test da 800 dollari solleva forti preoccupazioni tra i medici per il rischio elevato di falsi positivi e negativi.",
+      "details": "La Food and Drug Administration ha concesso il via libera a un nuovo test ematico commerciale dal costo di ottocento dollari, progettato per diagnosticare precocemente svariate tipologie di cancro attraverso un semplice prelievo. La comunità oncologica ha tuttavia espresso forti perplessità metodologiche, avvertendo che l'alta percentuale di falsi allarmi o mancate diagnosi potrebbe generare pericolosi allarmismi nei pazienti.",
+      "keyPoints": [
+        "Via libera regolatorio della FDA al test ematico oncologico",
+        "Costo di commercializzazione fissato a circa 800 dollari",
+        "Critiche della comunità scientifica sui rischi clinici associati"
+      ],
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "16 Dic • 11:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
-    },
-    {
-      "id": "bianca-balti-adhd",
-      "title": "Bianca Balti si racconta: 'La vita mi ha stupito, ho scoperto di avere l'ADHD'",
-      "summary": "In una lunga intervista la celebre modella condivide il suo percorso di consapevolezza e la capacità di perdonare il proprio passato.",
-      "details": "Un racconto intimo e profondo quello rilasciato da Bianca Balti, che si è aperta sulle pagine di Vanity Fair rivelando la diagnosi di deficit di attenzione e iperattività (ADHD). La modella ha spiegato come questa scoperta le abbia permesso di guardare alla propria esistenza con occhi diversi, trovando finalmente la forza di riconciliarsi con le proprie esperienze passate.",
-      "keyPoints": [
-        "La confessione della modella su Vanity Fair",
-        "La diagnosi di ADHD arrivata in età adulta",
-        "Un percorso di accettazione e perdono del passato"
-      ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 65,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 10:30",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html"
-    },
-    {
-      "id": "dunesday-box-office-record",
-      "title": "Cinema, in arrivo il 'Dunesday': previsto il botteghino più ricco della storia con 500 milioni",
-      "summary": "Grande attesa per il debutto cinematografico congiunto dei kolossal 'Avengers: Doomsday' e 'Dune - Parte Tre'.",
-      "details": "Hollywood si prepara a riscrivere i record storici degli incassi cinematografici mondiali. L'uscita contemporanea nelle sale di due colossali produzioni come 'Avengers: Doomsday' e l'atteso 'Dune - Parte Tre' sta generando previsioni di botteghino stratosferiche, stimolando gli analisti a pronosticare un weekend d'esordio complessivo superiore ai cinquecento milioni di dollari.",
-      "keyPoints": [
-        "Uscita congiunta per due grandi kolossal",
-        "Previsti incassi globali record per 500 milioni",
-        "Grande fermento nelle sale cinematografiche mondiali"
-      ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 79,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 09:45",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html"
-    },
-    {
-      "id": "dionne-warwick-ritiro",
-      "title": "Dionne Warwick dice addio alle scene: la leggendaria cantante va in pensione dopo 60 anni",
-      "summary": "A 86 anni la celebre voce della musica internazionale conclude la sua straordinaria carriera artistica.",
-      "details": "Una pagina memorabile della musica internazionale si chiude ufficialmente. A ottantasei anni e dopo oltre sei decenni di successi ininterrotti sui palchi di tutto il mondo, Dionne Warwick ha annunciato il suo ritiro definitivo dalle scene musicali, ponendo fine a una carriera costellata di brani immortali che hanno segnato la storia della canzone d'autore globale.",
-      "keyPoints": [
-        "Annuncio del ritiro dopo oltre 60 anni di carriera",
-        "La celebre interprete ha 86 anni",
-        "Lascia un patrimonio musicale di inestimabile valore"
-      ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 73,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 09:00",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/15/dionne-warwick-va-in-pensione-dopo-oltre-60-anni_7f70b0af-9907-4649-9913-d29a65a5e3ff.html"
-    },
-    {
-      "id": "ioleggoperche-record-donazioni",
-      "title": "Iniziativa #ioleggoperché: nuovo record di donazioni con oltre 713.000 volumi raccolti",
-      "summary": "Grande successo per la campagna di promozione della lettura, con migliaia di libri donati alle biblioteche scolastiche italiane.",
-      "details": "La solidarietà e l'amore per la lettura segnano un traguardo storico nel panorama culturale italiano. La campagna #ioleggoperché ha chiuso la sua ultima edizione registrando un record assoluto di adesioni e donazioni, superando quota 713mila volumi raccolti. Tra i titoli più regalati dai cittadini figurano opere amate dai più piccoli come 'Il ladro di zucche' e 'Nonna Gruffalò'.",
-      "keyPoints": [
-        "Superati i 713.000 libri donati alle scuole",
-        "Nuovo record storico per la campagna di lettura",
-        "Grande partecipazione di pubblico e librerie"
-      ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 68,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 08:30",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/ioleggoperche-nuovo-record-di-donazioni-per-un-totale-di-oltre-713.000-volumi_a6fb08f8-7753-4aa5-8731-be970b6c6164.html"
-    },
-    {
-      "id": "mostra-raffaella-carra-roma",
-      "title": "Raffaella Carrà celebrata a Roma: al Museo delle Civiltà una grande mostra antologica",
-      "summary": "Dal 26 gennaio al 15 aprile un percorso espositivo per raccontare l'icona della televisione e della cultura popolare italiana.",
-      "details": "Roma si prepara a rendere omaggio a una delle figure più amate e rivoluzionarie dello spettacolo italiano e internazionale. Il Museo delle Civiltà ospiterà, a partire dal prossimo 26 gennaio e fino al 15 aprile, una grande mostra interamente dedicata a Raffaella Carrà, ripercorrendo l'impatto straordinario che l'artista ha avuto sul costume, sulla televisione e sulla cultura pop.",
-      "keyPoints": [
-        "Esposizione al Museo delle Civiltà di Roma",
-        "Apertura dal 26 gennaio al 15 aprile",
-        "Omaggio alla carriera e al costume di Raffaella Carrà"
-      ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 71,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 08:00",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/15/raffaella-carra-mostra-a-roma-per-raccontare-lartista-che-ha-cambiato-tv-e-cultura_172acc00-74dd-4af2-b86e-133a5add91ae.html"
-    },
-    {
-      "id": "supercoppa-inter-lazio-duomo",
-      "title": "Supercoppa, lunedì l'incontro in forma privata tra Inter e Lazio in Duomo con l'arcivescovo",
-      "summary": "Le delegazioni delle due squadre finaliste ricevute dall'arcivescovo di Milano alla vigilia del match decisivo.",
-      "details": "In vista della supersfida che assegnerà il trofeo, le squadre finaliste di Inter e Lazio vivranno un momento di raccoglimento istituzionale. Lunedì è infatti previsto un incontro in forma strettamente privata nel Duomo di Milano, dove i club saranno accolti dall'arcivescovo meneghino alla vigilia della cruciale contesa calcistica.",
-      "keyPoints": [
-        "Incontro privato nel Duomo di Milano",
-        "Presenti i dirigenti e le squadre di Inter e Lazio",
-        "Ricevimento ufficiale alla vigilia della finale"
-      ],
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 75,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 19:10",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/supercoppa-lunedi-inter-e-lazio-in-duomo-dallarcivescovo-di-milano_721061e5-a444-42dc-b574-3a71ceb0516e.html"
-    },
-    {
-      "id": "fifa-solidarieta-club",
-      "title": "Fifa stanzia 250 milioni di dollari per i club attraverso il Programma di Solidarietà",
-      "summary": "Risorse economiche destinate a sostenere le societa calcistiche che non hanno preso parte alla competizione mondiale.",
-      "details": "L'organismo di governo del calcio mondiale ha varato un nuovo piano di distribuzione finanziaria. La FIFA ha infatti annunciato lo stanziamento complessivo di 250 milioni di dollari nell'ambito del Programma di Solidarietà, un fondo creato appositamente per offrire un sostegno economico concreto ai club che non hanno partecipato al torneo Mondiale.",
-      "keyPoints": [
-        "Fondo complessivo di 250 milioni di dollari",
-        "Risorse destinate ai club esclusi dal Mondiale",
-        "Iniziativa a supporto della stabilità delle società"
-      ],
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 77,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 16:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/fifa-dal-programma-di-solidarieta-250-milioni-di-dollari-ai-club_fa757736-5e47-465d-8a4e-01348ae0f323.html"
-    },
-    {
-      "id": "treno-epoca-itinerari-italiani",
-      "title": "Turismo lento, tredici itinerari italiani a bordo di treni d'epoca in un nuovo volume",
-      "summary": "Una guida fotografica edita da EDT e realizzata con la consulenza della Fondazione FS Italiane per riscoprire il Paese su rotaia.",
-      "details": "Un viaggio affascinante attraverso la storia e i panorami più suggestivi d'Italia sulle tracce della mobilità dolce. Un nuovo volume fotografico e guida turistica, realizzato in collaborazione con la Fondazione FS Italiane, raccoglie tredici itinerari esclusivi da percorrere a bordo di treni storici, valorizzando le bellezze nascoste del territorio nazionale.",
-      "keyPoints": [
-        "Pubblicata una nuova guida turistica edita da EDT",
-        "Realizzata con la consulenza della Fondazione FS Italiane",
-        "Tredici percorsi panoramici sui treni d'epoca"
-      ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 62,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 11:30",
-      "url": "https://www.ansa.it/canale_viaggi/notizie/itinerari/2026/12/15/dove-comincia-il-viaggio-tredici-itinerari-italiani-a-bordo-di-treni-depoca_25f20913-d488-468e-99b3-c1878de4a4b8.html"
-    },
-    {
-      "id": "met-museo-mostra-omero-ulisse",
-      "title": "Il mare di Omero e le rotte di Ulisse in mostra al Metropolitan Museum di New York",
-      "summary": "Protagonista l'archeologia italiana con il debutto negli Stati Uniti dello Zeus di Ugento e reperti da Selinunte e Vulci.",
-      "details": "I tesori archeologici italiani sbarcano in grande stile a New York. Il prestigioso Metropolitan Museum ospita una straordinaria esposizione incentrata sui viaggi epici di Ulisse ed Ercole attraverso il Mediterraneo antico. Al centro della scena vi è il debutto negli Stati Uniti del celebre Zeus di Ugento, affiancati da reperti unici provenienti da importanti aree archeologiche come Selinunte e Vulci.",
-      "keyPoints": [
-        "Mostra archeologica di rilievo internazionale al Met",
-        "Primo viaggio negli USA per lo Zeus di Ugento",
-        "Valorizzazione dei reperti da Selinunte a Vulci"
-      ],
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 75,
-      "readTime": "2 min",
-      "source": "ANSA.it",
       "publishedAt": "16 Dic • 10:00",
-      "url": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/15/al-met-in-mostra-il-mare-di-omero-sulle-rotte-di-ulisse-ed-ercole_85979288-360e-49a7-9d6a-9b9632cbfad2.html"
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "isShocking": false,
+      "importance": 79
+    },
+    {
+      "id": "cina-usa-accordo-cooperazione-semiconduttori",
+      "category": "scienza-tech",
+      "title": "Pechino: Donald Trump e Xi Jinping d'accordo sulla cooperazione per i chip",
+      "summary": "Il governo cinese riferisce di un'apertura all'export di semiconduttori nonostante le tensioni sulle forniture Nvidia.",
+      "details": "Secondo quanto dichiarato dalle autorità di Pechino, il presidente statunitense Donald Trump e il leader cinese Xi Jinping avrebbero raggiunto un'intesa di massima per una cooperazione bilaterale nel settore strategico dei semiconduttori. L'accordo prevederebbe un incremento delle esportazioni di chip avanzati verso il mercato asiatico, pur rimanendo sotto la lente d'ingrandimento per le recenti vicende legate ai controlli tecnologici su Nvidia.",
+      "keyPoints": [
+        "Dialogo strategico tra Stati Uniti e Cina sui microchip",
+        "Ipotesi di sblocco parziale per l'export di semiconduttori",
+        "Continuano le verifiche sulle restrizioni industriali precedenti"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 09:15",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "isShocking": false,
+      "importance": 82
+    },
+    {
+      "id": "coppa-italia-napoli-fiorentina-diretta",
+      "category": "sport",
+      "subCategory": "calcio",
+      "title": "Coppa Italia, in campo Napoli-Fiorentina per gli ottavi di finale",
+      "summary": "FSfida da dentro o fuori allo stadio Diego Armando Maradona per l'accesso ai quarti della competizione nazionale.",
+      "details": "Serata di grande calcio in Coppa Italia con il fischio d'inizio del match degli ottavi di finale tra Napoli e Fiorentina. Le due formazioni si affrontano in gara unica sul rettangolo verde per conquistare il pass che vale i quarti di torneo. I tecnici schierano le migliori formazioni possibili per inseguire l'obiettivo stagionale.",
+      "keyPoints": [
+        "Incontro valido per gli ottavi di finale di Coppa Italia",
+        "Formula a eliminazione diretta in gara unica",
+        "In palio il passaggio del turno verso i quarti"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 20:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-in-campo-napoli-fiorentina-diretta_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
+      "isShocking": false,
+      "importance": 76
+    },
+    {
+      "id": "psg-vince-coppa-intercontinentale",
+      "category": "sport",
+      "subCategory": "calcio",
+      "title": "Mamelodi battuto 2-0, il PSG conquista la Coppa Intercontinentale",
+      "summary": "Parigini a segno nel primo tempo con Ferran Torres e raddoppio nella ripresa firmato da Ndjantou.",
+      "details": "Il Paris Saint-Germain aggiunge un altro trofeo alla sua bacheca vincendo la Coppa Intercontinentale grazie al successo per 2-0 contro il Mamelodi. La compagine parigina ha sbloccato il match nella prima frazione di gioco con la stoccata di Ferran Torres, per poi chiudere definitivamente i conti nel secondo tempo grazie alla marcatura di Ndjantou.",
+      "keyPoints": [
+        "Vittoria netta per 2-0 dei parigini in finale",
+        "Gol decisivi di Ferran Torres e Ndjantou",
+        "Trofeo internazionale sollevato dalla formazione francese"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 19:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/mamelodi-battuto-2-0-il-psg-vince-coppa-intercontinentale_a1baaeba-cdae-4fce-9901-1e3fad276986.html",
+      "isShocking": false,
+      "importance": 80
+    },
+    {
+      "id": "supercoppa-inter-lazio-duomo-milano",
+      "category": "sport",
+      "subCategory": "calcio",
+      "title": "Supercoppa: lunedì Inter e Lazio in Duomo dall'arcivescovo di Milano",
+      "summary": "Incontro istituzionale in forma privata alla vigilia della grande sfida per il trofeo nazionale.",
+      "details": "In vista dell'imminente scontro per la Supercoppa, le delegazioni ufficiali di Inter e Lazio faranno visita lunedì all'arcivescovo di Milano in Duomo. L'incontro, organizzato in forma privata, rappresenta il tradizionale momento di raccoglimento e fair play istituzionale che precede le grandi finali calcistiche disputate nel capoluogo lombardo.",
+      "keyPoints": [
+        "Incontro istituzionale tra i club finalisti e l'arcivescovo",
+        "Cerimonia in forma privata prevista per lunedì",
+        "Tradizionale appuntamento alla vigilia della Supercoppa"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 17:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/supercoppa-lunedi-inter-e-lazio-in-duomo-dallarcivescovo-di-milano_721061e5-a444-42dc-b574-3a71ceb0516e.html",
+      "isShocking": false,
+      "importance": 65
+    },
+    {
+      "id": "ferrari-nuova-sf-27-presentazione-febbraio",
+      "category": "sport",
+      "subCategory": "formula1",
+      "title": "F1: la nuova monoposto Ferrari si chiamerà SF-27, debutto il 17 febbraio",
+      "summary": "La scuderia di Maranello ufficializza la data e il nome della vettura per il campionato mondiale.",
+      "details": "La scuderia di Maranello ha sciolto le riserve svelando ufficialmente il nome della monoposto che affronterà il prossimo campionato di Formula 1: si chiamerà SF-27. L'atteso appuntamento per la presentazione ufficiale alla stampa e ai tifosi è stato fissato per il prossimo 17 febbraio, sotto lo slogan 'Una squadra, una data'.",
+      "keyPoints": [
+        "Nome ufficiale della nuova vettura: SF-27",
+        "Data di presentazione fissata per il 17 febbraio",
+        "Grande attesa a Maranello per la nuova stagione di F1"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 16:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/f1-la-nuova-ferrari-sara-sf-27-il-17-febbraio-la-presentazione_a270ac3b-b873-4974-958f-537daffb2f81.html",
+      "isShocking": false,
+      "importance": 81
+    },
+    {
+      "id": "vigna-scelta-team-principal-ferrari",
+      "category": "sport",
+      "subCategory": "formula1",
+      "title": "Vigna: \"Tanti si offrono come team principal Ferrari, la scelta va ponderata\"",
+      "summary": "L'amministratore delegato di Maranello ribadisce che la decisione finale spetta al presidente Elkann e a lui.",
+      "details": "Intervenuto sul futuro assetto della squadra corse, l'ad della Ferrari Benedetto Vigna ha fatto il punto sulle candidature per il ruolo di team principal. Sottolineando l'altissimo numero di professionisti che si sono offerti per la prestigiosa carica, Vigna ha evidenziato che la scelta richiederà ponderatezza e verrà presa in pieno accordo con il presidente John Elkann.",
+      "keyPoints": [
+        "Numerose candidature ricevute per la guida del muretto Ferrari",
+        "Processo di valutazione accurato da parte dei vertici aziendali",
+        "Decisione finale condivisa tra Elkann e lo stesso Vigna"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 15:45",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/vigna-tanti-si-offrono-come-team-principal-ferrari-la-scelta-va-ponderata_d5b1cd9b-7f29-4f12-90ba-091589a7a0d6.html",
+      "isShocking": false,
+      "importance": 73
+    },
+    {
+      "id": "taekwondo-molin-bronzo-europei-under-21",
+      "category": "sport",
+      "subCategory": "generale",
+      "title": "Taekwondo: l'azzurro Molin conquista la medaglia di bronzo agli Europei Under 21",
+      "summary": "Terza medaglia continentale consecutiva in tre anni per il giovane atleta italiano.",
+      "details": "Arriva un nuovo prestigioso podio internazionale per i colori azzurri grazie alle arti marziali. L'atleta italiano Molin ha conquistato una splendida medaglia di bronzo ai campionati europei di taekwondo Under 21. Per il giovane talento si tratta del terzo podio continentale consecutivo in tre anni, a conferma di una crescita costante e di altissimo livello agonistico.",
+      "keyPoints": [
+        "Bronzo conquistato agli Europei Under 21 di taekwondo",
+        "Terza medaglia continentale consecutiva per il giovane azzurro",
+        "Grande soddisfazione per i risultati federali nel settore giovanile"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "16 Dic • 14:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/taekwondo-molin-bronzo-agli-europei-under-21_25a4fafa-a513-4355-8b16-0dd9a238f630.html",
+      "isShocking": false,
+      "importance": 67
+    },
+    {
+      "id": "panettone-artigianale-trend-natale-2026",
+      "category": "cronaca",
+      "title": "Panettone artigianale in mille varianti, i trend del Natale 2026",
+      "summary": "Creme d'accompagnamento, farciture all'albicocca e nuove interpretazioni conquistano le tavole festive.",
+      "details": "L'arte dolciaria italiana si rinnova per le festività natalizie del 2026, puntando su una straordinaria varietà di panettoni artigianali. Tra i trend dominanti di quest'anno spiccano le creme spalmabili da abbinare al momento del servizio, le farciture alla frutta con particolare attenzione all'albicocca e abbinamenti gourmet inediti che valorizzano la tradizione pasticcera del Paese.",
+      "keyPoints": [
+        "Esplosione di varianti artigianali per il Natale 2026",
+        "Crescente successo delle creme di accompagnamento dedicate",
+        "Innovazione nei ripieni alla frutta e ingredienti locali"
+      ],
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "04 Dic • 09:00",
+      "url": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/04/panettone-artigianale-in-mille-varianti-i-trend-del-natale-2026_2fd4327c-8a7e-4766-a824-364e8ab1b5e6.html",
+      "isShocking": false,
+      "importance": 60
     }
   ]
 }
