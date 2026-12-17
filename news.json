@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T03:39:58.955997+01:00",
-  "editionLabel": "Aggiornato 17/12/2026 • 03:39",
+  "updatedAt": "2026-12-17T04:33:59.480520+01:00",
+  "editionLabel": "Aggiornato 17/12/2026 • 04:33",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,41 +271,18 @@
   },
   "articles": [
     {
-      "id": "un-peacekeepers-killed-golan-heights",
-      "title": "Quattro caschi blu dell'ONU uccisi da fuoco di artiglieria israeliano in Siria",
-      "summary": "Il drammatico incidente è avvenuto nel sud della Siria. L'esercito israeliano parla di un colpo partito inavvertitamente verso una posizione ONU sulle Alture del Golan.",
-      "details": "Un tragico evento ha scosso la diplomazia internazionale: quattro membri delle forze di pace delle Nazioni Unite originari del Nepal sono rimasti uccisi a seguito di un bombardamento di artiglieria nel sud della Siria. Le autorità militari di Israele hanno dichiarato che il fuoco è stato accidentale e ha colpito per errore una postazione delle forze ONU localizzata nella strategica area delle Alture del Golan, aprendo interrogativi urgenti sulla sicurezza nella regione.",
+      "id": "ucraina-russia-maxi-scambio-prigionieri",
+      "title": "Ucraina e Russia: effettuato il più grande scambio di prigionieri dall'inizio del conflitto",
+      "summary": "Oltre 2.000 prigionieri di guerra sono stati scambiati tra martedì e mercoledì in Bielorussia, in quella che rappresenta la più grande operazione di questo tipo dall'inizio della guerra.",
+      "details": "L'accordo, mediato con il coinvolgimento di emissari statunitensi tra cui Jared Kushner e Steve Witkoff, ha permesso il rilascio di più di 2.000 detenuti in territorio bielorusso. Si tratta di un evento umanitario di portata storica che riaccende una flebile speranza per la distensione diplomatica nell'area.",
       "keyPoints": [
-        "Quattro caschi blu del Nepal uccisi nel sud della Siria",
-        "L'esercito israeliano ammette il colpo d'artiglieria involontario",
-        "L'incidente è avvenuto nella zona delle Alture del Golan"
+        "Oltre 2.000 prigionieri di guerra scambiati in Bielorussia",
+        "Coinvolti emissari diplomatici statunitensi nella mediazione",
+        "Il più grande scambio dall'inizio delle ostilità"
       ],
       "readTime": "2 min",
       "source": "BBC News",
       "publishedAt": "16 Dic • 21:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "location": {
-        "name": "Alture del Golan, Siria",
-        "lat": 33.125,
-        "lon": 35.858
-      },
-      "importance": 98,
-      "isShocking": true
-    },
-    {
-      "id": "maxi-scambio-prigionieri-ucraina-russia",
-      "title": "Ucraina e Russia: in corso il più grande scambio di prigionieri dall'inizio del conflitto",
-      "summary": "Oltre 2.000 prigionieri di guerra sono stati scambiati tra martedì e mercoledì in Bielorussia. Si tratta dell'operazione di rilascio più imponente dall'inizio della guerra.",
-      "details": "Un segnale di svolta umanitaria, seppur circoscritto, arriva dalla Bielorussia, dove si sta completando uno dei più grandi scambi di prigionieri di guerra tra Ucraina e Russia dall'inizio delle ostilità. Più di duemila persone sono state coinvolte nell'operazione complessa mediata e seguita da inviati internazionali, offrendo un barlume di speranza per le famiglie coinvolte nel conflitto.",
-      "keyPoints": [
-        "Oltre 2.000 prigionieri di guerra scambiati tra le parti",
-        "L'operazione logistica si svolge in territorio bielorusso",
-        "Presenti anche inviati diplomatici statunitensi come Kushner e Witkoff"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "16 Dic • 19:30",
       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
@@ -313,409 +290,440 @@
         "lat": 53.9,
         "lon": 27.5667
       },
-      "importance": 92,
-      "isShocking": true
+      "isShocking": true,
+      "importance": 98
     },
     {
-      "id": "ia-scova-studi-scientifici-falsi",
-      "title": "L'Intelligenza Artificiale smaschera centinaia di studi scientifici anomali: coinvolti anche premi Nobel",
-      "summary": "Un'indagine condotta con l'ausilio dell'IA ha portato alla luce paper scientifici basati su dati casuali. Coinvolti ricercatori di primissimo piano.",
-      "details": "La comunità scientifica internazionale trema di fronte a una scoperta clamorosa: l'analisi sistematica condotta tramite algoritmi avanzati di intelligenza artificiale ha individuato centinaia di studi accademici ritenuti anomali. All'interno di questi lavori, i dati non rispecchierebbero misurazioni reali ma sarebbero stati generati casualmente, travolgendo nella polemica anche personalità insignite del prestigioso premio Nobel.",
+      "id": "google-multa-ftc-intelligenza-artificiale",
+      "title": "Google patteggia con la FTC: pagherà 1 miliardo di dollari per la ricerca IA nelle scuole",
+      "summary": "La Federal Trade Commission ha costretto Google a un accordo miliardario per consentire alle famiglie di escludere l'uso della ricerca basata sull'intelligenza artificiale negli istituti scolastici.",
+      "details": "La pressione dei genitori e le rigide normative sulla privacy dei minori hanno spinto l'autorità garante a intervenire pesantemente sulle politiche scolastiche del gigante di Mountain View. L'accordo prevede una sanzione di un miliardo di dollari e l'obbligo di introdurre un sistema di opt-out per gli studenti.",
       "keyPoints": [
-        "Centinaia di ricerche scientifiche ritenute inattendibili",
-        "Dati generati artificialmente tramite generatori casuali",
-        "Coinvolti accademici di fama mondiale e premi Nobel"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "16 Dic • 14:20",
-      "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html",
-      "category": "scienza-tech",
-      "importance": 90,
-      "isShocking": true
-    },
-    {
-      "id": "ftc-google-ai-schools-settlement",
-      "title": "Google patteggia un miliardo di dollari con la FTC sulle ricerche con IA nelle scuole",
-      "summary": "La Federal Trade Commission ha costretto il colosso di Mountain View a cedere alle richieste dei genitori, introducendo opzioni di esclusione nelle aule.",
-      "details": "Una mossa severa da parte delle autorità antitrust statunitensi costa a Google una sanzione e un accordo economico pari a un miliardo di dollari. La disputa, incentrata sull'introduzione pervasiva di motori di ricerca basati sull'intelligenza artificiale all'interno degli istituti scolastici, ha spinto l'azienda a garantire tutele maggiori e il diritto dei genitori di far escludere i propri figli da tali sistemi.",
-      "keyPoints": [
-        "Accordo da un miliardo di dollari siglato con la FTC",
-        "Garantito il diritto di opzione di esclusione per gli studenti",
-        "Sotto accusa l'utilizzo dell'IA di ricerca nelle scuole"
+        "Accordo da 1 miliardo di dollari imposto dalla FTC",
+        "Introdotto l'obbligo di opt-out per i minori nelle scuole",
+        "Riflessi profondi sull'etica e l'adozione dell'IA nella didattica"
       ],
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "16 Dic • 18:00",
+      "publishedAt": "16 Dic • 19:45",
       "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "category": "scienza-tech",
-      "importance": 88,
-      "isShocking": false
+      "isShocking": true,
+      "importance": 95
+    },
+    {
+      "id": "onu-morte-caschi-blu-siria",
+      "title": "Siria meridionale: quattro caschi blu dell'ONU uccisi da fuoco di artiglieria israeliano",
+      "summary": "Le forze armate israeliane hanno ammesso che il fuoco d'artiglieria ha colpito 'per errore' una postazione delle Nazioni Unite nel Golan, causando la morte di peacekeeper nepalesi.",
+      "details": "L'incidente ha scatenato immediate reazioni della comunità internazionale e dell'agenzia ONU, che ha confermato il decesso di quattro membri nepalesi delle forze di pace. Israele ha definito l'accaduto un tragico errore operativo avvenuto durante le operazioni militari nel sud della Siria.",
+      "keyPoints": [
+        "Quattro caschi blu nepalesi deceduti nel Golan Heights",
+        "L'esercito israeliano parla di colpo d'artiglieria involontario",
+        "Tensioni crescenti al confine meridionale siriano"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 18:30",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Alture del Golan, Siria",
+        "lat": 33.1,
+        "lon": 35.85
+      },
+      "isShocking": true,
+      "importance": 92
+    },
+    {
+      "id": "armani-testamento-quote-societarie",
+      "title": "Impero Armani: il 15% delle quote assegnato a L'Oreal, Essilux ed eredi",
+      "summary": "Nel rispetto delle disposizioni testamentarie del fondatore, la Fondazione Armani resta azionista di maggioranza mentre entrano nuovi partner strategici di prestigio.",
+      "details": "La governance del gruppo di moda si evolve con l'ingresso di colossi come L'Oreal ed Essilux, a cui viene destinato complessivamente il 15% delle quote societarie. I vertici aziendali, tra cui Leo Dell'Orco, hanno confermato la piena continuità con la visione originaria dello stilista.",
+      "keyPoints": [
+        "Assegnazione del 15% a L'Oreal, Essilux ed eredi",
+        "La Fondazione Armani mantiene saldamente la maggioranza",
+        "Conferma dei piani strategici indicati nel testamento"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 17:15",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 88
+    },
+    {
+      "id": "ia-scova-studi-scientifici-falsi",
+      "title": "L'intelligenza artificiale smaschera centinaia di studi scientifici anomali, coinvolto anche un Premio Nobel",
+      "summary": "Un'indagine condotta tramite strumenti avanzati di IA ha rivelato la presenza di dati fittizi e generati casualmente in numerosi articoli accademici.",
+      "details": "La comunità scientifica è in fermento dopo la scoperta che centinaia di pubblicazioni di rilievo contenevano dati non reali creati da generatori di numeri casuali. Tra i lavori finiti sotto la lente d'ingrandimento figurano anche firme di altissimo profilo, compresi accademici insigniti del Nobel.",
+      "keyPoints": [
+        "Centinaia di paper scientifici invalidati da controlli algoritmici",
+        "Rilevati dati fittizi creati con generatori casuali",
+        "Coinvolgimento inatteso di esponenti di livello internazionale"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 16:40",
+      "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html",
+      "category": "scienza-tech",
+      "isShocking": true,
+      "importance": 90
     },
     {
       "id": "ue-approva-pillola-obesita-diabete",
-      "title": "Unione Europea dà il via libera alla prima pillola giornaliera per obesità e diabete",
-      "summary": "La Commissione Europea ha approvato l'orforglipron, la prima piccola molecola agonista del recettore Glp-1 somministrabile per via orale.",
-      "details": "Una svolta epocale per la medicina e la farmacologia europea: la Commissione Europea ha ufficialmente autorizzato l'immissione in commercio dell'orforglipron. Si tratta della prima piccola molecola con azione agonista del Glp-1 che non richiede iniezioni, ma può essere assunta comodamente con una somministrazione giornaliera in formato di pillola, promettendo di rivoluzionare i trattamenti contro il diabete e l'obesità grave.",
+      "title": "Lotta all'obesità e al diabete: l'Unione Europea approva la prima pillola giornaliera",
+      "summary": "Via libera della Commissione Europea a orforglipron, la prima piccola molecola agonista del recettore del Glp-1 somministrabile per via orale.",
+      "details": "Si apre una nuova era terapeutica per il trattamento del diabete di tipo 2 e dell'obesità grave grazie al farmaco sviluppato in formato di compressa giornaliera. L'approvazione comunitaria semplificherà notevolmente i piani di cura per milioni di pazienti europei, eliminando la necessità di iniezioni periodiche.",
       "keyPoints": [
-        "Approvazione europea per l'orforglipron",
-        "Prima molecola orale Glp-1 per obesità e diabete",
-        "Trattamento semplificato con assunzione in pillola quotidiana"
+        "Approvazione UE per l'orforglipron in compresse",
+        "Prima molecola orale agonista di Glp-1 sul mercato",
+        "Ampia ricaduta clinica per la gestione di diabete e obesità"
       ],
       "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "15 Dic • 11:15",
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 15:20",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html",
       "category": "scienza-tech",
-      "importance": 87,
-      "isShocking": false
+      "isShocking": false,
+      "importance": 85
     },
     {
-      "id": "armani-cessione-quote-loreal-essilux",
-      "title": "Testamento di Giorgio Armani: il 15% del gruppo passa a L'Oréal, Essilux ed eredi",
-      "summary": "Confermata la visione strategica del fondatore. La Fondazione Armani resta saldamente l'azionista di maggioranza del colosso della moda.",
-      "details": "Vengono svelati i dettagli cruciali legati alla governance post-fondazione della celebre maison di moda italiana. Come stabilito dalle volontà testamentarie di Giorgio Armani, una quota complessiva del 15% è stata destinata a partner industriali di prestigio internazionale come L'Oréal ed EssilorLuxottica, oltre agli eredi, garantendo al contempo alla Fondazione il controllo e la maggioranza assoluta dell'azienda.",
+      "id": "coppa-italia-fiorentina-napoli",
+      "title": "Coppa Italia: la Fiorentina batte il Napoli ai rigori e vola ai quarti di finale",
+      "summary": "Dopo l'1-1 maturato nei tempi regolamentari con i gol di Njie e Favasuli, i calci di rigore premiano i viola e condannano gli azzurri.",
+      "details": "Al termine di una sfida intensa e combattuta al Franchi, la Fiorentina conquista l'accesso ai quarti di finale della competizione superando il Napoli dal dischetto. Decisivi gli errori decisivi di Politano e Alisson nella lotteria finale, mentre il tecnico Vanoli elogia la grande prestazione collettiva.",
       "keyPoints": [
-        "Assegnazione del 15% delle quote a L'Oréal ed Essilux",
-        "Conferma della continuità secondo i desideri di Giorgio Armani",
-        "La Fondazione mantiene il controllo strategico e di maggioranza"
+        "Risultato di 1-1 al novantesimo con reti di Njie e Favasuli",
+        "Errori dal dischetto fatali per il Napoli",
+        "Fiorentina qualificata tra le prime otto del torneo"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "16 Dic • 16:45",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
-      "category": "economia",
-      "importance": 86,
-      "isShocking": false
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 23:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_3e29cbbe-5be8-4e24-aa3c-6b0e85049f8e.html",
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 82
+    },
+    {
+      "id": "coppa-intercontinentale-psg-mamelodi",
+      "title": "Coppa Intercontinentale: il Paris Saint-Germain supera il Mamelodi e trionfa",
+      "summary": "I parigini si aggiudicano il trofeo internazionale grazie alle reti messe a segno da Ferran Torres e dal giovane Ndjantou.",
+      "details": "Il Paris Saint-Germain domina la finale della Coppa Intercontinentale imponendosi per 2-0 sulla formazione sudafricana del Mamelodi Sundowns. La sblocca Ferran Torres nel primo tempo, mentre il definitivo raddoppio nella ripresa chiude definitivamente i conti.",
+      "keyPoints": [
+        "Vittoria netta per 2-0 del PSG",
+        "Gol decisivi firmati da Ferran Torres e Ndjantou",
+        "Conquista del titolo intercontinentale"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 22:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/mamelodi-battuto-2-0-il-psg-vince-la-coppa-intercontinentale-a1baaeba-cdae-4fce-9901-1e3fad276986.html",
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 80
+    },
+    {
+      "id": "ferrari-scelta-team-principal",
+      "title": "Formula 1, Vigna sul post-team principal Ferrari: \"Scelta centrale che richiede ponderazione\"",
+      "summary": "L'amministratore delegato di Maranello fa chiarezza sulle numerose candidature spontanee arrivate per guidare la scuderia del Cavallino.",
+      "details": "Intervenuto sulle prospettive della Ferrari in vista della prossima stagione di Formula 1, l'AD Benedetto Vigna ha sottolineato l'importanza del ruolo di team principal. La decisione finale, ha ribadito il dirigente, spetterà al presidente John Elkann insieme alla direzione aziendale.",
+      "keyPoints": [
+        "Numerose candidature ricevute dalla scuderia",
+        "Processo di valutazione affidato a Elkann e Vigna",
+        "Riflessi cruciali per il futuro agonistico in Formula 1"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 14:10",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/vigna-tanti-si-offrono-come-team-principal-ferrari-la-scelta-va-ponderata_d5b1cd9b-7f29-4f12-90ba-091589a7a0d6.html",
+      "category": "sport",
+      "subCategory": "formula1",
+      "isShocking": false,
+      "importance": 78
     },
     {
       "id": "prezzo-gas-minimi-agosto",
-      "title": "Crollo del prezzo del gas naturale: l'indice Ttf scende a 67,74 euro",
-      "summary": "Sul mercato di Amsterdam le quotazioni registrano un ribasso del 5,7%, toccando i livelli minimi registrati dallo scorso mese di agosto.",
-      "details": "Buone notizie per i mercati energetici europei e per i consumatori: il prezzo del gas naturale continua la sua discesa ad Amsterdam. L'indice di riferimento Ttf ha chiuso le contrattazioni a quota 67,74 euro al megawattora, segnando una flessione percentuale del 5,7% che riporta le materie prime energetiche sui minimi fatti registrare la scorsa estate.",
+      "title": "Mercati energetici: il prezzo del gas crolla a 67 euro, ai minimi da agosto",
+      "summary": "La borsa di Amsterdam registra un calo marcato dell'indice Ttf del 5,7%, portando sollievo alle forniture industriali e domestiche.",
+      "details": "Nuova boccata d'ossigeno per i mercati energetici europei con le quotazioni del gas naturale che scendono fino a quota 67,74 euro al megawattora. Il ribasso percentuale riflette un quadro di stabilizzazione delle riserve e un clima mite che riduce la pressione speculativa.",
       "keyPoints": [
-        "Prezzo del gas giù a 67,74 euro ad Amsterdam",
-        "Ribasso giornaliero del 5,7% sui mercati finanziari",
-        "Valori minimi che non si vedevano da agosto"
+        "Indice Ttf in calo del 5,7% ad Amsterdam",
+        "Valori minimi toccati dallo scorso mese di agosto",
+        "Effetti positivi sulle bollette e sui costi industriali"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "16 Dic • 17:10",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 17:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html",
       "category": "economia",
-      "importance": 82,
-      "isShocking": false
+      "isShocking": false,
+      "importance": 77
     },
     {
       "id": "petrolio-rialzo-new-york",
-      "title": "Mercati energetici: il petrolio chiude in deciso rialzo a New York a 78,59 dollari",
-      "summary": "Le quotazioni del greggio statunitense registrano un incremento del 3,3% spinte dalle dinamiche della domanda globale e delle scorte.",
-      "details": "Sessione particolarmente vivace per il mercato petrolifero statunitense: le quotazioni del greggio a New York hanno archiviato la giornata con un sensibile rialzo del 3,3%, portandosi a quota 78,59 dollari al barile. Un movimento che riflette le tensioni geopolitiche e le fluttuazioni periodiche legate alle stime sulle riserve energetiche globali.",
+      "title": "Petrolio in forte rialzo a New York: le quotazioni si attestano a 78,59 dollari",
+      "summary": "Chiusura di seduta in deciso verde per l'oro nero nella piazza statunitense, con un incremento percentuale superiore al 3%.",
+      "details": "I contratti futures sul petrolio greggio hanno registrato una spinta rialzista del 3,3%, spingendo le quotazioni oltre la soglia dei 78 dollari al barile. Gli operatori monitorano costantemente le dinamiche dell'offerta globale e i dati sulle scorte commerciali americane.",
       "keyPoints": [
-        "Chiusura a 78,59 dollari al barile a New York",
-        "Aumento percentuale del 3,3% nella seduta",
-        "Riflesso delle dinamiche di scorta e geopolitica"
+        "Aumento giornaliero del 3,3% a New York",
+        "Prezzo a quota 78,59 dollari per barile",
+        "Attenzione alta sui trend produttivi globali"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "16 Dic • 18:15",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 18:00",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html",
       "category": "economia",
-      "importance": 78,
-      "isShocking": false
+      "isShocking": false,
+      "importance": 74
     },
     {
-      "id": "borsa-tokyo-apertura-rialzo",
-      "title": "Borsa di Tokyo apre in rialzo dello 0,81%: spingono i semiconduttori e l'intelligenza artificiale",
-      "summary": "Il listino nipponico trae vigore dai titoli legati all'alta tecnologia, avvicinandosi alla soglia psicologica dei 59mila punti.",
-      "details": "Avvio di contrattazioni decisamente positivo per la piazza finanziaria asiatica di Tokyo. Sull'onda dell'entusiasmo per il settore tecnologico globale, l'indice Nikkei ha guadagnato lo 0,81% in apertura, sostenuto principalmente dai titoli attivi nella produzione di semiconduttori e nelle applicazioni connesse all'intelligenza artificiale.",
+      "id": "borsa-tokyo-semiconduttori-rally",
+      "title": "Borsa di Tokyo in positivo: l'avvio scatta all'insegna dei semiconduttori e dell'IA",
+      "summary": "L'indice Nikkei guadagna lo 0,81% trascinato dai titoli tecnologici e punta con decisione verso la soglia psicologica dei 59.000 punti.",
+      "details": "Listini asiatici tonici in avvio di seduta, guidati dall'ottimismo nel comparto dei chip e delle applicazioni legate all'intelligenza artificiale. Gli investitori premiano la solidità dei colossi tecnologici locali in scia ai recenti flussi di capitale estero.",
       "keyPoints": [
-        "Indice Nikkei in rialzo dello 0,81%",
-        "Spinta propulsiva da chip e comparto IA",
-        "Piazza di Tokyo vicina quota 59mila punti"
+        "Apertura in rialzo dello 0,81% per Tokyo",
+        "Spinta propulsiva da chip e filiera IA",
+        "Indice Nikkei lanciato verso i 59.000 punti"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
+      "source": "ANSA.it",
       "publishedAt": "17 Dic • 03:00",
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html",
       "category": "economia",
-      "importance": 76,
-      "isShocking": false
+      "isShocking": false,
+      "importance": 72
     },
     {
-      "id": "famiglie-poverta-energetica-calo",
-      "title": "Osservatorio Oipe: in calo a 2,2 milioni le famiglie in povertà energetica nel 2025",
-      "summary": "I dati ufficiali mostrano un miglioramento della condizione economica legata all'accesso ai servizi energetici rispetto agli anni precedenti.",
-      "details": "Arrivano segnali confortanti sul fronte del disagio sociale ed economico in Italia: secondo l'ultimo rapporto diffuso dall'Osservatorio Italiano sulla Povertà Energetica (Oipe), il numero di nuclei familiari che si trovano in condizioni di povertà energetica è sceso a quota 2,2 milioni nel corso del 2025, beneficiando della stabilizzazione dei costi delle bollette.",
+      "id": "russia-reclutamento-strumenti-ia",
+      "title": "Inchiesta tecnologica: la Russia ha usato strumenti di IA di Silicon Valley per reclutare combattenti",
+      "summary": "Le indagini delle aziende tech statunitensi hanno svelato l'impiego di piattaforme avanzate per attrarre mercenari stranieri in Ucraina.",
+      "details": "I tool digitali e i social media di OpenAI, Anthropic e Meta sarebbero stati sfruttati da reti di reclutamento russe per intercettare e convincere cittadini stranieri a prendere parte al conflitto bellico. Un uso improprio che solleva interrogativi cruciali sulla sicurezza delle grandi piattaforme.",
       "keyPoints": [
-        "Scendono a 2,2 milioni le famiglie in difficoltà energetica",
-        "Rilevazione riferita ai dati complessivi del 2025",
-        "Effetto positivo della normalizzazione dei costi di luce e gas"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "16 Dic • 15:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html",
-      "category": "economia",
-      "importance": 75,
-      "isShocking": false
-    },
-    {
-      "id": "borsa-milano-chiusura-negativa",
-      "title": "Piazza Affari chiude in calo in linea con le borse europee: pesano Stellantis e Cucinelli",
-      "summary": "A Milano prevalgono le vendite su alcuni titoli del comparto industriale e del lusso, mentre resistono Unipol e Stm. Spread a 103 punti.",
-      "details": "Giornata negativa per la Borsa di Milano, che ha risentito del clima di generale cautela registrato sui principali listini del Vecchio Continente. A pesare sull'indice principale sono state soprattutto le vendite registrate sui titoli di Stellantis e Brunello Cucinelli, mentre in controtendenza si sono mossi Stm e il settore assicurativo, con lo spread Btp-Bund stabile a quota 103 punti.",
-      "keyPoints": [
-        "Milano chiude in territorio negativo con l'Europa",
-        "In flessione i titoli di Stellantis e Cucinelli",
-        "Spread tra Btp e Bund attestato a 103 punti base"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "16 Dic • 17:50",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
-      "category": "economia",
-      "importance": 74,
-      "isShocking": false
-    },
-    {
-      "id": "pininfarina-lapucci-marketing",
-      "title": "Pininfarina: Maurizio Lapucci nominato nuovo chief marketing & communication officer",
-      "summary": "Il manager vanta un'esperienza ventennale nel settore del lusso e dello stile per guidare la comunicazione del celebre marchio.",
-      "details": "Rinnovamento manageriale ai vertici di Pininfarina: la nota azienda di design e ingegneria ha annunciato la nomina di Maurizio Lapucci come nuovo chief marketing & communication officer. Il professionista porta in dote una solida e comprovata esperienza maturata in diciotto anni di attività all'interno del mercato globale del lusso.",
-      "keyPoints": [
-        "Maurizio Lapucci assume l'incarico di marketing e comunicazione",
-        "Oltre 18 anni di esperienza professionale nel settore lusso",
-        "Rafforzamento della squadra manageriale di Pininfarina"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "16 Dic • 16:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/pininfarina-lapucci-nominato-chief-marketing-communication-officer_2120126a-5b72-4e31-8a6a-8a8354fb6efd.html",
-      "category": "economia",
-      "importance": 68,
-      "isShocking": false
-    },
-    {
-      "id": "shadow-banking-come-funziona",
-      "title": "Cos'è lo shadow banking e perché il sistema finanziario ombra preoccupa i regolatori",
-      "summary": "Un approfondimento sui meccanismi del credito parallelo, le sue opportunità e i rischi sistemici per l'economia globale.",
-      "details": "Il sistema finanziario non bancario, comunemente noto come shadow banking, rappresenta una fetta sempre più rilevante del credito globale ma continua a sollevare interrogativi tra gli economisti. Si tratta di un'articolata rete di intermediari e fondi d'investimento che erogano prestiti al di fuori dei rigidi canali bancari tradizionali, operando con minore trasparenza e ponendo nuove sfide alle autorità di regolamentazione.",
-      "keyPoints": [
-        "Analisi del funzionamento del credito non bancario",
-        "Il ruolo dei fondi e degli intermediari nel sistema parallelo",
-        "Le sfide di vigilanza per banche centrali e autorità"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "16 Dic • 10:00",
-      "url": "https://www.ansa.it/native/ansacom/2026/12/16/cose-lo-shadow-banking-e-come-funziona_998dd786-f62d-47e4-a32b-35614b4fbc43.html",
-      "category": "economia",
-      "importance": 65,
-      "isShocking": false
-    },
-    {
-      "id": "scandalo-recensioni-firmware-lg",
-      "title": "Aggiornamento firmware TV LG: polemiche sulla calibrazione ottimizzata solo per i siti di recensioni",
-      "summary": "Ars Technica svela i motivi tecnici per cui il codice dei televisori menzionava esplicitamente il portale di test RTINGS.",
-      "details": "Nel settore dell'elettronica di consumo scoppia il caso legato alle pratiche di ottimizzazione software dei display. Alcune analisi approfondite sul codice sorgente dei televisori LG hanno evidenziato la presenza di parametri di calibrazione e prestazioni dedicati specificamente a riconoscere il celebre sito di recensioni RTINGS, sollevando dubbi sulla veridicità dei test rispetto all'effettiva esperienza d'uso quotidiana dei consumatori.",
-      "keyPoints": [
-        "Il firmware LG svela riferimenti diretti al sito RTINGS",
-        "Dubbi sulla personalizzazione delle prestazioni nei test",
-        "Chiarimenti richiesti sul comportamento reale dei pannelli"
+        "Sfruttati tool di IA e social media occidentali",
+        "Coinvolte tecnologie di OpenAI, Anthropic e Meta",
+        "Strategie mirate per il reclutamento di combattenti stranieri"
       ],
       "readTime": "2 min",
       "source": "Ars Technica",
       "publishedAt": "16 Dic • 15:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "category": "scienza-tech",
-      "importance": 72,
-      "isShocking": false
-    },
-    {
-      "id": "russia-reclutamento-ia-silicon-valley",
-      "title": "La Russia ha utilizzato strumenti di IA della Silicon Valley per reclutare mercenari stranieri",
-      "summary": "Inchiesta tecnica rivela come le tecnologie di OpenAI, Anthropic e Meta siano state sfruttate per attrarre combattenti nel conflitto in Ucraina.",
-      "details": "Nuove ombre sull'uso improprio delle tecnologie di intelligenza artificiale generativa: un'indagine approfondita condotta da aziende tecnologiche statunitensi ha scoperto che reti di reclutamento russe hanno sfruttato abusivamente tool e piattaforme social di colossi come OpenAI, Anthropic e Meta per adescare e convincere cittadini stranieri a prendere parte alle operazioni militari in Ucraina.",
-      "keyPoints": [
-        "Sfruttamento di tool di IA e social media per scopi militari",
-        "Coinvolti i sistemi di OpenAI, Anthropic e Meta",
-        "Strategie mirate al reclutamento di cittadini stranieri"
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "16 Dic • 13:40",
       "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "category": "scienza-tech",
-      "importance": 85,
-      "isShocking": true
+      "isShocking": false,
+      "importance": 76
     },
     {
-      "id": "trump-xi-jinping-cooperazione-chip",
-      "title": "Cina: Donald Trump e Xi Jinping d'accordo sulla cooperazione nel settore dei semiconduttori",
-      "summary": "Il presidente degli Stati Uniti avrebbe aperto all'esportazione di un numero maggiore di chip, nonostante le polemiche sullo scandalo Nvidia.",
-      "details": "Inattesa distensione sul fronte tecnologico e commerciale tra Stati Uniti e Cina. Secondo quanto riferito da fonti ufficiali di Pechino, il presidente Donald Trump e il leader cinese Xi Jinping avrebbero raggiunto un'intesa di massima per cooperare sul fronte dei microchip e dei semiconduttori, valutando un incremento dell'export statunitense nonostante le forti cautele derivanti dalle recenti inchieste sul caso Nvidia.",
+      "id": "cina-usa-cooperazione-semiconduttori",
+      "title": "Pechino e Washington: Trump e Xi Jinping d'accordo sulla cooperazione nei microchip",
+      "summary": "Secondo fonti governative cinesi, il presidente americano avrebbe aperto all'export di semiconduttori nonostante le polemiche recenti.",
+      "details": "Un'intesa di massima sulla catena di fornitura dei chip avanzati sarebbe stata raggiunta tra Stati Uniti e Cina, malgrado gli attriti derivati dallo scandalo Nvidia. L'accordo punta a stabilire canali commerciali più flessibili tra le due superpotenze.",
       "keyPoints": [
-        "Accordo di cooperazione sui chip tra Washington e Pechino",
-        "Apertura sull'export di semiconduttori avanzati",
-        "Tensioni attenuate nonostante il caso Nvidia"
+        "Intesa per cooperare sul fronte dei semiconduttori",
+        "Apertura degli USA all'export di tecnologia avanzata",
+        "Superamento parziale delle tensioni legate al caso Nvidia"
       ],
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "16 Dic • 12:20",
+      "publishedAt": "16 Dic • 12:30",
       "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "category": "scienza-tech",
-      "importance": 84,
-      "isShocking": false
+      "category": "esteri",
+      "location": {
+        "name": "Pechino, Cina",
+        "lat": 39.9042,
+        "lon": 116.4074
+      },
+      "isShocking": false,
+      "importance": 75
     },
     {
-      "id": "coppa-italia-fiorentina-napoli",
-      "title": "Coppa Italia, la Fiorentina elimina il Napoli ai calci di rigore e vola ai quarti",
-      "summary": "La sfida si era chiusa sull'1-1 dopo i tempi regolamentari grazie alle reti di Njie e Favasuli. Decisivi gli errori dal dischetto di Politano e Alisson.",
-      "details": "Emozioni forti allo stadio per gli ottavi di finale di Coppa Italia: la Fiorentina strappa il pass per i quarti di finale superando il Napoli al termine di una sfida intensa e combattuta. Dopo il pareggio per 1-1 maturato nei novanta minuti regolamentari — con i gol firmati da Njie per i partenopei e la risposta di Favasuli nella ripresa — la lotteria dei tiri dal rigore ha premiato i viola complici gli errori decisivi dal dischetto di Politano e Alisson.",
+      "id": "cuba-rilascio-detenuti-natale",
+      "title": "Cuba annuncia la liberazione di oltre 700 detenuti in vista delle festività natalizie",
+      "summary": "Il governo cubano procede con la scarcerazione di centinaia di persone, sebbene le opposizioni denuncino numeri ridotti per i dissidenti politici.",
+      "details": "Alla vigilia di Natale, L'Avana ha avviato un provvedimento di clemenza che interessa più di settecento detenuti. Le organizzazioni indipendenti e dell'opposizione segnalano tuttavia che solo una minima parte dei rilasci ha riguardato prigionieri politici.",
       "keyPoints": [
-        "Fiorentina ai quarti di finale di Coppa Italia",
-        "Partita terminata sull'1-1 con reti di Njie e Favasuli",
-        "Errori dal dischetto di Politano e Alisson fatali per il Napoli"
+        "Provvedimento di scarcerazione per oltre 700 persone",
+        "Tempistica legata alle festività di fine anno",
+        "Verifiche in corso da parte delle associazioni umanitarie"
       ],
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "16 Dic • 23:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 16:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "L'Avana, Cuba",
+        "lat": 23.1136,
+        "lon": -82.3666
+      },
+      "isShocking": false,
+      "importance": 70
+    },
+    {
+      "id": "francia-polemiche-kolinka-rn",
+      "title": "Francia, polemiche sul National Rally per la partecipazione al tributo a Ginette Kolinka",
+      "summary": "I familiari della sopravvissuta ad Auschwitz avevano chiesto al partito di Marine Le Pen di non presenziare alla cerimonia nazionale.",
+      "details": "Il dibattito politico transalpino si infiamma attorno alle celebrazioni in memoria della figura di Ginette Kolinka. Mentre la famiglia aveva esortato l'esponente di destra a disertare l'evento, la leader del National Rally ha replicato sostenendo che il tributo appartiene all'intera nazione.",
+      "keyPoints": [
+        "Richiesta della famiglia di esclusione per il partito di estrema destra",
+        "Replica di Marine Le Pen sulla natura nazionale dell'omaggio",
+        "Tensioni ricorrenti sul fronte della memoria storica in Francia"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 14:45",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Parigi, Francia",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "isShocking": false,
+      "importance": 69
+    },
+    {
+      "id": "suprema-corte-usa-trump-carroll",
+      "title": "Stati Uniti: la Corte Suprema esaminerà il ricorso di Trump sulla condanna per diffamazione",
+      "summary": "I giudici federali valuteranno il verdetto che nel 2024 impose all'attuale presidente di risarcire con 83 milioni di dollari la scrittrice E Jean Carroll.",
+      "details": "La massima istanza giudiziaria americana ha accettato di riesaminare il caso legale legato alle accuse di diffamazione mosse da E Jean Carroll. La sentenza precedente aveva stabilito un maxi risarcimento milionario a favore della giornalista.",
+      "keyPoints": [
+        "La Corte Suprema accetta il ricorso legale",
+        "In discussione la sanzione da 83 milioni di dollari",
+        "Forte impatto sulle vicende giudiziarie presidenziali"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 13:20",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Washington D.C., Stati Uniti",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "isShocking": false,
+      "importance": 73
+    },
+    {
+      "id": "archivio-blair-putin-telefonate-1999",
+      "title": "Gran Bretagna: documenti desecretati rivelano i tentativi di Tony Blair nel 1999 di legarsi a Putin",
+      "summary": "I file rilasciati dall'archivio del Cabinet Office offrono nuovi dettagli sui rapporti diplomatici tra l'allora premier britannico e Mosca.",
+      "details": "Le carte storiche recentemente rese pubbliche mostrano la strategia iniziale di Tony Blair per costruire un canale privilegiato e di forte vicinanza con Vladimir Putin subito dopo la sua ascesa al potere in Russia.",
+      "keyPoints": [
+        "Desecretati i documenti del Cabinet Office britannico",
+        "Telefonate e contatti diplomatici risalenti al 1999",
+        "Focalizzazione sulla costruzione del rapporto con Putin"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 11:10",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Londra, Regno Unito",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "isShocking": false,
+      "importance": 65
+    },
+    {
+      "id": "supercoppa-inter-lazio-duomo",
+      "title": "Supercoppa Italiana: lunedì l'incontro in forma privata tra Inter, Lazio e l'arcivescovo di Milano",
+      "summary": "Tradizionale appuntamento istituzionale alla vigilia della sfida decisiva per il trofeo nazionale.",
+      "details": "Le delegazioni di Inter e Lazio si recheranno in forma privata in Duomo a Milano per fare visita all'arcivescovo alla vigilia della gara valida per la Supercoppa. Un momento di raccoglimento e fair play che precede l'agonismo del campo.",
+      "keyPoints": [
+        "Incontro privato in Duomo previsto per lunedì",
+        "Coinvolti i dirigenti e le squadre di Inter e Lazio",
+        "Cerimonia istituzionale alla vigilia del match"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 19:10",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/supercoppa-lunedi-inter-e-lazio-in-duomo-dallarcivescovo-di-milano_721061e5-a444-42dc-b574-3a71ceb0516e.html",
       "category": "sport",
       "subCategory": "calcio",
-      "importance": 84,
-      "isShocking": false
-    },
-    {
-      "id": "psg-vince-coppa-intercontinentale",
-      "title": "Calcio internazionale: il Paris Saint-Germain conquista la Coppa Intercontinentale",
-      "summary": "I parigini superano il Mamelodi Sundowns per 2-0 grazie alle reti messe a segno da Ferran Torres e Ndjantou.",
-      "details": "Trionfo internazionale per il Paris Saint-Germain, che si aggiudica la Coppa Intercontinentale di calcio al termine di una finale gestita con autorità. La formazione parigina ha sbrigato la pratica Mamelodi Sundowns imponendosi con il punteggio di 2-0: a sbloccare il match ci ha pensato Ferran Torres nel corso del primo tempo, mentre il definitivo raddoppio è arrivato nella ripresa grazie alla marcatura di Ndjantou.",
-      "keyPoints": [
-        "Il PSG vince la Coppa Intercontinentale",
-        "Successo per 2-0 contro il Mamelodi Sundowns",
-        "Gol decisivi firmati da Ferran Torres e Ndjantou"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "16 Dic • 22:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/mamelodi-battuto-2-0-il-psg-vince-coppa-intercontinentale_a1baaeba-cdae-4fce-9901-1e3fad276986.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 80,
-      "isShocking": false
-    },
-    {
-      "id": "pandev-ct-macedonia-del-nord",
-      "title": "Goran Pandev intraprende la carriera in panchina: è il nuovo commissario tecnico della Macedonia del Nord",
-      "summary": "L'ex attaccante dell'Inter e della Nazionale assume la guida tecnica della selezione senza precedenti esperienze da allenatore.",
-      "details": "Una nuova e stimolante avventura professionale per Goran Pandev nel mondo del calcio. L'ex iconico attaccante, protagonista di una straordinaria carriera a livello di club in Italia e con la maglia della sua Nazionale, è stato ufficialmente nominato nuovo commissario tecnico della Macedonia del Nord, compiendo il grande salto in panchina pur in assenza di precedenti esperienze specifiche come tecnico.",
-      "keyPoints": [
-        "Goran Pandev nominato ct della Macedonia del Nord",
-        "Prima esperienza assoluta in panchina per l'ex calciatore",
-        "Raccolta l'eredità di una carriera da leggenda sportiva"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "16 Dic • 18:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/pandev-nominato-ct-della-macedonia-del-nord_022ddf1e-4137-44aa-bc2d-0b4c687e6236.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 73,
-      "isShocking": false
-    },
-    {
-      "id": "vigna-ferrari-team-principal",
-      "title": "Formula 1, Vigna sul post Team Principal Ferrari: \"In tanti si offrono, la scelta va ponderata\"",
-      "summary": "L'amministratore delegato di Maranello fa chiarezza sulla guida della scuderia, sottolineando che la decisione spetta al presidente Elkann e a lui.",
-      "details": "Il futuro della Ferrari in Formula 1 continua a catalizzare l'attenzione degli addetti ai lavori in vista della prossima stagione. Interpellato sulla delicata e strategica casella del team principal, l'amministratore delegato di Maranello Benedetto Vigna ha confermato che molte figure si sono proposte per l'incarico, ribadendo tuttavia che la scelta definitiva richiederà la massima ponderazione e sarà presa di concerto con il presidente John Elkann.",
-      "keyPoints": [
-        "Le dichiarazioni dell'ad Ferrari Benedetto Vigna",
-        "Molte candidature ricevute per il ruolo di team principal",
-        "Decisione finale affidata ad Elkann e ai vertici aziendali"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "16 Dic • 17:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/vigna-tanti-si-offrono-come-team-principal-ferrari-la-scelta-va-ponderata_d5b1cd9b-7f29-4f12-90ba-091589a7a0d6.html",
-      "category": "sport",
-      "subCategory": "formula1",
-      "importance": 79,
-      "isShocking": false
+      "isShocking": false,
+      "importance": 68
     },
     {
       "id": "taekwondo-molin-bronzo-europei",
       "title": "Taekwondo, l'azzurro Molin conquista la medaglia di bronzo agli Europei Under 21",
-      "summary": "Terza medaglia continentale consecutiva in tre anni per il giovane talento italiano, orgoglioso del traguardo raggiunto.",
-      "details": "Splendidi risultati per i colori azzurri nelle competizioni giovanili internazionali di taekwondo. Nel corso dei campionati europei riservati alla categoria Under 21, l'atleta italiano Molin si è distinto conquistando una prestigiosa medaglia di bronzo, confermando la sua straordinaria costanza di rendimento con il terzo podio continentale consecutivo ottenuto nell'arco degli ultimi tre anni.",
+      "summary": "Terzo podio continentale consecutivo in tre anni per il giovane atleta italiano, che esprime grande soddisfazione per il traguardo.",
+      "details": "Ottimi risultati per la spedizione azzurra agli Europei Under 21 di taekwondo grazie all'eccellente prestazione di Molin. L'atleta si è assicurato la medaglia di bronzo al termine di incontri di altissimo livello tecnico.",
       "keyPoints": [
-        "Medaglia di bronzo per Molin agli Europei Under 21",
-        "Terzo podio continentale consecutivo in tre anni",
-        "Grande soddisfazione per i progressi del settore giovanile azzurro"
+        "Medaglia di bronzo conquistata agli Europei Under 21",
+        "Terzo podio continentale consecutivo per l'azzurro",
+        "Conferma ad alti livelli internazionali"
       ],
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "16 Dic • 14:00",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 13:50",
       "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/taekwondo-molin-bronzo-agli-europei-under-21_25a4fafa-a513-4355-8b16-0dd9a238f630.html",
       "category": "sport",
       "subCategory": "generale",
-      "importance": 67,
-      "isShocking": false
+      "isShocking": false,
+      "importance": 66
     },
     {
-      "id": "dunesday-box-office-record",
-      "title": "Cinema hollywoodiano: atteso il 'Dunesday' con il botteghino più ricco della storia",
-      "summary": "Le stime prevedono incassi complessivi fino a 500 milioni di dollari grazie al debutto congiunto di kolossal come Avengers e Dune.",
-      "details": "Hollywood si prepara a riscrivere i record storici dell'industria cinematografica mondiale grazie a un fine settimana di programmazione che si annuncia memorabile. L'attesa contemporanea nelle sale per l'uscita di due titoli colossali come 'Avengers: Doomsday' e 'Dune - Parte Tre' ha fatto schizzare le previsioni degli analisti del box office, pronte a sfondare quota 500 milioni di dollari di incassi globali al debutto.",
+      "id": "borsa-milano-chiusura-rosso",
+      "title": "Piazza Affari chiude in calo in linea con i listini europei: pesano Stellantis e Cucinelli",
+      "summary": "Seduta negativa per la borsa di Milano, mentre si mettono in luce i titoli di Stm e Unipol. Spread Btp-Bund stabile a 103 punti.",
+      "details": "La borsa italiana ha terminato la sessione in territorio negativo, risentendo del clima di cautela generale sui mercati del Vecchio Continente. Tra i titoli a maggiore capitalizzazione in flessione figurano Stellantis e Brunello Cucinelli, mentre lo spread rimane fermo a quota 103 punti base.",
       "keyPoints": [
-        "Previsioni di incasso record fissate a 500 milioni di dollari",
-        "Uscita simultanea di 'Avengers: Doomsday' e 'Dune - Parte Tre'",
-        "Attesa per il più grande weekend nella storia del cinema"
+        "Milano chiude in negativo seguendo l'andamento europeo",
+        "Vendite su Stellantis e Cucinelli, resistono Stm e Unipol",
+        "Differenziale Btp-Bund attestato a 103 punti"
       ],
       "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "16 Dic • 16:30",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storico-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
-      "category": "cronaca",
-      "importance": 77,
-      "isShocking": false
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 17:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 71
     },
     {
-      "id": "bianca-balti-adhd",
-      "title": "Bianca Balti si racconta: \"La vita mi ha stupito, ho scoperto di avere l'ADHD\"",
-      "summary": "La top model si confessa in una lunga intervista ammettendo di essere finalmente riuscita a fare pace con il proprio passato.",
-      "details": "In una sincera e profonda intervista concessa a Vanity Fair, la top model italiana Bianca Balti ha condiviso con il pubblico un nuovo aspetto della sua vita personale e interiore. L'artista ha rivelato di aver ricevuto la diagnosi di ADHD (Disturbo da Deficit di Attenzione/Iperattività), un tassello che le ha permesso di comprendere meglio se stessa e di riuscire, per la prima volta, a perdonare e accettare il proprio passato.",
+      "id": "pandev-ct-macedonia-nord",
+      "title": "Calcio internazionale: Goran Pandev nominato nuovo commissario tecnico della Macedonia del Nord",
+      "summary": "L'ex attaccante dell'Inter assume la guida della Nazionale maggiore pur non avendo precedenti esperienze in panchina.",
+      "details": "Scelta a sorpresa della federazione calcistica macedone che affida la panchina della selezione principale all'ex stella neroverde Goran Pandev. Per l'ex giocatore si tratta della prima esperienza assoluta come allenatore professionista.",
       "keyPoints": [
-        "La confessione pubblica di Bianca Balti",
-        "La scoperta della diagnosi di ADHD",
-        "Un percorso di accettazione e riconciliazione personale"
+        "Goran Pandev nuovo ct della Macedonia del Nord",
+        "Nessuna precedente esperienza da tecnico",
+        "Grande entusiasmo nell'ambiente calcistico locale"
       ],
       "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "15 Dic • 15:45",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html",
-      "category": "cronaca",
-      "importance": 65,
-      "isShocking": false
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 14:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/pandev-nominato-ct-della-macedonia-del-nord_022ddf1e-4137-44aa-bc2d-0b4c687e6236.html",
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 70
     },
     {
-      "id": "panettone-artigianale-natale-2026",
-      "title": "Natale 2026: boom di varianti e farciture gourmet per il panettone artigianale italiano",
-      "summary": "Dalle creme d'accompagnamento alla frutta esotica, ecco i trend enogastronomici che dominano le feste di fine anno.",
-      "details": "Il dolce simbolo delle festività natalizie si rinnova confermando la grande vitalità della pasticceria artigianale italiana. Per questo Natale 2026 le tendenze premiano la sperimentazione di gusti inediti: accanto alla tradizione spiccano mille varianti arricchite con creme da spalmare a parte, farciture insolite come l'albicocca e abbinamenti ricercati pensati per soddisfare i palati più esigenti.",
+      "id": "poverta-energetica-famiglie-italia",
+      "title": "Rapporto Oipe: in calo nel 2025 le famiglie italiane in condizione di povertà energetica",
+      "summary": "Il numero dei nuclei familiari colpiti dal fenomeno scende a 2,2 milioni, registrando un miglioramento rispetto agli anni precedenti.",
+      "details": "I dati diffusi dall'Osservatorio Italiano sulla Povertà Energetica mostrano una flessione positiva dei nuclei in difficoltà nell'approvvigionamento energetico. La stima si attesta ora a 2,2 milioni di famiglie, in attesa dei futuri adeguamenti metodologici di misurazione statistica.",
       "keyPoints": [
-        "Tendenze del panettone artigianale per il Natale 2026",
-        "Crescita delle varianti con farciture e creme dedicate",
-        "Successo della qualità enogastronomica made in Italy"
+        "Nuclei in povertà energetica scesi a 2,2 milioni",
+        "Segnali di miglioramento per il bilancio delle famiglie",
+        "Monitoraggio costante in vista dei prossimi rilevamenti Istat"
       ],
       "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "04 Dic • 12:00",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/04/panettone-artigianale-in-mille-varianti-i-trend-del-natale-2026_2fd4327c-8a7e-4766-a824-364e8ab1b5e6.html",
-      "category": "cronaca",
-      "importance": 60,
-      "isShocking": false
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 15:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 68
     }
   ]
 }
