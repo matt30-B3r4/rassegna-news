@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T08:52:43.440502+01:00",
-  "editionLabel": "Aggiornato 17/12/2026 • 08:52",
+  "updatedAt": "2026-12-17T09:44:28.791568+01:00",
+  "editionLabel": "Aggiornato 17/12/2026 • 09:44",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,326 +271,448 @@
   },
   "articles": [
     {
-      "id": "quattro-caschi-blu-onu-uccisi-in-siria",
-      "title": "Quattro caschi blu ONU uccisi da fuoco d'artiglieria israeliano in Siria",
-      "summary": "Il tragico incidente è avvenuto nel sud della Siria. L'esercito israeliano parla di fuoco partito inavvertitamente verso una postazione.",
-      "details": "Quattro caschi blu delle Nazioni Unite di nazionalità nepalese hanno perso la vita nel sud della Siria a causa di colpi d'artiglieria. L'esercito israeliano ha dichiarato che i proiettili hanno colpito la posizione ONU in modo involontario. La comunità internazionale esprime profondo cordoglio e chiede immediati chiarimenti sull'accaduto.",
+      "id": "obesita-diabete-ue-approva-pillola",
+      "category": "cronaca",
+      "title": "Obesità e diabete, l'Ue approva la pillola a somministrazione giornaliera",
+      "summary": "Ok della Commissione Europea a orforglipron, prima piccola molecola agonista di Glp-1. Una svolta terapeutica importante per i pazienti.",
+      "details": "La Commissione Europea ha ufficialmente dato il via libera a orforglipron, la prima piccola molecola agonista di Glp-1 somministrata per via orale. Questo farmaco rappresenta una novità assoluta nel trattamento dell'obesità e del diabete, offrendo un'alternativa più semplice rispetto ai trattamenti iniettivi tradizionali.",
       "keyPoints": [
-        "Quattro peacekeeper nepalesi deceduti nel Golan Heights",
-        "Israele ammette il colpo d'artiglieria involontario",
-        "Nazioni Unite chiedono un'inchiesta approfondita"
+        "Primo farmaco orale della categoria approvato in Europa",
+        "Trattamento mirato per obesità e diabete di tipo 2",
+        "Semplificazione della terapia per milioni di pazienti"
       ],
-      "category": "esteri",
-      "location": {
-        "name": "Golan Heights, Siria",
-        "lat": 33.0,
-        "lon": 35.8
-      },
       "readTime": "2 min",
-      "importance": 95,
-      "isShocking": true,
-      "source": "BBC News",
-      "publishedAt": "17 Dic • 08:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      "source": "ANSA.it",
+      "publishedAt": "15 Dic • 14:30",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html",
+      "importance": 85,
+      "isShocking": false
     },
     {
-      "id": "trump-veto-epstein-files",
-      "title": "Trump pone il veto sul disegno di legge per la pubblicazione dei file su Epstein",
-      "summary": "La decisione è arrivata a pochi minuti dalla scadenza. Il Congresso potrebbe comunque ribaltare il veto con una nuova votazione.",
-      "details": "Il presidente degli Stati Uniti ha bloccato la misura che avrebbe imposto la desecretazione e la diffusione di ulteriori documenti legati al caso Epstein. Il testo prevedeva obblighi stringenti per la trasparenza, ma il veto presidenziale apre ora a un braccio di ferro politico con il Congresso, che possiede i numeri per tentare di scavalcare la decisione.",
+      "id": "ia-scova-studi-scientifici-anomali",
+      "category": "scienza-tech",
+      "title": "L'IA scova centinaia di studi scientifici anomali, coinvolto anche un Nobel",
+      "summary": "Negli articoli analizzati sono emersi dati non reali, creati da generatori di numeri casuali. Il sistema evidenzia falle nella peer review.",
+      "details": "Un'indagine condotta tramite intelligenza artificiale ha portato alla luce centinaia di pubblicazioni scientifiche caratterizzate da dati fittizi e generati casualmente. Lo scandalo tocca diversi ricercatori in tutto il mondo e vede coinvolto persino un premio Nobel, riaccendendo il dibattito sulla qualità dei controlli nelle riviste accademiche.",
       "keyPoints": [
-        "Veto arrivato a ridosso della scadenza fissata",
-        "La legge imponeva la pubblicazione di nuovi documenti",
-        "Il Congresso valuta l'override per rendere comunque esecutivo il testo"
+        "Centinaia di paper invalidati da controlli algoritmici",
+        "Coinvolgimento inaspettato di un premio Nobel",
+        "Necessità di riforme nei processi di revisione paritaria"
       ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 11:15",
+      "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html",
+      "importance": 90,
+      "isShocking": true
+    },
+    {
+      "id": "dunesday-box-office-record",
+      "category": "cronaca",
+      "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
+      "summary": "Debutto congiunto di 'Avengers: Doomsday' e 'Dune - Parte Tre' nei cinema di tutto il mondo. Gli analisti stimano incassi record.",
+      "details": "Il mondo del cinema si prepara a un fine settimana senza precedenti soprannominato 'Dunesday', grazie all'uscita contemporanea di due colossi cinematografici come 'Avengers: Doomsday' e 'Dune - Parte Tre'. Le proiezioni di mercato indicano la possibilità di infrangere ogni record precedente con oltre 500 milioni di dollari al botteghino globale.",
+      "keyPoints": [
+        "Uscita in contemporanea dei due blockbuster",
+        "Stime di incasso globale pari a 500 milioni di dollari",
+        "Grande attesa per la ripresa delle sale cinematografiche"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 16:40",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+      "importance": 78,
+      "isShocking": false
+    },
+    {
+      "id": "trump-vetoes-epstein-files",
       "category": "esteri",
       "location": {
-        "name": "Washington D.C., Stati Uniti",
+        "name": "Washington, Stati Uniti",
         "lat": 38.8951,
         "lon": -77.0364
       },
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+      "details": "In a decisive move moments before the official deadline, Donald Trump exercised his veto power against the bill demanding the full release of the Epstein files. Lawmakers on Capitol Hill are now evaluating whether they can gather enough votes to override the presidential veto and enforce transparency.",
+      "keyPoints": [
+        "Veto issued just before the legal deadline",
+        "Legislation aimed at releasing additional sensitive files",
+        "Congress weighs potential override vote"
+      ],
       "readTime": "2 min",
-      "importance": 90,
-      "isShocking": true,
       "source": "BBC News",
-      "publishedAt": "17 Dic • 07:30",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+      "publishedAt": "16 Dic • 19:20",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "importance": 92,
+      "isShocking": true
     },
     {
-      "id": "maxi-scambio-prigionieri-ucraina-russia",
-      "title": "Storico scambio di prigionieri tra Ucraina e Russia con la mediazione USA",
-      "summary": "Oltre duemila prigionieri di guerra scambiati tra martedì e mercoledì in Bielorussia. Coinvolti gli inviati speciali Kushner e Witkoff.",
-      "details": "Si tratta del più grande scambio di prigionieri dall'inizio del conflitto tra Russia e Ucraina. L'operazione, condotta in territorio bielorusso, ha visto la liberazione di oltre 2.000 persone complessive. Un successo diplomatico facilitato dalla presenza degli inviati di Washington Jared Kushner e Steve Witkoff.",
-      "keyPoints": [
-        "Oltre 2.000 prigionieri di guerra coinvolti nello scambio",
-        "Operazione svoltasi in Bielorussia in due giorni",
-        "Presenza sul campo dei mediatori statunitensi"
-      ],
+      "id": "un-peacekeepers-killed-syria",
       "category": "esteri",
       "location": {
-        "name": "Minsk, Bielorussia",
-        "lat": 53.9,
-        "lon": 27.5667
+        "name": "Golan Heights, Siria",
+        "lat": 33.1264,
+        "lon": 35.7256
       },
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire inadvertently hit a UN position.",
+      "details": "Tragedy struck the Golan Heights as four UN peacekeepers belonging to the Nepalese contingent lost their lives during an artillery strike. The Israel Defense Forces stated that the position was hit by mistake, prompting an immediate international investigation into the operational failure.",
+      "keyPoints": [
+        "Quattro caschi blu nepalesi uccisi nel Golan",
+        "L'esercito israeliano parla di errore accidentale",
+        "Avviata un'inchiesta internazionale sull'accaduto"
+      ],
       "readTime": "2 min",
-      "importance": 88,
-      "isShocking": true,
       "source": "BBC News",
-      "publishedAt": "17 Dic • 07:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      "publishedAt": "16 Dic • 15:10",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "importance": 89,
+      "isShocking": true
     },
     {
-      "id": "google-accordo-ftc-intelligenza-artificiale",
-      "title": "Google patteggia con la FTC e paga un miliardo per l'IA nelle scuole",
-      "summary": "La Federal Trade Commission costringe il colosso di Mountain View a cedere alle richieste dei genitori sull'uso dei sistemi intelligenti.",
-      "details": "Una mossa severa della regolamentazione americana costa a Google una sanzione e un accordo economico pari a un miliardo di dollari. L'intesa impone all'azienda di consentire agli studenti e alle famiglie di escludere l'utilizzo degli strumenti di ricerca basati su intelligenza artificiale all'interno degli istituti scolastici.",
-      "category": "scienza-tech",
+      "id": "nigeria-blackout-grid-collapse",
+      "category": "esteri",
+      "location": {
+        "name": "Abuja, Nigeria",
+        "lat": 9.0765,
+        "lon": 7.3986
+      },
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector and halts business activities.",
+      "details": "Un intero Paese è rimasto privo di energia elettrica a causa di un collasso totale della rete di trasmissione nazionale in Nigeria. L'ennesimo blackout generale ha messo in ginocchio le attività economiche e riacceso le polemiche sulla cronica inefficienza delle infrastrutture energetiche locali.",
+      "keyPoints": [
+        "Blackout totale in tutta la Nigeria",
+        "Collasso della rete di trasmissione elettrica",
+        "Gravi disagi per l'economia e la popolazione"
+      ],
       "readTime": "2 min",
-      "importance": 87,
-      "isShocking": true,
-      "source": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "publishedAt": "17 Dic • 08:10",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-    },
-    {
-      "id": "ia-scova-studi-scientifici-falsati",
-      "title": "L'intelligenza artificiale scopre centinaia di ricerche scientifiche anomale",
-      "summary": "Analisi all'avanguardia rivelano dati fittizi creati con generatori casuali. Tra i nomi coinvolti figura anche un premio Nobel.",
-      "details": "Un'indagine condotta tramite strumenti avanzati di intelligenza artificiale ha portato alla luce centinaia di pubblicazioni scientifiche basate su dati non reali. I numeri e le statistiche erano stati generati artificialmente. La scoperta sta scuotendo la comunità accademica internazionale, lambendo persino la figura di un autore insignito del premio Nobel.",
-      "category": "scienza-tech",
-      "readTime": "2 min",
-      "importance": 85,
-      "isShocking": false,
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "17 Dic • 08:00",
-      "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html"
-    },
-    {
-      "id": "ue-approva-pillola-obesita-diabete",
-      "title": "L'Unione Europea approva la prima pillola giornaliera contro obesità e diabete",
-      "summary": "Via libera della Commissione Europea all'orforglipron, una piccola molecola agonista del recettore Glp-1.",
-      "details": "La Commissione Europea ha autorizzato l'immissione in commercio di un nuovo farmaco orale per il trattamento del diabete di tipo 2 e dell'obesità. Si tratta dell'orforglipron, la prima piccola molecola che agisce come agonista del Glp-1 in formato di compressa giornaliera, semplificando notevolmente le terapie rispetto alle attuali formulazioni iniettabili.",
-      "category": "scienza-tech",
-      "readTime": "2 min",
-      "importance": 82,
-      "isShocking": false,
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "17 Dic • 07:45",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html"
-    },
-    {
-      "id": "russia-reclutamento-stranieri-ai",
-      "title": "La Russia ha usato gli strumenti AI della Silicon Valley per reclutare combattenti",
-      "summary": "Inchiesta svela l'impiego di tecnologie di OpenAI, Anthropic e Meta per attrarre mercenari stranieri nella guerra in Ucraina.",
-      "details": "Le aziende tecnologiche statunitensi hanno scoperto che i reclutatori russi hanno sfruttato i loro modelli linguistici avanzati e le piattaforme social per adescare cittadini stranieri da inviare al fronte in Ucraina. L'uso improprio degli strumenti di intelligenza artificiale solleva nuovi interrogativi sulla sicurezza e sulla moderazione delle grandi piattaforme.",
-      "category": "scienza-tech",
-      "readTime": "2 min",
-      "importance": 80,
-      "isShocking": false,
-      "source": "Ars Technica",
-      "publishedAt": "17 Dic • 06:30",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
-    },
-    {
-      "id": "lg-tv-firmware-reviews-site",
-      "title": "Firmware delle TV LG ottimizzato per i siti di recensioni",
-      "summary": "La casa produttrice spiega perché il software dei suoi televisori menziona esplicitamente il portale di test RTINGS.",
-      "details": "Emerge un dettaglio insolito nei codici di aggiornamento dei televisori LG, dove il software appare finemente calibrato per riconoscere i parametri dei laboratori di prova piuttosto che i contenuti multimediali domestici reali. L'azienda ha dovuto fornire chiarimenti pubblici per giustificare le scelte ingegneristiche.",
-      "category": "scienza-tech",
-      "readTime": "2 min",
-      "importance": 65,
-      "isShocking": false,
-      "source": "Ars Technica",
-      "publishedAt": "17 Dic • 06:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
-    },
-    {
-      "id": "sfugge-ad-alt-carabinieri-muore-udine",
-      "title": "Sfugge all'alt dei carabinieri e muore dopo un violento inseguimento a Udine",
-      "summary": "La drammatica fuga si è conclusa con lo schianto fatale della vettura contro un albero in provincia.",
-      "details": "Un automobilista ha perso la vita nella notte in provincia di Udine dopo non essersi fermato a un posto di blocco dei carabinieri. Ne è nato un inseguimento terminato tragicamente con l'uscita di strada autonoma dell'auto, che si è schiantata contro un albero non lasciando scampo al conducente.",
-      "category": "cronaca",
-      "readTime": "2 min",
-      "importance": 78,
-      "isShocking": false,
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "17 Dic • 08:30",
-      "url": "https://www.ansa.it/sito/notizie/flash/2026/12/17/-sfugge-ad-alt-dei-carabinieri-e-muore-dopo-inseguimento-_515a4ad3-b25d-429f-856a-dd9e5ee87ff4.html"
-    },
-    {
-      "id": "bianca-balti-adhd",
-      "title": "Bianca Balti si racconta: 'La vita mi ha stupito, ho scoperto di avere l'ADHD'",
-      "summary": "In una lunga intervista la modella riflette sul suo percorso: 'Per la prima volta sono riuscita a perdonare il mio passato'.",
-      "details": "La nota modella italiana si confida sulle pagine di Vanity Fair, affrontando le sfide personali affrontate nel corso degli anni. Tra le scoperte recenti c'è la diagnosi di deficit di attenzione e iperattività (ADHD), un tassello che le ha permesso di comprendere meglio se stessa e di fare pace con le vicende della sua giovinezza.",
-      "category": "cronaca",
-      "readTime": "2 min",
-      "importance": 60,
-      "isShocking": false,
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "17 Dic • 07:15",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vida-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html"
-    },
-    {
-      "id": "panettone-artigianale-natale-2026",
-      "title": "Panettone artigianale in mille varianti: i trend gastronomici del Natale 2026",
-      "summary": "Spopolano le farciture all'albicocca, le creme di accompagnamento e le nuove interpretazioni della tradizione dolciaria.",
-      "details": "Mentre si avvicinano le festività natalizie, i maestri pasticceri confermano la tendenza a sperimentare con impasti innovativi e farciture inedite. Accanto al classico lievitato compaiono varianti con albicocca e creme gourmet da abbinare al momento del servizio, conquistando i consumatori italiani.",
-      "category": "cronaca",
-      "readTime": "2 min",
-      "importance": 55,
-      "isShocking": false,
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "17 Dic • 06:50",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/04/panettone-artigianale-in-mille-varianti-i-trend-del-natale-2026_2fd4327c-8a7e-4766-a824-364e8ab1b5e6.html"
-    },
-    {
-      "id": "borsa-asia-positiva-ia",
-      "title": "Borse asiatiche positive grazie al ritorno di fiducia sull'intelligenza artificiale",
-      "summary": "Forti rialzi a Tokyo e Taiwan, mentre la Cina mostra segnali di debolezza. Stabile il cambio dello yen sul dollaro.",
-      "details": "I mercati finanziari asiatici chiudono una seduta all'insegna dell'ottimismo, trainati principalmente dai titoli legati ai semiconduttori e all'intelligenza artificiale. Il listino di Tokyo guadagna terreno spingendo il Nikkei verso quota 59.000 punti, beneficiando del clima favorevole del settore tecnologico globale.",
-      "category": "economia",
-      "readTime": "2 min",
-      "importance": 79,
-      "isShocking": false,
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "17 Dic • 08:20",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-lasia-chiude-positiva-torna-il-sereno-sullintelligenza-artificiale_9a601781-48ee-4f36-9069-650d75badb6e.html"
-    },
-    {
-      "id": "spread-btp-bund-calo",
-      "title": "Lo spread tra Btp e Bund apre in lieve calo a 102 punti base",
-      "summary": "Il rendimento del titolo decennale italiano si attesta al 4,15% in avvio di contrattazioni sui mercati.",
-      "details": "Partenza prudente per i titoli di Stato italiani ed europei. Lo differenziale di rendimento tra il Btp decennale italiano e il Bund tedesco registra una leggera contrazione a 102 punti, con il tasso sul decennio italiano che segna un valore del 4,15%.",
-      "category": "economia",
-      "readTime": "2 min",
-      "importance": 74,
-      "isShocking": false,
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "17 Dic • 08:15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/spread-tra-btp-e-bund-apre-in-lieve-calo-a-102-punti_d1dc13bb-df6b-4335-a83c-6d9dadb54919.html"
-    },
-    {
-      "id": "petrolio-wti-oro-rialzo",
-      "title": "Materie prime in fermento: il Wti sfiora gli 80 dollari e l'oro sale",
-      "summary": "Quotazioni del greggio in deciso aumento, mentre il metallo prezioso scambia sopra i 3.680 dollari l'oncia.",
-      "details": "Giornata di rialzi sui mercati delle commodities. Il petrolio Wti si avvicina alla soglia psicologica degli 80 dollari al barile (a 79,88 dollari), mentre il Brent si attesta a 87,93 dollari. Parallelamente, l'oro spot registra un incremento dello 0,68%, toccando quota 3.681 dollari l'oncia.",
-      "category": "economia",
-      "readTime": "2 min",
-      "importance": 72,
-      "isShocking": false,
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "17 Dic • 08:05",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/prezzo-petrolio-in-rialzo-wti-sfiora-gli-80-dollari_98570892-4561-48ad-9275-d79b94c4d8d2.html"
-    },
-    {
-      "id": "gas-naturale-prezzo-rialzo",
-      "title": "Sale il prezzo del gas naturale ad Amsterdam: scambia a 68,22 euro al megawattora",
-      "summary": "La borsa olandese segna un incremento dell'1,8% per l'indice di riferimento europeo.",
-      "details": "Nuova spinta al rialzo per le quotazioni del gas naturale sul mercato di Amsterdam. L'indice Ttf ha registrato un aumento dell'1,8%, portandosi a quota 68,22 euro al megawattora in scia alle previsioni meteorologiche e alle dinamiche di stoccaggio continentale.",
-      "category": "economia",
-      "readTime": "2 min",
-      "importance": 68,
-      "isShocking": false,
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "17 Dic • 07:50",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-prezzo-del-gas-in-rialzo-a-6822-euro-al-megawattora_89fd5f5b-c05b-46a3-af36-0cf482199dd3.html"
-    },
-    {
-      "id": "euro-dollaro-yen-cambi",
-      "title": "Valute stabili: euro poco mosso sul dollaro a 1,0675",
-      "summary": "La moneta unica scambia inoltre a 173,11 yen nei mercati valutari internazionali.",
-      "details": "Sessione tranquilla per il mercato dei cambi, con l'euro che mantiene posizioni stabili nei confronti del biglietto verde, scambiando attorno a quota 1,0675 dollari. Contemporaneamente, il tasso di cambio con la valuta nipponica si posiziona sui 173,11 yen.",
-      "category": "economia",
-      "readTime": "2 min",
-      "importance": 58,
-      "isShocking": false,
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "17 Dic • 07:35",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/euro-poco-mosso-scambiato-a-10675-dollari_80a07dec-118a-4a1c-894c-2cab8f22b871.html"
-    },
-    {
-      "id": "coppa-italia-fiorentina-napoli",
-      "title": "Coppa Italia: la Fiorentina batte il Napoli ai rigori e vola ai quarti",
-      "summary": "Decisivi gli errori dal dischetto di Politano e Alisson dopo l'1-1 maturato nei tempi regolamentari con i gol di Njie e Favasuli.",
-      "details": "Serata da ricordare per la Fiorentina di Vanoli, che supera il Napoli in trasferta al termine di una partita combattuta. Dopo il pareggio per 1-1 nei novanta minuti regolamentari (botta e risposta tra Njie e Favasuli), i viola si impongono nella lotteria dei calci di rigore, approdando così ai quarti di finale del torneo.",
-      "category": "sport",
-      "subCategory": "calcio",
-      "readTime": "2 min",
-      "importance": 83,
-      "isShocking": false,
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "17 Dic • 08:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_d437b511-02cd-4f26-aaa1-c42c14db94a5.html"
-    },
-    {
-      "id": "nba-doncic-lakers-minnesota",
-      "title": "NBA: uno straordinario Doncic trascina i Lakers al successo su Minnesota",
-      "summary": "Il fuoriclasse sloveno mette a referto 42 punti. Vittorie importanti anche per Spurs e Celtics nella notte.",
-      "details": "Prestazione monstre di Luka Doncic nel campionato NBA. Con ben 42 punti realizzati, l'esterno guida i Los Angeles Lakers a una prestigiosa vittoria contro i Minnesota Timberwolves. Il programma della notte ha visto brillare anche le franchigie di San Antonio e Boston nei rispettivi incontri.",
-      "category": "sport",
-      "subCategory": "generale",
-      "readTime": "2 min",
-      "importance": 79,
-      "isShocking": false,
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "17 Dic • 08:25",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/17/nba-doncic-trascina-i-lakers-al-successo-su-minnesota_9e0176cb-b571-43a2-bac8-b27d61e85dc1.html"
-    },
-    {
-      "id": "psg-vince-coppa-intercontinentale",
-      "title": "Il Paris Saint-Germain conquista la Coppa Intercontinentale battendo il Mamelodi",
-      "summary": "I parigini s'impongono per 2-0 con le reti di Ferran Torres nel primo tempo e di Ndjantou nella ripresa.",
-      "details": "Trionfo internazionale per il Paris Saint-Germain, che si aggiudica la Coppa Intercontinentale superando i sudafricani del Mamelodi Sundowns. La formazione francese ha sbloccato il match nella prima frazione di gioco grazie a Ferran Torres, per poi chiudere i conti nel secondo tempo con il gol di Ndjantou.",
-      "category": "sport",
-      "subCategory": "calcio",
-      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 12:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
       "importance": 76,
-      "isShocking": false,
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "17 Dic • 07:20",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/mamelodi-battuto-2-0-il-psg-vince-coppa-intercontinentale_a1baaeba-cdae-4fce-9901-1e3fad276986.html"
+      "isShocking": false
     },
     {
-      "id": "pandev-nuovo-ct-macedonia-nord",
-      "title": "Goran Pandev nominato nuovo commissario tecnico della Macedonia del Nord",
-      "summary": "L'ex attaccante dell'Inter assume l'incarico della nazionale senza precedenti esperienze da allenatore.",
-      "details": "Scelta a sorpresa della federazione calcistica macedone, che affida la panchina della nazionale maggiore a Goran Pandev. L'ex bandiera nerazzurra e simbolo del calcio locale intraprende così la carriera di allenatore assumendo direttamente la guida tecnica del proprio paese.",
+      "id": "zelensky-trump-peace-deal",
+      "category": "esteri",
+      "location": {
+        "name": "Kyiv, Ucraina",
+        "lat": 50.4501,
+        "lon": 30.5234
+      },
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit showed he was taking Russia's side.",
+      "details": "Il presidente ucraino Volodymyr Zelensky ha definito 'nonsense' le dichiarazioni rilasciate da Donald Trump al vertice G20 di Miami, secondo cui Kiev non sarebbe interessata a un accordo di pace. Zelensky ha aggiunto che tali posizioni dimostrano un chiaro sbilanciamento a favore di Mosca.",
+      "keyPoints": [
+        "Dichiarazioni dure di Zelensky contro Trump",
+        "Accuse di vicinanza alle posizioni russe",
+        "Tensioni diplomatiche emerse durante il G20"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 18:45",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "importance": 88,
+      "isShocking": false
+    },
+    {
+      "id": "borsa-milano-rialzo-stm-technoprobe",
+      "category": "economia",
+      "title": "Borsa: Milano prosegue in rialzo, brillano Stm e Technoprobe",
+      "summary": "Positiva Stellantis, in calo Campari e Ferrari. Lo spread tra Btp e Bund si attesta a quota 103 punti.",
+      "details": "La seduta di Piazza Affari prosegue in territorio positivo, sostenuta in particolare dai titoli del settore tecnologico come Stm e Technoprobe. Si muove bene anche Stellantis, mentre registrano qualche perdita Campari e Ferrari. Sul fronte obbligazionario, lo spread rimane stabile poco sopra i 100 punti base.",
+      "keyPoints": [
+        "Ftse Mib in positivo guidato dai titoli tech",
+        "Bene Stellantis, deboli Campari e Ferrari",
+        "Spread Btp-Bund stabile a 103 punti"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "17 Dic • 09:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-prosegue-in-rialzo-brillano-stm-technoprobe_ba222415-3e9e-41a9-985a-f3e4be7781f8.html",
+      "importance": 72,
+      "isShocking": false
+    },
+    {
+      "id": "prezzo-gas-rialzo-amsterdam",
+      "category": "economia",
+      "title": "Il prezzo del gas in rialzo a 68,22 euro al megawattora",
+      "summary": "Ad Amsterdam l'indice Ttf sale dell'1,8% in scia alle previsioni meteorologiche e alle dinamiche di mercato.",
+      "details": "Nuovo rialzo per le quotazioni del gas naturale sul mercato europeo di Amsterdam. L'indice di riferimento Ttf ha registrato un incremento dell'1,8%, portandosi a quota 68,22 euro al megawattora, spinto dalle richieste energetiche stagionali e dalle fluttuazioni delle scorte.",
+      "keyPoints": [
+        "Indice Ttf in aumento dell'1,8%",
+        "Prezzo a 68,22 euro al megawattora",
+        "Fattori climatici e stagionali alla base del rincaro"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "17 Dic • 09:10",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-prezzo-del-gas-in-rialzo-a-6822-euro-al-megawattora_89fd5f5b-c05b-46a3-af36-0cf482199dd3.html",
+      "importance": 68,
+      "isShocking": false
+    },
+    {
+      "id": "borsa-asia-positiva-intelligenza-artificiale",
+      "category": "economia",
+      "title": "Borsa: l'Asia chiude positiva, torna il sereno sull'intelligenza artificiale",
+      "summary": "Balzo significativo per i listini di Tokyo e Taiwan, mentre la Cina mostra segnali di debolezza. Yen stabile.",
+      "details": "I mercati finanziari asiatici hanno archiviato la seduta con segno più, trainati dal rinnovato ottimismo attorno al comparto dell'intelligenza artificiale. Forti rialzi si sono registrati in particolare a Tokyo e Taiwan, mentre i listini cinesi hanno chiuso in territorio negativo a causa di dati macroeconomici deboli.",
+      "keyPoints": [
+        "Mercati asiatici spinti dal settore AI",
+        "Ottime performance per Tokyo e Taiwan",
+        "Andamento contrastato per la Cina"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "17 Dic • 08:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-lasia-chiude-positiva-torna-il-sereno-sullintelligenza-artificiale_9a601781-48ee-4f36-9069-650d75badb6e.html",
+      "importance": 70,
+      "isShocking": false
+    },
+    {
+      "id": "google-settlement-ai-schools",
+      "category": "scienza-tech",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "summary": "FTC forces Google to accept a settlement allowing parents and kids to opt out of AI features in schools.",
+      "details": "A costly legal battle with the FTC has concluded with a landmark settlement requiring Google to pay 1 billion dollars. The agency intervened following massive parental backlash over mandatory AI search tools integrated into educational environments without sufficient consent mechanisms.",
+      "keyPoints": [
+        "Multa e accordo da 1 miliardo di dollari con la FTC",
+        "Obbligo di introdurre opzioni di opt-out per gli studenti",
+        "Frenata sull'uso forzato dell'intelligenza artificiale scolastica"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 14:00",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "importance": 86,
+      "isShocking": false
+    },
+    {
+      "id": "russia-ai-tools-foreign-fighters",
+      "category": "scienza-tech",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "US tech firms discovered that Russian military recruiters leveraged advanced AI and social media tools.",
+      "details": "Un'indagine condotta da aziende tecnologiche statunitensi ha rivelato che i reclutatori russi hanno sfruttato strumenti di intelligenza artificiale sviluppati da OpenAI, Anthropic e Meta per attrarre combattenti stranieri da impiegare nel conflitto in Ucraina, aggirando i controlli di sicurezza delle piattaforme.",
+      "keyPoints": [
+        "Uso illecito di strumenti AI della Silicon Valley",
+        "Campagna mirata al reclutamento di combattenti stranieri",
+        "Coinvolti i sistemi di OpenAI, Anthropic e Meta"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 10:20",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "importance": 87,
+      "isShocking": false
+    },
+    {
+      "id": "fda-approves-unproven-blood-test-cancer",
+      "category": "scienza-tech",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "summary": "The 800-dollar test raises concerns among the medical community regarding high risks of false positives.",
+      "details": "La decisione della FDA di approvare un nuovo test del sangue per la rilevazione precoce di molteplici tumori ha sollevato forti perplessità tra gli oncologi. Molti esperti temono che il costo elevato e l'affidabilità non ancora ottimale possano generare falsi allarmi e pericolosi falsi negativi.",
+      "keyPoints": [
+        "Approvazione controversa da parte della FDA",
+        "Timori della comunità scientifica per falsi positivi e negativi",
+        "Test commerciale proposto a circa 800 dollari"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 09:00",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "importance": 81,
+      "isShocking": false
+    },
+    {
+      "id": "jorginho-squalificato-doping",
       "category": "sport",
       "subCategory": "calcio",
+      "title": "Dal Flamengo, Jorginho squalificato quattro mesi per doping",
+      "summary": "L'ex azzurro è stato trovato positivo a un diuretico vietato. Rilevato in quantità minima ma sufficiente per lo stop.",
+      "details": "Pesante sanzione per Jorginho, attualmente in forza al Flamengo. Il centrocampista è stato squalificato per quattro mesi dopo essere risultato positivo a un diuretico proibito dai regolamenti antidoping. Gli esami avrebbero evidenziato una percentuale minima della sostanza, che non ha comunque evitato la sanzione disciplinare.",
+      "keyPoints": [
+        "Squalifica di quattro mesi per Jorginho",
+        "Trovata traccia di un diuretico vietato",
+        "Il giocatore milita attualmente nel Flamengo"
+      ],
       "readTime": "2 min",
-      "importance": 71,
-      "isShocking": false,
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "17 Dic • 07:10",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/pandev-nominato-ct-della-macedonia-del-nord_022ddf1e-4137-44aa-bc2d-0b4c687e6236.html"
+      "source": "ANSA.it",
+      "publishedAt": "17 Dic • 08:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/dal-flamengo-jorginho-squalificato-quattro-mesi-per-doping_4ccd1c0b-4941-463e-92e8-44ef8f203f28.html",
+      "importance": 79,
+      "isShocking": false
+    },
+    {
+      "id": "fiorentina-napoli-coppa-italia-rigori",
+      "category": "sport",
+      "subCategory": "calcio",
+      "title": "Coppa Italia: la Fiorentina batte il Napoli ai rigori e vola ai quarti",
+      "summary": "I tempi regolamentari si erano chiusi sull'1-1 con i gol di Njie e Favasuli. Decisivi gli errori dal dischetto.",
+      "details": "Spettacolo e tensione in Coppa Italia, dove la Fiorentina ha conquistato l'accesso ai quarti di finale superando il Napoli al termine di una sfida emozionante. Dopo l'1-1 maturato nei novanta minuti regolamentari grazie alle reti di Njie e Favasuli, la lotteria dei calci di rigore ha premiato i viola dopo gli errori azzurri dal dischetto.",
+      "keyPoints": [
+        "Fiorentina ai quarti di finale di Coppa Italia",
+        "Risultato di 1-1 al termine dei tempi regolamentari",
+        "Errori decisivi dal dischetto per il Napoli"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 23:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_3e29cbbe-5be8-4e24-aa3c-6b0e85049f8e.html",
+      "importance": 80,
+      "isShocking": false
+    },
+    {
+      "id": "pandev-ct-macedonia-del-nord",
+      "category": "sport",
+      "subCategory": "calcio",
+      "title": "Goran Pandev nominato nuovo commissario tecnico della Macedonia del Nord",
+      "summary": "L'ex attaccante dell'Inter assume la guida della Nazionale senza precedenti esperienze in panchina.",
+      "details": "Scelta a sorpresa per la federazione calcistica della Macedonia del Nord, che ha affidato la panchina della Nazionale maggiore all'ex attaccante Goran Pandev. Per l'ex giocatore di Inter e Lazio si tratta della prima esperienza assoluta da allenatore professionista.",
+      "keyPoints": [
+        "Goran Pandev nuovo ct della Macedonia del Nord",
+        "Prima esperienza in panchina per l'ex attaccante",
+        "Incarico volto a rilanciare le ambizioni della selezione"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 21:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/pandev-nominato-ct-della-macedonia-del-nord_022ddf1e-4137-44aa-bc2d-0b4c687e6236.html",
+      "importance": 75,
+      "isShocking": false
     },
     {
       "id": "vigna-team-principal-ferrari",
-      "title": "Ferrari, Vigna sul nuovo team principal: 'Scelta centrale da ponderare con attenzione'",
-      "summary": "L'amministratore delegato di Maranello sottolinea che molte persone si sono offerte, ma la decisione spetta al vertice.",
-      "details": "Il futuro della Scuderia Ferrari in Formula 1 passa attraverso la scelta del nuovo responsabile tecnico e gestionale. L'amministratore delegato Benedetto Vigna ha confermato che la decisione sul team principal verrà presa collegialmente insieme al presidente John Elkann, valutando con cura le numerose candidature ricevute.",
       "category": "sport",
       "subCategory": "formula1",
+      "title": "Vigna sul futuro Ferrari: \"Tanti si offrono come team principal, la scelta va ponderata\"",
+      "summary": "L'ad di Maranello fa il punto sulla successione al muretto: \"Il ruolo è centrale, la decisione spetta al presidente Elkann e a me\".",
+      "details": "Intervenuto sul tema caldo del nuovo team principal della Ferrari, l'amministratore delegato Benedetto Vigna ha confermato l'arrivo di numerose candidature da parte di figure di spicco del motorsport. Vigna ha sottolineato che la scelta richiederà un'attenta ponderazione insieme al presidente John Elkann.",
+      "keyPoints": [
+        "Molteplici candidature ricevute da Maranello",
+        "Decisione strategica affidata a Vigna e Elkann",
+        "Massima attenzione per il futuro della scuderia"
+      ],
       "readTime": "2 min",
-      "importance": 75,
-      "isShocking": false,
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "17 Dic • 07:05",
-      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/vigna-tanti-si-offrono-come-team-principal-ferrari-la-scelta-va-ponderata_d5b1cd9b-7f29-4f12-90ba-091589a7a0d6.html"
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 17:50",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/vigna-tanti-si-offrono-come-team-principal-ferrari-la-scelta-va-ponderata_d5b1cd9b-7f29-4f12-90ba-091589a7a0d6.html",
+      "importance": 77,
+      "isShocking": false
     },
     {
-      "id": "supercoppa-inter-lazio-duomo",
-      "title": "Supercoppa Italiana: lunedì l'incontro in Duomo tra Inter, Lazio e l'Arcivescovo",
-      "summary": "Le delegazioni delle due squadre ricevute in forma privata alla vigilia della sfida decisiva per il trofeo.",
-      "details": "In vista della finale di Supercoppa Italiana, i club di Inter e Lazio si recheranno lunedì in Duomo a Milano per un incontro a carattere privato con l'Arcivescovo. Un momento istituzionale e di raccoglimento che precede il fischio d'inizio del match per l'assegnazione del titolo.",
+      "id": "nba-doncic-trascina-lakers",
       "category": "sport",
-      "subCategory": "calcio",
+      "subCategory": "generale",
+      "title": "NBA: Doncic trascina i Lakers al successo su Minnesota con 42 punti",
+      "summary": "Grande prestazione dello sloveno nella notte di regular season. Vittorie importanti anche per Spurs e Celtics.",
+      "details": "Una prestazione monumentale di Luka Doncic ha permesso ai Los Angeles Lakers di superare Minnesota in una partita spettacolare di regular season NBA. Il fuoriclasse sloveno ha messo a referto ben 42 punti. Nelle altre sfide della notte, successi convincenti anche per i San Antonio Spurs e i Boston Celtics.",
+      "keyPoints": [
+        "42 punti messi a segno da Luka Doncic",
+        "Vittoria di prestigio per i Lakers",
+        "Successi importanti anche per Spurs e Celtics"
+      ],
       "readTime": "2 min",
-      "importance": 62,
-      "isShocking": false,
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "17 Dic • 06:40",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/supercoppa-lunedi-inter-e-lazio-in-duomo-dallarcivescovo-di-milano_721061e5-a444-42dc-b574-3a71ceb0516e.html"
+      "source": "ANSA.it",
+      "publishedAt": "17 Dic • 07:40",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/17/nba-doncic-trascina-i-lakers-al-successo-su-minnesota_9e0176cb-b571-43a2-bac8-b27d61e85dc1.html",
+      "importance": 74,
+      "isShocking": false
+    },
+    {
+      "id": "shadow-banking-come-funziona",
+      "category": "politica",
+      "title": "Cos'è lo shadow banking e come funziona: i rischi per il sistema",
+      "summary": "Analisi approfondita sul sistema bancario ombra e sul suo impatto crescente sui mercati finanziari globali.",
+      "details": "Il settore dello shadow banking continua a rappresentare un nodo cruciale per la stabilità finanziaria internazionale. Attraverso intermediari non tradizionali, questo sistema parallelo garantisce liquidità ma sfugge spesso ai rigorosi controlli imposti agli istituti di credito classici, attirando l'attenzione delle autorità di vigilanza.",
+      "keyPoints": [
+        "Definizione e operatività del sistema bancario ombra",
+        "Vantaggi e criticità per la liquidità globale",
+        "Maggiore attenzione da parte dei regolatori finanziari"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "16 Dic • 10:00",
+      "url": "https://www.ansa.it/native/ansacom/2026/12/16/cose-lo-shadow-banking-e-come-funziona_998dd786-f62d-47e4-a32b-35614b4fbc43.html",
+      "importance": 65,
+      "isShocking": false
+    },
+    {
+      "id": "blair-putin-phone-call-1999",
+      "category": "esteri",
+      "location": {
+        "name": "Londra, Regno Unito",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "Newly declassified documents released by the UK Cabinet Office shed light on Tony Blair's early diplomatic strategy.",
+      "details": "I documenti d'archivio appena desecretati dal governo britannico offrono uno spaccato inedito sui rapporti diplomatici tra Londra e Mosca alla fine degli anni Novanta. Dalle carte emerge la forte volontà dell'allora premier Tony Blair di stabilire un dialogo stretto con un neo-insediato Vladimir Putin.",
+      "keyPoints": [
+        "Desecretazione di documenti del 1999 da parte di Londra",
+        "Strategia diplomatica iniziale di Tony Blair verso Putin",
+        "Rilevanza storica dei colloqui telefonici tra leader"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "16 Dic • 13:30",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "importance": 67,
+      "isShocking": false
+    },
+    {
+      "id": "china-trump-xi-jinping-chips",
+      "category": "scienza-tech",
+      "title": "China says Donald Trump and Xi Jinping agreed to cooperate on chips",
+      "summary": "US president reportedly offered to export more semiconductors despite ongoing national security scrutiny.",
+      "details": "Fonti governative cinesi hanno annunciato che il presidente statunitense Donald Trump e il leader cinese Xi Jinping avrebbero raggiunto un'intesa di massima per una cooperazione commerciale nel settore dei microchip, nonostante le recenti tensioni e le strette normative sull'esportazione di tecnologie avanzate.",
+      "keyPoints": [
+        "Accordo preliminare tra Stati Uniti e Cina sui semiconduttori",
+        "Apertura a nuove esportazioni tecnologiche",
+        "Mossa inattesa nel quadro della competizione geopolitica"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "16 Dic • 16:00",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "importance": 84,
+      "isShocking": false
+    },
+    {
+      "id": "isfort-donne-prudenti-guida",
+      "category": "economia",
+      "title": "Isfort, donne più prudenti alla guida: solo il 19,8% delle vittime è di sesso femminile",
+      "summary": "L'Italia resta quart'ultima in Europa per sicurezza stradale. Il divario di genere nei sinistri mortali.",
+      "details": "Un rapporto elaborato da Isfort evidenzia come le donne mantengano un comportamento decisamente più prudente al volante rispetto agli uomini, rappresentando appena il 19,8% delle vittime della strada contro l'80,2% maschile. Lo studio conferma inoltre i ritardi dell'Italia nelle classifiche europee sulla sicurezza stradale.",
+      "keyPoints": [
+        "Solo il 19,8% delle vittime stradali è di sesso femminile",
+        "Divario marcato nei comportamenti di guida tra i generi",
+        "Italia ancora nelle retrovie europee per sicurezza stradale"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "17 Dic • 09:15",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/isfort-donne-piu-prudenti-alla-guida-198-delle-vittime-contro_a38a34a5-de2a-431d-a1b6-1ddef764b11e.html",
+      "importance": 69,
+      "isShocking": false
+    },
+    {
+      "id": "panettone-artigianale-natale-2026",
+      "category": "cronaca",
+      "title": "Panettone artigianale in mille varianti, i trend del Natale 2026",
+      "summary": "Farciture inedite con creme, albicocca e abbinamenti gourmet dominano le tavole delle festività.",
+      "details": "L'offerta dolciaria per le feste natalizie del 2026 vede il trionfo del panettone artigianale in versioni sempre più creative. Accanto alle ricette tradizionali, spopolano varianti arricchite con creme da spalmare al momento, farciture alla frutta come l'albicocca e accostamenti di alta Pasticceria.",
+      "keyPoints": [
+        "Crescita delle varianti artigianali e gourmet",
+        "Diffusione di creme d'accompagnamento dedicate",
+        "Conferma dei grandi classici rivisitati"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "04 Dic • 11:00",
+      "url": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/04/panettone-artigianale-in-mille-varianti-i-trend-del-natale-2026_2fd4327c-8a7e-4766-a824-364e8ab1b5e6.html",
+      "importance": 60,
+      "isShocking": false
     }
   ]
 }
