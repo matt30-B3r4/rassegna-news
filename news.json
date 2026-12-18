@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T22:26:53.005737+01:00",
-  "editionLabel": "Aggiornato 17/12/2026 • 22:26",
+  "updatedAt": "2026-12-18T01:55:56.637825+01:00",
+  "editionLabel": "Aggiornato 18/12/2026 • 01:55",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,105 +271,57 @@
   },
   "articles": [
     {
-      "id": "aura-e-la-parola-giovanile-del-2026",
-      "category": "cronaca",
-      "importance": 65,
-      "isShocking": false,
-      "title": "Aura è la parola giovanile del 2026",
-      "summary": "Votata da una doppia giuria, l'iniziativa è stata promossa dal linguista Arcangeli con l'Accademia della Crusca.",
-      "details": "Il termine 'Aura' è stato ufficialmente proclamato parola giovanile dell'anno 2026. L'iniziativa, frutto di una doppia giuria coordinata dal noto linguista Ivano Arcangeli insieme all'Accademia della Crusca, fotografa i cambiamenti e le tendenze linguistiche delle nuove generazioni nel panorama italiano contemporaneo.",
+      "id": "tiktok-multa-ue-dsa",
+      "title": "Stangata UE su TikTok: maxi multa da 2 miliardi di euro",
+      "summary": "La Commissione Europea infligge una sanzione record alla piattaforma social nell'ambito del rigoroso Digital Services Act.",
+      "details": "La scure dell'Unione Europea si abbatte pesantemente su TikTok con una sanzione senza precedenti pari a 2 miliardi di euro. Il provvedimento, il più alto mai emesso finora in base alle rigide disposizioni del Digital Services Act, punta a punire presunte irregolarità nella gestione della sicurezza e della conformità normativa. I vertici dell'azienda hanno già annunciato l'intenzione di presentare un ricorso formale contro la decisione.",
       "keyPoints": [
-        "Scelta da una doppia giuria di esperti",
-        "Promossa in collaborazione con l'Accademia della Crusca"
+        "Multa record da 2 miliardi di euro inflitta a TikTok",
+        "La sanzione rientra nelle nuove normative del Digital Services Act",
+        "L'azienda ha confermato la volontà di ricorrere in appello"
       ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aura-e-la-parola-giovanile-del-2026_6aa8f39a-676c-44fe-a036-24f5fc32d8c6.html"
-    },
-    {
-      "id": "mappa-circuito-cervello",
       "category": "scienza-tech",
-      "importance": 75,
-      "isShocking": false,
-      "title": "Online la mappa più dettagliata dei circuiti del cervello",
-      "summary": "I nuovi dati raccolti sui topi permettono di comprendere meglio lo sviluppo di patologie neurodegenerative come il Parkinson.",
-      "details": "La comunità scientifica ha accolto con grande entusiasmo la pubblicazione della mappa più dettagliata mai realizzata dei circuiti cerebrali. Analizzando i dati sui roditori, i ricercatori sperano di aprire nuove strade per la comprensione e il trattamento di malattie complesse come il morbo di Parkinson.",
-      "keyPoints": [
-        "Raffigura i circuiti neurali con un livello di dettaglio senza precedenti",
-        "Potenziale impatto positivo sulla ricerca contro il Parkinson"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/17/e-online-la-piu-dettagliata-mappa-dei-circuiti-del-cervello-_2c413ea3-88d1-4146-a008-b1e85454932e.html"
-    },
-    {
-      "id": "albero-natale-atomi",
-      "category": "scienza-tech",
-      "importance": 70,
-      "isShocking": false,
-      "title": "L'albero di Natale più piccolo al mondo è fatto da 39 atomi",
-      "summary": "Una struttura microscopica realizzata sfruttando i principi della fisica quantistica che si illumina grazie agli atomi di carbonio.",
-      "details": "Un gruppo di ricercatori ha realizzato una vera e propria opera d'arte quantistica assemblando appena 39 atomi in una microstruttura a forma di albero di Natale. Il sistema sfrutta le proprietà della materia a livello nanometrico, offrendo un suggestivo esempio di applicazione della fisica avanzata.",
-      "keyPoints": [
-        "Composto esattamente da 39 atomi",
-        "Sfrutta i principi della meccanica quantistica"
-      ],
+      "importance": 95,
+      "isShocking": true,
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/"
+      "publishedAt": "17 Dic • 21:00",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
     },
     {
-      "id": "attivita-fisica-alzheimer-osteoporosi",
-      "category": "scienza-tech",
-      "importance": 68,
-      "isShocking": false,
-      "title": "L'attività fisica rallenta Alzheimer e osteoporosi",
-      "summary": "Il movimento stimola l'irisina, una proteina prodotta dai muscoli che agisce da messaggero benefico con ossa e cervello.",
-      "details": "Nuovi studi confermano che l'esercizio fisico costante riveste un ruolo protettivo fondamentale contro patologie come l'Alzheimer e l'osteoporosi. Merito dell'irisina, una speciale proteina rilasciata dai muscoli durante lo sforzo, capace di comunicare direttamente con il sistema nervoso e il tessuto osseo.",
+      "id": "furto-chip-nvidia-california",
+      "title": "Maxi colpo in California: rubati chip Nvidia per 200 milioni di dollari",
+      "summary": "La polizia arresta i presunti responsabili del furto di componenti elettronici avanzati destinati all'intelligenza artificiale.",
+      "details": "Un'operazione della polizia californiana ha portato all'arresto di una banda accusata di aver sottratto un carico di microchip Nvidia dal valore complessivo stimato in circa 200 milioni di dollari. Nonostante la preziosa refurtiva sia stata intercettata e recuperata dalle forze dell'ordine, l'episodio ha acceso i riflettori sulla sicurezza della catena di approvvigionamento tecnologico, in un momento storico caratterizzato da un'altissima richiesta globale di semiconduttori.",
       "keyPoints": [
-        "Coinvolgimento diretto della proteina irisina",
-        "Effetti benefici dimostrati su ossa e funzioni cognitive"
+        "Refurtiva recuperata dalle autorità in California",
+        "Valore dei componenti stimato intorno ai 200 milioni di dollari",
+        "Crescono i timori sulla sicurezza logistica dei semiconduttori avanzati"
       ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 12:00",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/16/lattivita-fisica-rallenta-alzheimer-e-osteoporosi_32d7b25f-afe4-4351-b031-eec6192256e3.html"
-    },
-    {
-      "id": "wikipedia-costi-ia",
       "category": "scienza-tech",
-      "importance": 72,
-      "isShocking": false,
-      "title": "Wikipedia, il boom dell'IA triplica i costi dell'enciclopedia",
-      "summary": "Sul bilancio della fondazione pesano l'aumento dei prezzi delle memorie e l'enorme traffico generato dai software automatici.",
-      "details": "L'esplosione dei sistemi di intelligenza artificiale sta avendo un impatto economico inatteso su Wikimedia. L'aumento esponenziale delle richieste automatizzate e dei bot ha fatto triplicare i costi di gestione, costringendo l'organizzazione a fronteggiare nuove sfide infrastrutturali ed economiche.",
-      "keyPoints": [
-        "Traffico dei bot di IA in forte crescita",
-        "Pressione economica sui costi di storage e server"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "16 Dic • 12:00",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/16/wikipedia-il-boom-dellia-ha-triplicato-i-costi-dellenciclopedia-del-web_8dab9153-0970-433e-b717-43fff5f899fa.html"
-    },
-    {
-      "id": "sara-duterte-ostened-philippines",
-      "category": "esteri",
-      "importance": 85,
+      "importance": 90,
       "isShocking": true,
-      "title": "Sara Duterte deposta da vice-presidente delle Filippine",
-      "summary": "Il tribunale di impeachment del Senato ha condannato la 48enne per accuse legate a ricchezza non giustificata e l'ha interdetta dai pubblici uffici.",
-      "details": "Una svolta clamorosa nella politica filippina: Sara Duterte è stata formalmente rimossa dalla carica di vicepresidente in seguito a un giudizio di colpevolezza emesso dal Senato. La mozione di impeachment, motivata da accuse di ilaria arricchimento e beni non dichiarati, preclude alla politica ogni futura candidatura.",
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "17 Dic • 19:45",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-staining-nvidia-chips-worth-200m/"
+    },
+    {
+      "id": "sara-duterte-destituita-filippine",
+      "title": "Filippine, la vicepresidente Sara Duterte destituita e interdetta dai pubblici uffici",
+      "summary": "Il tribunale di impeachment del Senato condanna la politica per accuse legate a fondi e ricchezza non giustificata.",
+      "details": "La crisi politica nelle Filippine raggiunge un apice drammatico con la condanna e la rimozione dall'incarico della vicepresidente Sara Duterte. La corte di impeachment del Senato ha giudicato colpevole la quarantottenne in merito ad accuse di illecita gestione di beni e ricchezza non dichiarata. La sentenza prevede inoltre una severa interdizione permanente da qualsiasi futura carica politica.",
       "keyPoints": [
-        "Condanna definitiva del tribunale di impeachment",
-        "Interdizione permanente dai pubblici uffici"
+        "Sara Duterte dichiarata colpevole dal Senato filippino",
+        "Immediata rimozione dalla carica di vicepresidente",
+        "Pronunciata l'interdizione perpetua dai pubblici uffici"
       ],
+      "category": "esteri",
+      "importance": 92,
+      "isShocking": true,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "17 Dic • 22:26",
+      "publishedAt": "17 Dic • 18:30",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "location": {
         "name": "Manila, Filippine",
@@ -378,20 +330,195 @@
       }
     },
     {
-      "id": "israel-new-settlements-plan",
-      "category": "esteri",
+      "id": "atalanta-mjallby-conference-league",
+      "title": "Atalanta strabiliante in Conference League: poker al Mjallby e ottavi conquistati",
+      "summary": "La Dea travolge gli svedesi per 4-0 grazie alla doppietta di Scamacca, Samardzic e Ederson.",
+      "details": "Una prestazione maiuscola dell'Atalanta chiude nel migliore dei modi il girone europeo, con un netto 4-0 inflitto al Mjallby che vale la qualificazione diretta agli ottavi di finale della competizione. A trascinare i nerazzurri ci pensa Gianluca Scamacca, autore di una pregevole doppietta, affiancato dalle reti di Samardzic e di Ederson su calcio di rigore, confermando l'ottimo stato di forma della squadra.",
+      "keyPoints": [
+        "Risultato finale di 4-0 per i nerazzurri",
+        "Doppietta decisiva firmata da Gianluca Scamacca",
+        "Qualificazione diretta agli ottavi di finale centrata"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "importance": 85,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "17 Dic • 23:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-latalanta-batte-4-0-il-mjallby-e-passa-agli-ottavi_9db53f54-60b7-4b6f-9862-d94a6f21367d.html"
+    },
+    {
+      "id": "sir-perugia-mondiale-club-volley",
+      "title": "Pallavolo, la Sir Perugia cala il tris ed vola in semifinale al Mondiale per Club",
+      "summary": "Gli umbri superano Giacarta con un rotondo 3-0 e chiudono il girone al primo posto.",
+      "details": "Percorso netto per la Sir Perugia nel Mondiale per Club di pallavolo. La formazione umbra si è imposta con un autorevole 3-0 ai danni della compagine di Giacarta, centrando così la terza vittoria consecutiva nella fase a gironi. Un successo che garantisce il primato nel raggruppamento e l'accesso diretto alla semifinale del torneo internazionale.",
+      "keyPoints": [
+        "Terza vittoria consecutiva nel torneo iridato",
+        "Netto successo per 3-0 contro Giacarta",
+        "Primo posto nel girone e qualificazione in semifinale"
+      ],
+      "category": "sport",
+      "subCategory": "generale",
+      "importance": 80,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "17 Dic • 21:40",
+      "url": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/17/la-sir-perugia-fa-3-su-3-ed-e-in-semifinale-al-mondiale-for-club_d68f757c-9104-4160-9de2-6cf15ca1e04c.html"
+    },
+    {
+      "id": "bce-tassi-inflazione-lagarde",
+      "title": "La BCE alza ancora i tassi di interesse. Lagarde: 'Inflazione alta più a lungo'",
+      "summary": "Nuova stretta monetaria da parte dell'Eurotower, mentre la spinta dell'intelligenza artificiale sostiene la crescita.",
+      "details": "Nel corso dell'ultima riunione dell'anno, la Banca Centrale Europea ha annunciato un ulteriore incremento dei tassi di interesse, scegliendo di mantenere un profilo cauto senza sbilanciarsi sulle mosse future. La presidente Christine Lagarde ha sottolineato come le pressioni inflazionistiche si stiano rivelando più persistenti del previsto, sebbene la crescita economica trovi un parziale supporto nello sviluppo delle nuove tecnologie digitali.",
+      "keyPoints": [
+        "Decisione della BCE di procedere con un nuovo rialzo dei tassi",
+        "Conferma di un'inflazione superiore alle attese e prolungata nel tempo",
+        "Ruolo trainante dell'IA evidenziato dall'istituto di Francoforte"
+      ],
+      "category": "economia",
+      "importance": 91,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "17 Dic • 16:20",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html"
+    },
+    {
+      "id": "wall-street-rally-borsa",
+      "title": "Rally trionfale a Wall Street: Nasdaq vola del 3,93%, Dow Jones a +2,05%",
+      "summary": "Seduta euforica per i listini azionari statunitensi spinti dall'ottimismo generale degli investitori.",
+      "details": "Giornata memorabile per i mercati finanziari di New York, protagonisti di un rally generalizzato di proporzioni notevoli. Il Nasdaq ha registrato una straordinaria impennata del 3,93%, trainato dai titoli tecnologici, mentre il Dow Jones ha chiuso in rialzo del 2,05%. Ottima performance anche per l'indice S&P 500, che ha segnato un progresso del 3,01% in un clima di forte fiducia degli operatori.",
+      "keyPoints": [
+        "Straordinario balzo del Nasdaq pari al 3,93%",
+        "Guadagni consistenti anche per Dow Jones e S&P 500",
+        "Forte ripresa della fiducia sui mercati finanziari globali"
+      ],
+      "category": "economia",
+      "importance": 87,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "17 Dic • 22:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/rally-wall-street-dj-205-nasdaq-393_0ce9ba4a-a302-4a62-afac-d248fe7662d3.html"
+    },
+    {
+      "id": "mappa-cervello-parkinson-ansa",
+      "title": "Rif صالح scientifico: pubblicata la mappa più dettagliata dei circuiti cerebrali",
+      "summary": "I nuovi dati ricavati dai modelli murini aprono prospettive inedite per lo studio e la cura di patologie come il Parkinson.",
+      "details": "La ricerca biomedica compie un balzo in avanti grazie alla pubblicazione della mappa più dettagliata e completa dei circuiti neurali mai realizzata finora. Lo studio, condotto su modelli di topi, offre ai neuroscienziati una visione senza precedenti delle connessioni cerebrali, fornendo strumenti cruciali per comprendere i meccanismi alla base di malattie neurodegenerative debilitanti come il morbo di Parkinson.",
+      "keyPoints": [
+        "Mappa strutturale dei circuiti cerebrali senza precedenti",
+        "Ricerche focalizzate sul miglioramento della comprensione del Parkinson",
+        "Importanti risvolti futuri per le terapie neurologiche"
+      ],
+      "category": "scienza-tech",
+      "importance": 86,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "17 Dic • 14:10",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/17/e-online-la-piu-dettagliata-mappa-dei-circuiti-del-cervello-_2c413ea3-88d1-4146-a008-b1e85454932e.html"
+    },
+    {
+      "id": "albero-natale-atomi-quantistica",
+      "title": "Fisica quantistica da primato: creato l'albero di Natale fatto di soli 39 atomi",
+      "summary": "Una microstruttura nanoscopica si illumina sfruttando i principi della fisica quantistica più avanzata.",
+      "details": "Uno straordinario esperimento di nanotecnologia ha permesso di assemblare l'albero di Natale più piccolo e leggero del mondo, composto unicamente da 39 atomi di carbonio disposti con precisione millimetrica. L'insolita struttura sfrutta le leggi della meccanica quantistica per emettere luminosità, rappresentando un traguardo affascinante nel campo della manipolazione della materia a livello subatomico.",
+      "keyPoints": [
+        "Realizzata una struttura formata da soli 39 atomi",
+        "Utilizzo delle proprietà quantistiche per la luminescenza",
+        "Traguardo rilevante nel settore delle nanotecnologie"
+      ],
+      "category": "scienza-tech",
+      "importance": 82,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "17 Dic • 15:30",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/17/lalbero-di-natale-piu-piccolo-al-mondo-e-fatto-da-39-atomi-video_e56d535c-28d0-43f1-8685-3ecd7fe2fb4d.html"
+    },
+    {
+      "id": "parola-giovanile-2026-aura",
+      "title": "Linguaggio giovanile: 'Aura' è ufficialmente la parola dell'anno 2026",
+      "summary": "L'iniziativa, promossa dal linguista Arcangeli con l'Accademia della Crusca, sceglie il termine più votato dalle giurie.",
+      "details": "È 'Aura' il termine che si è aggiudicato il titolo di parola giovanile per l'anno 2026, decretato dal voto combinato di una doppia giuria nell'ambito dell'iniziativa curata dal linguista Giuseppe Arcangeli in collaborazione con l'Accademia della Crusca. Un riconoscimento che fotografa l'evoluzione del lessico utilizzato dalle nuove generazioni e la penetrazione di espressioni nate nel contesto digitale.",
+      "keyPoints": [
+        "Il termine 'Aura' trionfa come parola giovanile del 2026",
+        "Iniziativa coordinata con il supporto dell'Accademia della Crusca",
+        "Analisi dell'impatto dei neologismi giovanili nella lingua italiana"
+      ],
+      "category": "cronaca",
       "importance": 78,
       "isShocking": false,
-      "title": "Israele, dure critiche per l'avanzamento di 3.000 case per coloni",
-      "summary": "Il nuovo governo finisce nel mirino di palestinesi e organizzazioni pacifiste per aver promosso nuovi insediamenti in Cisgiordania.",
-      "details": "Le politiche del nuovo esecutivo israeliano tornano al centro delle tensioni internazionali. Il ministero della Difesa ha confermato l'impegno a rafforzare gli insediamenti, dando via libera all'avanzamento dei piani per circa tremila nuove abitazioni destinate ai coloni, scatenando la dura reazione della comunità palestinese.",
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "17 Dic • 11:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aura-e-la-parola-giovanile-del-2026_6aa8f39a-676c-44fe-a036-24f5fc32d8c6.html"
+    },
+    {
+      "id": "fango-perù-vittime-maltempo",
+      "title": "Tragedia nelle Ande peruviane: almeno 13 morti a causa di una violenta colata di fango",
+      "summary": "Le piogge torrenziali aggravate dal fenomeno El Niño seppelliscono numerose abitazioni in un torrente di roccia.",
+      "details": "Un devastante smottamento di fango e detriti ha colpito la regione delle Ande peruviane, provocando la morte di almeno tredici persone. Le precipitazioni eccezionalmente intense, acuite dagli effetti climatici legati a El Niño, hanno generato una violenta colata che ha travolto e seppellito diverse case, costringendo i soccorritori a difficili interventi di ricerca tra i detriti.",
       "keyPoints": [
-        "Approvati piani per 3.000 nuove unità abitative",
-        "Forte condanna da parte delle associazioni pacifiste"
+        "Bilancio provvisorio di almeno 13 vittime accertate",
+        "Frana causata da piogge torrenziali e dal fenomeno El Niño",
+        "Soccorritori impegnati nelle ricerche nelle aree rurali colpite"
       ],
+      "category": "esteri",
+      "importance": 84,
+      "isShocking": false,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "17 Dic • 22:26",
+      "publishedAt": "17 Dic • 17:15",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Lima, Perù",
+        "lat": -12.0464,
+        "lon": -77.0428
+      }
+    },
+    {
+      "id": "epstein-files-legge-usa",
+      "title": "Stati Uniti, il Congresso scavalca il veto di Trump: la legge sui file Epstein diventa legge",
+      "summary": "Rarissima spaccatura politica a Washington dopo che i parlamentari hanno ribaltato la decisione presidenziale.",
+      "details": "Con un atto di aperta ribellione istituzionale, il Congresso degli Stati Uniti ha votato per superare il veto opposto dal presidente Donald Trump sulla legge riguardante la desecretazione dei documenti sul caso Epstein. Poche ore prima del voto parlamentare, il presidente aveva bloccato il provvedimento sostenendo che mettesse a repentaglio la privacy delle vittime e esponesse i funzionari a rischi legali.",
+      "keyPoints": [
+        "Il Congresso americano supera il veto presidenziale con voto bipartisan",
+        "La misura sblocca l'accesso ai file e documenti d'archivio",
+        "Motivazioni iniziali del veto legate alla tutela della privacy"
+      ],
+      "category": "esteri",
+      "importance": 94,
+      "isShocking": true,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "17 Dic • 20:10",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Washington D.C., Stati Uniti",
+        "lat": 38.8951,
+        "lon": -77.0364
+      }
+    },
+    {
+      "id": "israele-insediamenti-nuovo-governo",
+      "title": "Medio Oriente, nuove tensioni per il governo israeliano: via libera a 3.000 case per coloni",
+      "summary": "Forte condanna da parte palestinese e delle organizzazioni pacifiste per il piano di espansione in Cisgiordania.",
+      "details": "Il neonato esecutivo israeliano finisce al centro delle polemiche internazionali e locali dopo aver approvato l'avanzamento dei progetti per la costruzione di circa tremila nuove abitazioni destinate ai coloni. Le autorità palestinesi e i gruppi pacifisti israeliani hanno duramente contestato la decisione, promossa dal nuovo ministro della Difesa nell'ambito di una dichiarata linea politica di rafforzamento degli insediamenti.",
+      "keyPoints": [
+        "Approvato il piano per circa 3.000 nuove case nei territori",
+        "Dure proteste e condanne ufficiali da parte palestinese",
+        "Posizione intransigente rivendicata dal ministero della Difesa"
+      ],
+      "category": "esteri",
+      "importance": 89,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "17 Dic • 16:50",
       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
       "location": {
         "name": "Gerusalemme, Israele",
@@ -400,275 +527,177 @@
       }
     },
     {
-      "id": "zelensky-trump-g20-miami",
-      "category": "esteri",
-      "importance": 80,
-      "isShocking": false,
-      "title": "Zelensky replica a Trump: 'Dire che Kiev non vuole la pace è nonsense'",
-      "summary": "Il presidente ucraino accusa Donald Trump di prendere le parti della Russia dopo le dichiarazioni rilasciate al G20 di Miami.",
-      "details": "Il presidente dell'Ucraina Volodymyr Zelensky ha definito totalmente infondate le affermazioni espresse da Donald Trump in merito alla presunta riluttanza di Kiev nel raggiungere un accordo di pace. Secondo Zelensky, le parole pronunciate durante il vertice G20 dimostrano una pericolosa vicinanza alle posizioni di Mosca.",
+      "id": "spagna-vox-indagine-frode",
+      "title": "Spagna, blitz della polizia nella sede del partito di estrema destra Vox per un'inchiesta sui fondi UE",
+      "summary": "L'indagine arriva mentre la formazione politica prosegue le trattative per formare possibili governi di coalizione.",
+      "details": "Agenti di polizia si sono recati nella sede centrale del partito politico spagnolo Vox nell'ambito di un'indagine giudiziaria incentrata su presunte frodi relative a fondi di provenienza europea. La perquisizione e l'inchiesta si inseriscono in un momento politicamente delicato, mentre Vox continua a negoziare la partecipazione a potenziali esecutivi regionali e locali come forza di minoranza in coalizione.",
       "keyPoints": [
-        "Scontro verbale sul futuro dei negoziati di pace",
-        "Accuse dirette relative al vertice G20"
+        "Accertamenti delle forze dell'ordine nella sede madrilena di Vox",
+        "Ipotesi di reato legate a gestione scorretta di finanziamenti europei",
+        "Rpercussioni politiche sulle trattative per alleanze di governo"
       ],
+      "category": "esteri",
+      "importance": 83,
+      "isShocking": false,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "17 Dic • 15:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
       "location": {
-        "name": "Miami, Stati Uniti",
-        "lat": 25.7617,
-        "lon": -80.1918
+        "name": "Madrid, Spagna",
+        "lat": 40.4168,
+        "lon": -3.7038
       }
     },
     {
-      "id": "sicily-incentive-emigration",
-      "category": "esteri",
-      "importance": 65,
-      "isShocking": false,
-      "title": "La Sicilia offrirà 500 euro al mese per trattenere i giovani",
-      "summary": "Una nuova misura economica punta a frenare il costante esodo demografico da una delle aree più economicamente fragili d'Italia.",
-      "details": "La BBC accende i riflettori sulle politiche regionali italiane focalizzandosi sulla Sicilia, pronta a introdurre un sussidio mensile di 500 euro per i giovani residenti. L'iniziativa mira a contrastare la massiccia emigrazione e lo spopolamento che colpiscono storicamente il territorio isolano.",
+      "id": "un-clima-fondo-perdite-danni",
+      "title": "Fondo ONU per il clima: Armenia, Costa d'Avorio, Giamaica, Somalia e Vanuatu i primi beneficiari",
+      "summary": "Cinque nazioni selezionate tra ben centodiciannove paesi per ricevere i primi finanziamenti diretti contro i danni climatici.",
+      "details": "Le Nazioni Unite hanno ufficializzato l'elenco dei primi cinque Paesi che riceveranno le risorse finanziarie stanziate dal fondo globale per le perdite e i danni causati dai cambiamenti climatici. La scelta, operata tra una rosa di ben centodicianove candidati, ha premiato Armenia, Costa d'Avorio, Giamaica, Somalia e Vanuatu, nazioni particolarmente vulnerabili agli eventi meteorologici estremi.",
       "keyPoints": [
-        "Bonus mensile di 500 euro per i residenti",
-        "Obiettivo di contrastare la fuga di cervelli e manodopera"
+        "Selezionati i primi cinque Stati beneficiari del fondo ONU",
+        "Inclusi Paesi altamente vulnerabili come Somalia e Vanuatu",
+        "Risorse destinate a mitigare le perdite legate al riscaldamento globale"
       ],
+      "category": "esteri",
+      "importance": 81,
+      "isShocking": false,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "17 Dic • 13:25",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "location": {
-        "name": "Palermo, Italia",
-        "lat": 38.1157,
-        "lon": 13.3615
+        "name": "New York, Stati Uniti",
+        "lat": 40.7128,
+        "lon": -74.006
       }
     },
     {
-      "id": "manovra-novita-exit-tax",
+      "id": "ex-ilva-arvedi-tavolo-governo",
+      "title": "Ex Ilva, orizzonte luglio per il closing con Arvedi. Tavolo ministeriale il 22 dicembre",
+      "summary": "Palazzo Chigi valuta positivamente la proposta industriale, mentre i sindacati dei metalmeccanici convocano un incontro.",
+      "details": "Prosegue l'iter per il futuro del polo siderurgico dell'ex Ilva, con Palazzo Chigi che fissa al mese di luglio l'obiettivo per il closing definitivo dell'accordo con il gruppo Arvedi. La proposta avanzata è stata giudicata condivisibile nelle linee generali, in attesa di ulteriori perfezionamenti dell'offerta fissati per la fine di gennaio. Nel frattempo, i sindacati hanno annunciato un tavolo di confronto presso il ministero del Lavoro per il prossimo 22 dicembre.",
+      "keyPoints": [
+        "Obiettivo closing fissato entro il mese di luglio",
+        "Proposta di Arvedi ritenuta in linea di massima condivisibile",
+        "Convocato un tavolo sindacale al ministero del Lavoro per il 22 dicembre"
+      ],
       "category": "economia",
-      "importance": 74,
+      "importance": 88,
       "isShocking": false,
-      "title": "Manovra di bilancio: tra exit tax, giovani e fondi per i militari",
-      "summary": "Spuntano le ultime novità nel testo in discussione, inclusi assegni per errori giudiziari e modifiche fiscali per le cure all'estero.",
-      "details": "Prosegue l'iter della manovra economica con l'introduzione di diverse misure chiave. Tra queste figurano disposizioni sull'exit tax, incentivi per le fasce giovanili, interventi sul payback sanitario e fondi dedicati al comparto militare, oltre a un assegno mirato per le vittime di errori giudiziari.",
-      "keyPoints": [
-        "Novità fiscali per exit tax e spese sanitarie extra-UE",
-        "Misure specifiche per i giovani e il comparto giustizia"
-      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manovra-exit-tax-giovani-payback-e-militari-le-novita_ab92c1d2-991f-41f4-9da3-8827c09b320e.html"
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "17 Dic • 18:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_3f92f06b-e29b-477b-b613-cca3562686e2.html"
     },
     {
-      "id": "rally-wall-street-dicembre",
-      "category": "economia",
-      "importance": 82,
-      "isShocking": true,
-      "title": "Rally a Wall Street: Dow Jones a +2,05% e Nasdaq vola al +3,93%",
-      "summary": "Sessione borsistica eccezionale negli Stati Uniti, trainata dall'entusiasmo degli investitori e dai titoli tecnologici.",
-      "details": "Giornata memorabile per le borse americane con un rally generalizzato che ha visto protagonisti i principali indici di Wall Street. Il Nasdaq ha registrato una performance straordinaria chiudendo a +3,93%, mentre il Dow Jones ha guadagnato il 2,05% e l'S&P 500 è salito del 3,01%.",
+      "id": "borsa-tokyo-apertura-rialzo",
+      "title": "Borsa di Tokyo in positivo in avvio: scatta a +0,93% trainata dai titoli tecnologici",
+      "summary": "Forte spinta del settore chip e intelligenza artificiale sui mercati asiatici in attesa delle decisioni della banca centrale.",
+      "details": "Avvio di seduta incoraggiante per la Borsa di Tokyo, che ha aperto le contrattazioni registrando un incremento dello 0,93%. A sostenere il listino giapponese sono stati principalmente i titoli legati alla produzione di semiconduttori e alle applicazioni di intelligenza artificiale, in un clima di generale attesa da parte degli operatori finanziari in vista della prossima riunione ufficiale della Bank of Japan.",
       "keyPoints": [
-        "Nasdaq in forte rialzo del 3,93%",
-        "S&P 500 segna un solido +3,01%"
+        "Apertura in rialzo dello 0,93% per il listino di Tokyo",
+        "Forte protagonismo dei titoli high-tech e dei produttori di chip",
+        "Mercati in trepidante attesa delle prossime mosse della banca centrale"
       ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/rally-wall-street-dj-205-nasdaq-393_0ce9ba4a-a302-4a62-afac-d248fe7662d3.html"
-    },
-    {
-      "id": "bce-tassi-inflazione-lagarde",
       "category": "economia",
       "importance": 79,
       "isShocking": false,
-      "title": "La BCE alza ancora i tassi e frena sugli impegni futuri",
-      "summary": "Christine Lagarde avverte che l'inflazione rimarrà alta più a lungo, sebbene la spinta dell'intelligenza artificiale sostenga la crescita.",
-      "details": "La Banca Centrale Europea ha deciso un nuovo incremento dei tassi di interesse, mantenendo un profilo di estrema cautela sulle mosse future. La presidente Christine Lagarde ha sottolineato come le pressioni inflazionistiche persistano, nonostante i segnali positivi legati all'adozione dell'IA nei processi produttivi.",
-      "keyPoints": [
-        "Nuovo rialzo dei tassi deciso dall'istituto di Francoforte",
-        "Allarme inflazione prolungata lanciato da Christine Lagarde"
-      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html"
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "18 Dic • 01:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html"
     },
     {
-      "id": "gas-amsterdam-70-euro",
-      "category": "economia",
-      "importance": 73,
+      "id": "endrick-real-madrid-mercato",
+      "title": "Calciomercato, Endrick esce allo scoperto: 'Voglio lasciare il Real Madrid'. Milan vigile",
+      "summary": "L'attaccante brasiliano manifesta il desiderio di trovare maggiore spazio altrove. I rossoneri alla finestra.",
+      "details": "Parole destinate a infiammare il mercato quelle pronunciate da Endrick, giovane attaccante brasiliano di proprietà del Real Madrid. Pur spendendo parole d'elogio per il tecnico José Mourinho, il calciatore ha dichiarato apertamente di voler trovare una nuova sistemazione per poter giocare con continuità. Sulla situazione resta vigile il Milan, interessato a valutare eventuali opportunità per il reparto offensivo.",
+      "keyPoints": [
+        "Dichiarazioni pubbliche di Endrick sulla volontà di cambiare maglia",
+        "La giovane punta cerca maggiore spazio e continuità di impiego",
+        "Il Milan segue con attenzione gli sviluppi della trattativa potenziale"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "importance": 82,
       "isShocking": false,
-      "title": "Il gas torna a salire: quota 70 euro sulla piazza TTF di Amsterdam",
-      "summary": "I contratti future sul mese di gennaio registrano un incremento del 4,48% all'avvio della stagione invernale.",
-      "details": "I mercati energetici registrano una nuova fiammata dei prezzi del gas naturale in Europa. Sulla piazza di riferimento TTF di Amsterdam, i contratti future con consegna a gennaio hanno raggiunto quota 70 euro al megawattora, segnando un rialzo giornaliero del 4,48%.",
-      "keyPoints": [
-        "Prezzo a 70 euro al MWh sulla borsa di Amsterdam",
-        "Rialzo del 4,48% sui contratti di gennaio"
-      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-sale-ancora-e-si-porta-a-70-euro-sulla-piazza-ttf-amsterdam_fe255b00-1a54-4a85-9b73-787c09d84372.html"
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "17 Dic • 19:20",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/endrick-esce-allo-scoperto-voglio-andare-via-dal-real_4d52ba7f-5253-4ee6-91b3-abef9c45b903.html"
     },
     {
-      "id": "apple-micron-8-5-billion-deal",
-      "category": "scienza-tech",
-      "importance": 76,
+      "id": "attivita-fisica-alzheimer-osteoporosi",
+      "title": "Salute, l'attività fisica rallenta Alzheimer e osteoporosi grazie all'irisina",
+      "summary": "Uno studio chiarisce il ruolo chiave della proteina prodotta dai muscoli come messaggero biologico con ossa e cervello.",
+      "details": "La scienza conferma ancora una volta i benefici terapeutici del movimento costante sull'organismo umano. Una ricerca recente evidenzia come l'attività fisica stimoli la produzione di irisina, una proteina speciale sintetizzata dai muscoli che agisce come prezioso messaggero biologico, contribuendo in modo significativo a rallentare la progressione di patologie degenerative come l'Alzheimer e l'osteoporosi.",
+      "keyPoints": [
+        "Individuato il ruolo chiave della proteina irisina nei muscoli",
+        "Effetti protettivi contro il declino cognitivo e l'osteoporosi",
+        "Valore preventivo confermato dello stile di vita attivo"
+      ],
+      "category": "cronaca",
+      "importance": 80,
       "isShocking": false,
-      "title": "Apple e Micron siglano un accordo da 8,5 miliardi per memorie USA",
-      "summary": "La produzione di componenti hardware dedicati ai modem proprietari di Apple prenderà il via negli stabilimenti americani entro il 2028.",
-      "details": "Importante intesa strategica nel settore tecnologico tra Apple e Micron Technology. L'accordo, del valore complessivo di 8,5 miliardi di dollari, mira a garantire una fornitura stabile e localizzata di memorie avanzate per i futuri modem sviluppati internamente dalla casa di Cupertino.",
-      "keyPoints": [
-        "Valore dell'accordo pari a 8,5 miliardi di dollari",
-        "Avvio della produzione interna fissato per il 2028"
-      ],
       "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 16:00",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/16/lattivita-fisica-rallenta-alzheimer-e-osteoporosi_32d7b25f-afe4-4351-b031-eec6192256e3.html"
     },
     {
-      "id": "tiktok-fined-2-billion-dsa",
+      "id": "wikipedia-costi-ia-memorie",
+      "title": "Wikipedia in difficoltà: il boom dell'intelligenza artificiale triplica i costi di gestione",
+      "summary": "Pesano sui bilanci dell'enciclopedia online i prezzi crescenti delle memorie e l'enorme traffico generato dai bot.",
+      "details": "La crescita esponenziale dei sistemi di intelligenza artificiale sta avendo un impatto collaterale inatteso sui conti di Wikimedia. L'enorme mole di richieste automatizzate e di traffico generato dai software di scansione, unita al rincaro dei prezzi delle componenti di memoria, ha provocato una triplicazione dei costi operativi necessari per mantenere online l'enciclopedia libera del web.",
+      "keyPoints": [
+        "Costi di gestione triplicati a causa dell'aumento del traffico IA",
+        "Impatto economico negativo derivante dai rincari delle memorie",
+        "Necessità di trovare nuove contromisure per sostenere l'infrastruttura"
+      ],
       "category": "scienza-tech",
       "importance": 83,
-      "isShocking": true,
-      "title": "Maxi-multa da 2 miliardi per TikTok sotto le rigide leggi UE",
-      "summary": "La piattaforma di intrattenimento subisce la sanzione più ingente mai comminata finora in base al Digital Services Act.",
-      "details": "L'Unione Europea colpisce duramente TikTok con una sanzione record di due miliardi di euro, la più pesante mai inflitta ai sensi del Digital Services Act. La società ha già annunciato l'intenzione di presentare ricorso contro una decisione che rischia di ridisegnare le regole di conformità per i social media.",
-      "keyPoints": [
-        "Sanzione record da 2 miliardi di euro",
-        "La piattaforma ha confermato la volontà di appellarsi"
-      ],
+      "isShocking": false,
       "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 14:30",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/16/wikipedia-il-boom-dellia-ha-triplicato-i-costi-dellenciclopedia-del-web_8dab9153-0970-433e-b717-43fff5f899fa.html"
     },
     {
-      "id": "california-cops-arrest-nvidia-chips",
-      "category": "scienza-tech",
-      "importance": 77,
-      "isShocking": false,
-      "title": "Arrestati in California ladri di chip Nvidia per un valore di 200 milioni",
-      "summary": "La polizia recupera l'intero carico di semiconduttori rubati, mentre proseguono le indagini federali sul traffico illecito di componenti.",
-      "details": "Le forze dell'ordine californiane hanno smantellato un giro di ricettazione arrestando i responsabili del furto di chip Nvidia stimati in oltre 200 milioni di dollari. Sebbene la refurtiva sia stata restituita all'azienda, l'episodio riaccende i riflettori sulla sicurezza della supply chain tecnologica.",
+      "id": "box-office-dunesday-record",
+      "title": "Cinema, atteso il 'Dunesday': in arrivo il botteghino più ricco della storia con 500 milioni",
+      "summary": "Grandi manovre per il debutto congiunto nelle sale cinematografiche di 'Avengers: Doomsday' e 'Dune - Parte Tre'.",
+      "details": "L'industria cinematografica globale si prepara a polverizzare ogni precedente record storico di incassi con il fine settimana battezzato dagli addetti ai lavori come 'Dunesday'. La concomitanza dell'uscita nelle sale di due colossali blockbuster come 'Avengers: Doomsday' e l'atteso 'Dune - Parte Tre' fa stimare agli analisti un botteghino complessivo stratosferico, capace di superare la soglia dei 500 milioni di dollari.",
       "keyPoints": [
-        "Refurtiva recuperata per un valore di 200 milioni",
-        "Indagini in corso sulla sicurezza della catena di fornitura"
+        "Uscita in contemporanea di due dei film più attesi degli ultimi anni",
+        "Previsioni di incasso record fissate a quota 500 milioni",
+        "Forte entusiasmo tra gli operatori delle sale cinematografiche"
       ],
+      "category": "cronaca",
+      "importance": 76,
+      "isShocking": false,
       "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stlying-nvidia-chips-worth-200m/"
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "16 Dic • 15:10",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html"
     },
     {
-      "id": "cardinale-milan-obiettivi-2027",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 70,
-      "isShocking": false,
-      "title": "Cardinale fissa gli obiettivi: \"Nel 2027 vogliamo scudetto ed Europa League\"",
-      "summary": "Il proprietario del Milan traccia il bilancio e promette investimenti mirati per mantenere la squadra ai vertici.",
-      "details": "Intervenuto sul futuro del club rossonero, il patron Gerry Cardinale ha espresso grande fiducia nella squadra guidata da Amorim. Tra i traguardi prefissati per il prossimo anno figurano la lotta serrata per lo scudetto e il percorso europeo in Europa League, con la promessa di migliorare ulteriormente la rosa.",
+      "id": "terzo-valico-ferrovie-2030",
+      "title": "Infrastrutture, Rixi frena sul Terzo Valico: slittamento ufficiale dell'opera al 2030",
+      "summary": "Il cantiere subisce un ulteriore rinvio temporale. Preoccupazioni espresse dai territori e dagli amministratori locali.",
+      "details": "Il cronoprogramma per il completamento dell'importante infrastruttura ferroviaria del Terzo Valico subisce un nuovo e significativo rallentamento, con lo slittamento della data di conclusione fissata al 2030. Intervenuto sulla questione, Edoardo Rixi ha ricordato che le Ferrovie dello Stato non operano come un'azienda puramente privata, mentre crescono le perplessità e la preoccupazione manifestate da amministratori locali come Marco Bucci e dai rappresentanti sindacali.",
       "keyPoints": [
-        "Obiettivi dichiarati: Scudetto ed Europa League",
-        "Conferma della volontà di potenziare la squadra"
+        "Completamento dell'opera posticipato all'anno 2030",
+        "Dichiarazioni istituzionali sulla natura pubblica della gestione Fs",
+        "Crescente apprensione espressa dagli enti territoriali coinvolti"
       ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/cardinale-desiderio-per-il-2027-scudetto-e-europa-league_c8c7f216-d08a-4a67-8fa7-3f9d9f0d3d14.html"
-    },
-    {
-      "id": "amorim-mercato-milan-responsabilita",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 68,
+      "category": "economia",
+      "importance": 85,
       "isShocking": false,
-      "title": "Amorim: \"Il mercato va fatto con intelligenza, il Milan deve vincere\"",
-      "summary": "Il tecnico rossonero fa il punto sulle strategie future e sottolinea la pressione positiva legata al blasone del club.",
-      "details": "In vista della sessione invernale di calciomercato, l'allenatore del Milan Rúben Amorim ha ribadito l'importanza di agire con coerenza strategica e razionalità. Il tecnico ha evidenziato come la squadra abbia la responsabilità costante di imporsi per difendere le posizioni di vertice in classifica.",
-      "keyPoints": [
-        "Strategie di mercato improntate sulla razionalità",
-        "Responsabilità di mantenere il club in cima alla classifica"
-      ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/serie-a-amorim-mercato-da-fare-con-la-testa-e-con-intelligenza_78b15ef7-e481-4200-ba3d-6c85696b0ac4.html"
-    },
-    {
-      "id": "atalanta-mjallby-conference-league",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 71,
-      "isShocking": false,
-      "title": "Conference League, Atalanta in campo contro il Mjallby",
-      "summary": "Tutto pronto per l'ultima e decisiva giornata della fase campionato del torneo europeo.",
-      "details": "Notte di coppa per l'Atalanta impegnata nella sfida della fase a gironi di Conference League contro gli svedesi del Mjallby. La squadra bergamasca cerca punti preziosi per chiudere nel migliore dei modi questo turno della competizione continentale.",
-      "keyPoints": [
-        "Ultima giornata della fase campionato",
-        "Match cruciale per il cammino europeo della Dea"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-in-campo-alle-21-atalanta-mjallby-diretta_7e527700-5e44-40a6-85db-b52972cc3b31.html"
-    },
-    {
-      "id": "galliani-mancini-figc-supporto",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 69,
-      "isShocking": false,
-      "title": "Galliani incontra Mancini: \"Sarò vicino alla Nazionale come un presidente\"",
-      "summary": "Il vertice federale rinnova la massima fiducia al commissario tecnico in vista dei prossimi impegni ufficiali.",
-      "details": "Incontro istituzionale in casa FIGC con Adriano Galliani che ha voluto ribadire il proprio sostegno totale al commissario tecnico Roberto Mancini e al suo staff. L'obiettivo dichiarato resta la competitività ai massimi livelli in vista dei prossimi appuntamenti internazionali.",
-      "keyPoints": [
-        "Pieno sostegno della dirigenza federale al ct azzurro",
-        "Fissato il primo consiglio federale per il 23 dicembre"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/galliani-incontra-mancini-e-sarò-vicino-come-un-presidente_144cc295-c12a-4e21-a106-e42fbd9bfc47.html"
-    },
-    {
-      "id": "panatta-davis-italia-forte",
-      "category": "sport",
-      "subCategory": "tennis",
-      "importance": 67,
-      "isShocking": false,
-      "title": "Panatta: \"La Coppa Davis è un'emozione unica, oggi l'Italia è fortissima\"",
-      "summary": "La leggenda del tennis azzurro celebra i successi della racchetta italiana durante le celebrazioni per i cinquant'anni dalla vittoria in Cile.",
-      "details": "Nel corso di un evento celebrativo tenutosi al TC Parioli, Adriano Panatta ha esaltato lo stato di salute del tennis italiano e i recenti trionfi in Coppa Davis. L'ex campione ha sottolineato l'incredibile talento della nuova generazione azzurra.",
-      "keyPoints": [
-        "Celebrazione dei cinquant'anni dal trionfo storico in Cile",
-        "Elogio alla forza e alla profondità del movimento tennistico attuale"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/17/panatta-una-davis-emozione-unica-oggi-litalia-e-fortissima-591f5dca-ad41-4fce-9c4e-ea4842b16b0f.html"
-    },
-    {
-      "id": "vingegaard-tour-de-france-seixas",
-      "category": "sport",
-      "subCategory": "generale",
-      "importance": 66,
-      "isShocking": false,
-      "title": "Ciclismo, Vingegaard conferma la presenza al Tour e chiama Seixas",
-      "summary": "Il campione danese salta il Giro d'Italia per concentrarsi sulla Grande Boucle e apre alla partecipazione ai Campionati Mondiali.",
-      "details": "Jonas Vingegaard ha ufficializzato i suoi programmi motoristici e agonistici per la prossima stagione ciclistica. Il fuoriclasse danese ha confermato la sua partecipazione al Tour de France, inserendo in squadra il giovane talento Seixas e valutando con interesse la convocazione per i Mondiali.",
-      "keyPoints": [
-        "Confermata la partecipazione al Tour de France 2027",
-        "Apertura verso la possibile partecipazione ai Mondiali"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "17 Dic • 22:26",
-      "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/17/vingegaard-annuncia-che-fara-il-tour-e-chiama-seixas-in-squadra_62c65817-c1ba-4d9a-b894-d4cdaa856e89.html"
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "17 Dic • 17:40",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/rixi-fs-non-e-unazienda-privata-opera-terzo-valico-ora-slitta-al-2030_1d958001-f32e-44b0-92ba-5fc53ec39225.html"
     }
   ]
 }
