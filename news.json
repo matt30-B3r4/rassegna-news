@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T04:33:46.439369+01:00",
-  "editionLabel": "Aggiornato 23/12/2026 • 04:33",
+  "updatedAt": "2026-12-24T00:24:24.538828+01:00",
+  "editionLabel": "Aggiornato 24/12/2026 • 00:24",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,371 +271,435 @@
   },
   "articles": [
     {
-      "id": "manovra-bilancio-camera-approvazione",
-      "title": "La Camera approva la manovra: 210 voti a favore, il testo passa al Senato",
-      "summary": "La Camera dei deputati ha approvato la nuova manovra di bilancio con 210 voti favorevoli e 139 contrari. Il provvedimento si sposta ora a Palazzo Madama per l'esame definitivo e la votazione finale.",
-      "details": "L'iter parlamentare della manovra economica compie un passo avanti decisivo con il via libera della Camera. Le opposizioni hanno espresso parere contrario portando a 139 i voti contrari, ma la maggioranza ha tenuto confermando la bontà dell'impianto finanziario. Il testo adesso passa all'esame del Senato, dove si attende una rapida discussione prima della fine dell'anno per evitare l'esercizio provvisorio e garantire la continuità dei fondi.",
+      "id": "attacco-russo-ucraina-vigilia-natale",
+      "title": "Raids russi in Ucraina: almeno 14 vittime alla vigilia della tregua",
+      "summary": "Intensi bombardamenti russi colpiscono Zaporizhzhia e Kiev, provocando 14 morti e gravi interruzioni della rete elettrica.",
+      "details": "Mentre si avvicina la tregua natalizia, un'ondata di attacchi missilistici russi ha colpito diverse regioni ucraine. Tra le vittime a Zaporizhzhia figurano una madre e le sue due figlie. Nel frattempo, un attacco mirato sulla capitale Kiev ha lasciato migliaia di utenze senza energia elettrica, aggravando l'emergenza umanitaria.",
       "keyPoints": [
-        "Approvazione alla Camera con 210 sì e 139 no.",
-        "Il provvedimento legislativo passa ora all'esame del Senato.",
-        "Misure cruciali per la stabilità finanziaria di fine anno."
-      ],
-      "category": "economia",
-      "isShocking": false,
-      "importance": 90,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 23:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html"
-    },
-    {
-      "id": "ex-ilva-taranto-piano-investimenti",
-      "title": "Ex Ilva, il Cdm dà il via libera al piano di rilancio industriale per Taranto",
-      "summary": "Il Consiglio dei ministri ha approvato ufficialmente il piano di investimenti destinato a Taranto. L'obiettivo principale è la riconversione ecologica e la diversificazione produttiva della zona.",
-      "details": "Un nuovo capitolo per il polo siderurgico e per il territorio di Taranto grazie al disco verde del Consiglio dei ministri. Il piano punta con decisione alla riconversione ambientale degli impianti e alla diversificazione produttiva, offrendo nuove prospettive economiche e occupazionali alla provincia ionica. L'accordo rappresenta un tassello fondamentale nelle politiche industriali nazionali per il risanamento delle aree di crisi complessa.",
-      "keyPoints": [
-        "Approvato in Cdm il nuovo piano per Taranto.",
-        "Focus su riconversione ecologica e diversificazione.",
-        "Rilancio occupazionale per l'area ionica."
-      ],
-      "category": "economia",
-      "isShocking": false,
-      "importance": 85,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 21:15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html"
-    },
-    {
-      "id": "riforma-artigianato-legge-quadro",
-      "title": "Via libera definitivo alla riforma della legge quadro sull'artigianato",
-      "summary": "Il Consiglio dei ministri ha approvato la riforma della legge quadro per il settore artigiano. Il ministro Urso parla di un momento storico e di un provvedimento atteso da oltre quarant'anni.",
-      "details": "Dopo decenni di attesa, il mondo dell'artigianato italiano vede finalmente l'approvazione definitiva della riforma della legge quadro. Il ministro delle Imprese e del Made in Italy Adolfo Urso ha sottolineato la portata storica del provvedimento, atteso da oltre quaranta anni dagli operatori del settore. La nuova normativa mira a modernizzare le imprese artigiane, semplificando le procedure e valorizzando le eccellenze produttive italiane.",
-      "keyPoints": [
-        "Approvazione definitiva in Consiglio dei ministri.",
-        "Riforma attesa da oltre 40 anni nel settore.",
-        "Semplificazione e modernizzazione per le imprese."
-      ],
-      "category": "economia",
-      "isShocking": false,
-      "importance": 75,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 20:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_3353fec8-3938-4c70-89b0-68d106f6301e.html"
-    },
-    {
-      "id": "decreto-net-zero-transizione-green",
-      "title": "Il Cdm approva il decreto Net-zero per gli investimenti nell'industria green",
-      "summary": "Adottato dal governo il nuovo decreto Net-zero per sostenere la transizione ecologica e l'industria verde. Urso evidenzia l'importanza di regole certe per recuperare autonomia strategica.",
-      "details": "Per rafforzare la competitività industriale e ridurre la dipendenza dai mercati esteri, in particolare dalla Cina, il Consiglio dei ministri ha approvato il decreto Net-zero. Il provvedimento introduce regole chiare e tempistiche certe per gli investimenti nelle tecnologie pulite e nella produzione sostenibile. Secondo l'esecutivo, si tratta di un passo essenziale per garantire l'autonomia strategica nazionale ed europea nel settore della transizione ecologica.",
-      "keyPoints": [
-        "Nuovo decreto Net-zero approvato dal Cdm.",
-        "Regole certe e tempi rapidi per gli investimenti green.",
-        "Riduzione della dipendenza strategica asiatica."
-      ],
-      "category": "economia",
-      "isShocking": false,
-      "importance": 80,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 19:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cdm-approva-decreto-net-zero-per-gli-investimenti-dellindustria-green_6f4f0aa9-c615-4c55-8a5e-2ee4541adff2.html"
-    },
-    {
-      "id": "ifis-cessione-npl-hoist-finance",
-      "title": "Banca Ifis cede a Hoist Finance il 75% dei crediti deteriorati per un miliardo",
-      "summary": "Importante operazione finanziaria per Banca Ifis, che ha siglato l'accordo per la cessione del 75% dei propri Npl. L'operazione ha un valore complessivo di un miliardo di euro.",
-      "details": "Banca Ifis ha definito un accordo di grande rilevanza strategica nel mercato dei crediti deteriorati, cedendo una quota pari al 75% dei propri Npl a Hoist Finance. La transazione, dal controvalore complessivo di un miliardo di euro, prevede inoltre l'affidamento in esclusiva della piattaforma di gestione a Hipoges. L'accordo permette all'istituto di pulire ulteriormente il bilancio e ottimizzare la gestione patrimoniale.",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 70,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 18:45",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ifis-cedera-a-hoist-finance-il-75-dei-suoi-npl-per-1-miliardo_1c32f5f6-c33c-49e8-9145-1093a4e7a8a5.html"
-    },
-    {
-      "id": "cipess-fondi-interventi-strategici",
-      "title": "Cipess stanzia 105 milioni di euro per trenta interventi strategici nazionali",
-      "summary": "Il comitato interministeriale ha assegnato risorse per oltre cento milioni destinate a infrastrutture e sicurezza. I fondi copriranno trenta interventi chiave su tutto il territorio italiano.",
-      "details": "Nuovi investimenti per lo sviluppo infrastrutturale e la messa in sicurezza del territorio arrivano dal Cipess, che ha approvato lo stanziamento di 105 milioni di euro. Le risorse saranno impiegate per finanziare trenta interventi strategici dislocati in diverse regioni italiane, concentrandosi su servizi essenziali, risanamento ambientale e ammodernamento delle infrastrutture viarie e locali.",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 65,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 17:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cipess-morelli-105-milioni-per-30-interventi-strategici-su-territorio-nazionale_efe61ba3-6c67-4ed4-8caf-d3a49b12cf8e.html"
-    },
-    {
-      "id": "sogesid-elettrificazione-porti-adriatici",
-      "title": "Sogesid avvia l'elettrificazione delle banchine nei porti di Marche e Abruzzo",
-      "summary": "Prende il via il progetto di cold ironing per i porti di Ancona, Pesaro, Pescara, San Benedetto del Tronto e Ortona. L'intervento ridurrà drasticamente le emissioni navali in banchina.",
-      "details": "La società in house Sogesid ha dato il via a un importante programma di sostenibilità ambientale per i porti della costa adriatica centrale. L'intervento prevede l'elettrificazione delle banchine nei scali di Ancona, Pesaro, Pescara, San Benedetto del Tronto e Ortona, consentendo alle navi ormeggiate di spegnere i motori ausiliari a combustibile. Una misura fondamentale per abbattere l'inquinamento acustico e atmosferico nei centri urbani costieri.",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 60,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 16:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/sogesid-elettrifica-banchine-dei-porti-di-marche-e-abruzzo_c79b713a-1583-4fd7-b9ed-18796ec3b1e2.html"
-    },
-    {
-      "id": "spacex-historic-double-catch-starship",
-      "title": "SpaceX compie un'impresa storica: doppio recupero riuscito per il razzo Starship",
-      "summary": "La missione Starship Flight 16 segna un traguardo epocale per l'aerospazio con il recupero di entrambi gli stadi. È la prima volta che un razzo orbitale viene interamente recuperato.",
-      "details": "L'azienda aerospaziale SpaceX ha scritto una nuova pagina nella storia dei voli spaziali commerciali completando con successo il primo doppio recupero di un razzo orbitale. Durante il test del volo Starship Flight 16, sia il booster che lo stadio superiore sono stati catturati e recuperati intatti. Questa tecnologia apre definitivamente la strada alla piena riutilizzabilità dei vettori pesanti, riducendo drasticamente i costi dei futuri viaggi verso la Luna e Marte.",
-      "keyPoints": [
-        "Catturati con successo entrambi gli stadi di Starship.",
-        "Traguardo storico per la riutilizzabilità dei vettori orbitali.",
-        "Riduzione drastica dei costi per le future missioni spaziali."
+        "Almeno 14 vittime civili accertate tra Zaporizhzhia e Kiev",
+        "Distruzioni alla rete energetica con blackout diffusi nella capitale",
+        "Tensioni crescenti alla vigilia della tregua natalizia"
       ],
       "category": "esteri",
       "isShocking": true,
       "importance": 98,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "23 Dic • 02:00",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Boca Chica, Stati Uniti",
-        "lat": 26.0,
-        "lon": -97.15
-      }
-    },
-    {
-      "id": "ukraine-new-ballistic-missile",
-      "title": "L'Ucraina annuncia il primo test riuscito del suo nuovo missile balistico nazionale",
-      "summary": "Il presidente ucraino Zelensky ha confermato l'impiego operativo di un missile balistico sviluppato interamente nel Paese. L'arma avrebbe colpito con successo un obiettivo russo.",
-      "details": "In un momento di altissima tensione militare, Kiev ha annunciato di aver utilizzato per la prima volta un missile balistico di produzione interamente nazionale contro un obiettivo russo. Il presidente Volodymyr Zelensky ha lodato i tecnici e le forze armate per questo traguardo tecnologico e strategico. L'annuncio coincide con un'intensificazione dei bombardamenti sui ponti e sulle infrastrutture critiche da parte di entrambi gli schieramenti in vista delle festività.",
-      "category": "esteri",
-      "isShocking": true,
-      "importance": 92,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "23 Dic • 01:30",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "23 Dic • 21:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "location": {
         "name": "Kiev, Ucraina",
-        "lat": 50.45,
-        "lon": 30.52
+        "lat": 50.4501,
+        "lon": 30.5234
       }
     },
     {
-      "id": "serbia-blast-death-toll-rises",
-      "title": "Tragedia in Serbia: sale a venti morti il bilancio dell'esplosione, Mosca respinge le accuse",
-      "summary": "Le autorità serbe confermano l'aggravarsi del bilancio delle vittime dopo la violenta esplosione. Il Cremlino smentisce categoricamente ogni coinvolgimento definendo infondate le accuse.",
-      "details": "Il bilancio della drammatica esplosione avvenuta in Serbia è salito a venti vittime, mentre i soccorritori continuano le operazioni di ricerca tra le macerie. Sebbene le autorità locali non abbiano escluso alcuna pista, inclusa quella del sabotaggio, il governo russo ha definito prive di fondamento le voci e le accuse di un coinvolgimento di Mosca nella vicenda. La situazione diplomatica e di sicurezza nell'area resta estremamente tesa.",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 85,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "23 Dic • 01:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Belgrado, Serbia",
-        "lat": 44.78,
-        "lon": 20.44
-      }
-    },
-    {
-      "id": "israel-pm-eisenkot-meets-trump",
-      "title": "Il nuovo premier israeliano Eisenkot incontra Trump in Florida: al centro i rapporti con l'Iran",
-      "summary": "Il capo del governo di Israele vola negli Stati Uniti per il suo primo faccia a faccia con Donald Trump. Sul tavolo della discussione la strategia comune e la questione iraniana.",
-      "details": "Primo viaggio ufficiale negli Stati Uniti per il nuovo primo ministro israeliano Eisenkot, recatosi in Florida per incontrare Donald Trump. Il vertice diplomatico è destinato a tracciare la linea guida delle relazioni bilaterali e della sicurezza regionale per i prossimi anni. Tra i temi prioritari figurano il contenimento delle ambizioni nucleari dell'Iran e la stabilità in Medio Oriente.",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 80,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 23:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Palm Beach, Stati Uniti",
-        "lat": 26.7,
-        "lon": -80.03
-      }
-    },
-    {
-      "id": "china-eu-criticise-us-ai-chips",
-      "title": "Export di chip IA, Cina ed Unione Europea criticano le nuove restrizioni imposte dagli Stati Uniti",
-      "summary": "Pechino minaccia contromisure commerciali dopo il varo delle nuove leggi americane sui semiconduttori avanzati. Anche Bruxelles esprime forti perplessità sulle misure unilaterali.",
-      "details": "La stretta decisa dagli Stati Uniti sull'esportazione di chip avanzati per l'intelligenza artificiale scatena la reazione dura della Cina e le perplessità dell'Unione Europea. Il Ministero del Commercio di Pechino ha avvertito che Washington subirà adeguate contromisure se le leggi restrittive troveranno piena applicazione. L'alleanza tecnologica globale rischia così di frammentarsi ulteriormente a causa della competizione sui semiconduttori.",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 78,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 22:15",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Pechino, Cina",
-        "lat": 39.9,
-        "lon": 116.4
-      }
-    },
-    {
-      "id": "maradona-medical-team-guilty",
-      "title": "Morte di Diego Armando Maradona, colpevoli sei membri dell'equipe medica",
-      "summary": "Un tribunale ha stabilito la responsabilità penale di sei operatori sanitari nel decesso del fuoriclasse argentino. Maradona morì durante la convalescenza domiciliare post-operatoria.",
-      "details": "Si chiude un capitolo giudiziario doloroso e complesso legato alla scomparsa di Diego Armando Maradona. Sei membri dell'equipe medica che lo seguiva sono stati ritenuti colpevoli di negligenza e di aver contribuito con le loro omissioni alla morte del campione. Il leggendario calciatore argentino era deceduto mentre si trovava in convalescenza nella propria abitazione in seguito a un delicato intervento chirurgico alla testa.",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 75,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 21:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Buenos Aires, Argentina",
-        "lat": -34.6,
-        "lon": -58.38
-      }
-    },
-    {
-      "id": "nasa-emergency-spacewalks-iss",
-      "title": "Problemi termici sulla Stazione Spaziale: la NASA programma passeggiate d'emergenza",
-      "summary": "Un'anomalia nel sistema di raffreddamento della ISS costringe i tecnici a interventi straordinari nello spazio. La NASA assicura procedure rapide per la sicurezza dell'equipaggio.",
-      "details": "La gestione della Stazione Spaziale Internazionale richiede un intervento straordinario a causa di un guasto tecnico registrato nel sistema di raffreddamento. La NASA ha dovuto riprogrammare con urgenza una serie di passeggiate spaziali extraveicolari per consentire agli astronauti di riparare il componente difettoso. L'agenzia spaziale americana vanta una lunga tradizione di interventi rapidi per risolvere criticità termiche in orbita.",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 74,
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "22 Dic • 21:45",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "location": {
-        "name": "Washington, Stati Uniti",
-        "lat": 38.89,
-        "lon": -77.03
-      }
-    },
-    {
-      "id": "linux-kernel-flaw-root-access",
-      "title": "Vulnerabilità critica nel kernel Linux: un bug di otto anni fa concede accesso root",
-      "summary": "Scoperta una grave falla di sicurezza nei sistemi Linux risalente addirittura al dicembre 2018. Il difetto permette agli hacker malintenzionati di ottenere privilegi completi.",
-      "details": "Gli amministratori di sistema di tutto il mondo sono chiamati a correre ai ripari dopo la scoperta di una pericolosa vulnerabilità di scalabilità dei privilegi nel kernel Linux. Nota come 'Dirty Wrap', la falla informatica affonda le sue radici nel codice scritto nel dicembre del 2018 e rimasto nascosto fino a oggi. Sfruttando questo errore, i malintenzionati possono aggirare le difese ed eseguire codice con i massimi privilegi di root.",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 82,
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "22 Dic • 19:00",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
-    },
-    {
-      "id": "shinyhunters-hackers-indictment-unsealed",
-      "title": "Cybercrime, la giustizia americana incrimina i presunti hacker del gruppo ShinyHunters",
-      "summary": "Gli Stati Uniti svelano i nomi di due hacker ritenuti i capi del famigerato collettivo di cybercriminali. Rischiano decine di anni di reclusione se riconosciuti colpevoli.",
-      "details": "Il dipartimento di Giustizia degli Stati Uniti ha rimosso il segreto istruttorio sull'incriminazione di due presunti esponenti chiave del gruppo di hacker ShinyHunters. Responsabili di massicce violazioni di dati ai danni di grandi aziende globali, i due indagati rischiano pene detentive severissime che potrebbero superare i trent'anni di carcere. L'operazione conferma la determinazione delle autorità internazionali nel colpire i sindacati del ransomware.",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 70,
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "22 Dic • 18:15",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
-    },
-    {
-      "id": "astrofilo-italiano-scopre-supernova",
-      "title": "Astrofilo italiano scopre una spettacolare esplosione stellare a milioni di anni luce",
-      "summary": "Analizzando i dati pubblici del telescopio Rubin, un appassionato italiano ha identificato una supernova. Una scoperta che arricchisce la ricerca astronomica amatoriale e professionale.",
-      "details": "Il cielo non smette di riservare sorprese grazie al contributo fondamentale degli astrofili. Un appassionato italiano ha scoperto una lontanissima esplosione stellare, identificandola come una supernova, esaminando meticolosamente i dati pubblici rilasciati dal telescopio Vera C. Rubin. Questa scoperta dimostra ancora una volta l'importanza della condivisione aperta dei dati scientifici nella moderna astronomia digitale.",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 68,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 17:00",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/un-astrofilo-italiano-scopre-unesplosione-stellare-distante-milioni-di-anni-luce_337d9689-6691-4752-b371-53eb3654dd5e.html"
-    },
-    {
-      "id": "sam-altman-luxury-bunker-compound",
-      "title": "Sam Altman si blinda in un compound di lusso: lavori di ammodernamento per 30 milioni",
-      "summary": "Il numero uno di OpenAI avrebbe investito una cifra record per fortificare la propria residenza privata. Crescono le speculazioni sui piani di preparazione a scenari catastrofici.",
-      "details": "Il CEO di OpenAI Sam Altman fa parlare di sé non solo per i progressi dell'intelligenza artificiale ma per un imponente investimento immobiliare a fini difensivi. Secondo le ricostruzioni, il manager avrebbe speso circa trenta milioni di dollari per ristrutturare e blindare la sua proprietà di lusso, dotandola di sistemi avanzati di sicurezza. Una scelta che alimenta il dibattito sulla tendenza dei miliardari della Silicon Valley a prepararsi a eventuali crisi globali.",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 72,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "21 Dic • 18:30",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/sam-altman-si-prepara-alla-fine-do-mondo-in-un-compound-di-lusso_8d4698f0-53dd-42b4-a36a-c0fe87c81e03.html"
-    },
-    {
-      "id": "lazio-gattuso-trionfo-supercoppa",
-      "title": "La Lazio di Gattuso espugna San Siro e conquista la Supercoppa battendo l'Inter 2-1",
-      "summary": "Decisiva la doppietta di Isaksen per i biancocelesti nella finale giocata in casa dei nerazzurri. Grande festa per la squadra di Gattuso, mentre Chivu invita i suoi a voltare pagina.",
-      "details": "Una prestazione di straordinaria solidità e carattere regala alla Lazio il trofeo della Supercoppa italiana al termine di una finale vibrante disputata a San Siro contro l'Inter. Mattatore della serata è stato Isaksen, autore della splendida doppietta che ha ribaltato le aspettative e fissato il punteggio sul 2-1 finale. Mister Gennaro Gattuso festeggia un successo prestigioso che ripaga il lavoro svolto, mentre l'allenatore nerazzurro Cristian Chivu riconosce i meriti degli avversari invitando la squadra a concentrarsi sul campionato.",
+      "id": "addio-clint-eastwood-hollywood",
+      "title": "Addio a Clint Eastwood, leggenda di Hollywood e del cinema mondiale",
+      "summary": "Si è spento all'età di 96 anni l'iconico attore e regista, figura fondamentale del cinema contemporaneo.",
+      "details": "Il mondo del cinema piange la scomparsa di Clint Eastwood, morto all'età di 96 anni. Protagonista indiscusso del western all'italiana e autore di capolavori premiati agli Oscar, Eastwood ha segnato la storia della cinematografia sia davanti che dietro la telecamera. Numerosi i tributi da parte di colleghi e istituzioni internazionali.",
       "keyPoints": [
-        "La Lazio batte l'Inter 2-1 a San Siro.",
-        "Doppietta decisiva firmata da Isaksen.",
-        "Primo grande trofeo per la gestione tecnica di Gattuso."
+        "Scomparsa all'età di 96 anni del celebre attore e regista",
+        "Una carriera straordinaria costellata da successi e premi Oscar",
+        "Tributi unanimi dal mondo dello spettacolo e della cultura"
       ],
-      "category": "sport",
-      "subCategory": "calcio",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 90,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 19:30",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Los Angeles, Stati Uniti",
+        "lat": 34.0522,
+        "lon": -118.2437
+      }
+    },
+    {
+      "id": "piazza-affari-chiusura-prenatalizia-2026",
+      "title": "Piazza Affari chiude in rialzo l'ultima seduta prenatalizia e vola a +14% nel 2026",
+      "summary": "Milano archivia la vigilia di Natale con un progresso dell'1,1%, confermando un bilancio annuale tra i migliori d'Europa.",
+      "details": "Nell'ultima seduta prima delle festività, la Borsa di Milano ha registrato un rialzo dell'1,1% portando l'indice Ftse Mib a quota 51.191 punti. Questo risultato consolida il guadagno annuo del listino milanese al +14%, posizionandolo ai vertici delle borse del continente europeo subito dietro Stoccolma.",
+      "keyPoints": [
+        "Ftse Mib a quota 51.191 punti con un saldo annuo del +14%",
+        "In evidenza Stellantis, Unipol, Fincantieri e Cucinelli",
+        "Lo spread Btp-Bund si attesta a quota 106,2 punti base"
+      ],
+      "category": "economia",
       "isShocking": false,
       "importance": 88,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "23 Dic • 02:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html"
+      "publishedAt": "23 Dic • 18:15",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/nellultima-seduta-prenatalizia-piazza-affari-porta-a-14-i-guadagni-del-2026_ae60216f-91f1-4ac7-aa97-21a9cf7646df.html"
     },
     {
-      "id": "virtus-bologna-real-madrid-eurolega",
-      "title": "Spettacolo in Eurolega: la Virtus Bologna supera il Real Madrid 113-105",
-      "summary": "Partita pirotecnica e memorabile alla nuova Unipol Hall per le V Nere. I bolognesi confermano l'imbattibilità casalinga domando i giganti madrileni.",
-      "details": "La Virtus Bologna regala una serata di grande basket ai propri tifosi imponendosi sul Real Madrid con il punteggio di 113-105 in una sfida di Eurolega ricca di emozioni e punti. La formazione emiliana ha mostrato un potenziale offensivo stratosferico, confermandosi un vero e proprio fortino imbattuto nella nuova Unipol Hall. Una vittoria di enorme prestigio che rilancia le ambizioni europee del club italiano.",
+      "id": "decreto-bollette-legge-price-cap-gas",
+      "title": "Il Decreto Bollette è legge: introdotto il price cap al gas per la produzione elettrica",
+      "summary": "Via libera definitivo al provvedimento volto a ridurre il costo dell'energia e tutelare famiglie e imprese.",
+      "details": "Il Parlamento ha convertito in legge il Decreto Bollette, confermando l'introduzione di un tetto massimo (price cap) al prezzo del gas utilizzato per la generazione di energia elettrica. Il ministro Pichetto Fratin ha sottolineato che la misura rientra nella strategia di stabilizzazione e riduzione dei costi energetici nazionali.",
+      "keyPoints": [
+        "Conversione definitiva in legge del decreto",
+        "Fissato un tetto al prezzo del gas per la produzione di elettricità",
+        "Obiettivo di alleggerire il peso delle bollette per i consumatori"
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 85,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 17:40",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-decreto-bollette-e-legge-price-cap-gas-per-la-produzione-elettrica_11c0b634-e0df-4ef5-92a2-08c519c74f6e.html"
+    },
+    {
+      "id": "bot-online-traffico-web-cloudflare",
+      "title": "Traffico web globale dominato dai bot: superano il 60% delle richieste in rete",
+      "summary": "Una ricerca di Cloudflare evidenzia la crescita esponenziale delle macchine online, con Google, Meta e Anthropic in prima linea.",
+      "details": "Le macchine continuano a guadagnare terreno sull'essere umano nel traffico internet quotidiano. Secondo gli ultimi dati diffusi da Cloudflare, i bot online rappresentano ormai oltre il 60% del traffico web complessivo. Tra i sistemi automatizzati verificati spiccano i crawler di giganti tecnologici come Google, Meta e Anthropic.",
+      "keyPoints": [
+        "Oltre il 60% del traffico internet globale è generato da bot",
+        "Crescita marcata dei sistemi di intelligenza artificiale e indicizzazione",
+        "Riflessi sulla sicurezza e sulla gestione delle infrastrutture di rete"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 82,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 16:20",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/sempre-piu-bot-online-le-macchine-allungano-sulluomo-con-il-60-del-traffico_be935129-260e-4712-8340-c4f51a841b0f.html"
+    },
+    {
+      "id": "supertennis-awards-flavio-cobolli",
+      "title": "SuperTennis Awards: Flavio Cobolli è il miglior giocatore italiano del 2026",
+      "summary": "Assegnati a Roma i riconoscimenti del tennis nazionale; il tennista celebra la svolta vissuta dopo il Roland Garros.",
+      "details": "Nel corso della cerimonia dei SuperTennis Awards svoltasi a Roma, Flavio Cobolli è stato insignito del premio come miglior tennista italiano dell'anno. L'atleta ha ripercorso una stagione straordinaria, ammettendo come le prestazioni e l'esperienza vissuta al Roland Garros abbiano rappresentato un punto di svolta fondamentale per la sua carriera.",
+      "keyPoints": [
+        "Flavio Cobolli premiato come miglior giocatore italiano 2026",
+        "Celebrazione dei successi del tennis azzurro nella capitale",
+        "Riflessioni sulla crescita personale e sportiva vissuta nei tornei del Grande Slam"
+      ],
+      "category": "sport",
+      "subCategory": "tennis",
+      "isShocking": false,
+      "importance": 79,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 15:50",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/23/supertennis-awards-cobolli-miglior-giocatore-il-roland-garros-mi-ha-cambiato-vita_88adddd8-cce6-4907-9ca3-7e206678fddb.html"
+    },
+    {
+      "id": "festa-supercoppa-lazio-fiumicino",
+      "title": "Trionfo in Supercoppa, la Lazio festisa con i tifosi: \"Pronti per una grande stagione\"",
+      "summary": "Accoglienza entusiasta a Fiumicino e Ponte Milvio per la squadra reduce dal successo in Supercoppa.",
+      "details": "Notte di grande festa per i sostenitori della Lazio che si sono radunati a Ponte Milvio e all'aeroporto di Fiumicino per accogliere la squadra vincitrice della Supercoppa. L'entusiasmo della piazza testimonia le ambizioni del club per il prosieguo della stagione calcistica, con la dirigenza e la squadra pronte a confermarsi ad alti livelli.",
+      "keyPoints": [
+        "Migliaia di tifosi in festa tra Ponte Milvio e Fiumicino",
+        "Entusiasmo alle stelle per il trofeo conquistato",
+        "Prospettive rosee per gli impegni futuri in campionato e coppe"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 76,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 14:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/festa-supercoppa-la-lazio-ci-aspetta-una-grande-stagione_ee29b7cd-32c7-4a24-8669-32df91459e95.html"
+    },
+    {
+      "id": "sci-slalom-campiglio-pizio-vinatzer",
+      "title": "Slalom di Madonna di Campiglio: due azzurri in seconda manche, sorpresa Pizio",
+      "summary": "Ottima prova del bergamasco che chiude diciottesimo col pettorale 51; qualificato anche Alex Vinatzer.",
+      "details": "Sulle nevi di Madonna di Campiglio lo slalom speciale regala soddisfazioni alla squadra italiana. Il giovane bergamasco Pizio, partito con il pettorale numero 51, ha compiuto una splendida rimonta chiudendo al diciottesimo posto parziale. Insieme a lui conquista la qualificazione alla seconda manche anche Alex Vinatzer, confermando la competitività del gruppo azzurro.",
+      "keyPoints": [
+        "Straordinaria prestazione di Pizio partito con il numero 51",
+        "Alex Vinatzer qualificato nella seconda manche dello slalom",
+        "Grande cornice di pubblico sulle piste trentine"
+      ],
       "category": "sport",
       "subCategory": "generale",
+      "isShocking": false,
+      "importance": 74,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 13:10",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/sci-due-azzurri-nella-2a-manche-slalom-campiglio-sorpresa-pizio_f3a44a54-95cd-4c9f-a633-a5e02d377bc8.html"
+    },
+    {
+      "id": "maltempo-usa-viaggi-natale",
+      "title": "Maltempo estremo negli Stati Uniti nel giorno più affollato dell'esodo natalizio",
+      "summary": "Allerte bufera nel centro degli Stati Uniti e minacce di tornado nel sud mettono a rischio i viaggi delle festività.",
+      "details": "Condizioni meteorologiche avverse stanno flagellando gli Stati Uniti proprio nelle giornate cruciali degli spostamenti pre-natalizi. Allerte per bufere di neve sono state diramate in numerose aree centrali del Paese, mentre il settore meridionale fa fronte a serie minacce di nubifragi e tornado, causando pesanti disagi ai trasporti.",
+      "keyPoints": [
+        "Allerte meteo estreme nel giorno di massimo traffico per le feste",
+        "Rischio di tempeste di neve al centro e tornado al sud",
+        "Gravi ritardi e cancellazioni nei collegamenti aerei e stradali"
+      ],
+      "category": "esteri",
+      "isShocking": true,
+      "importance": 91,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 12:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Chicago, Stati Uniti",
+        "lat": 41.8781,
+        "lon": -87.6298
+      }
+    },
+    {
+      "id": "proteste-aeroporto-beirut-hezbollah",
+      "title": "Proteste a Beirut: sostenitori di Hezbollah bloccano l'accesso all'aeroporto",
+      "summary": "Tensioni in Libano per le dimostrazioni contro il disarmo del movimento, pesanti ripercussioni sulla viabilità.",
+      "details": "La situazione della sicurezza a Beirut registra nuovi momenti di forte tensione. Sostenitori di Hezbollah hanno bloccato le principali arterie stradali che conducono allo scalo aeroportuale della capitale libanese, protestando animatamente contro l'ipotesi di disarmo del gruppo e intensificando il clima di scontro politico e sociale.",
+      "keyPoints": [
+        "Blocchi stradali e disagi significativi all'aeroporto di Beirut",
+        "Proteste dei sostenitori di Hezbollah contro il disarmo",
+        "Clima di forte instabilità politica nella regione"
+      ],
+      "category": "esteri",
       "isShocking": false,
       "importance": 84,
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 22:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/22/basket-super-virtus-in-eurolega-battuto-in-casa-anche-il-real-madrid_4440e01f-aff8-41e3-9dcf-3aae8902c62b.html"
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 11:30",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Beirut, Libano",
+        "lat": 33.8938,
+        "lon": 35.5018
+      }
     },
     {
-      "id": "nba-ufficiale-franchigia-las-vegas",
-      "title": "NBA, c'è l'ok definitivo: Las Vegas avrà una nuova franchigia a partire dal 2029",
-      "summary": "Voto unanime dei proprietari delle squadre per l'espansione della lega di basket americana. I coniugi Laurie investiranno una cifra record per portare la squadra nel Nevada.",
-      "details": "Il consiglio dei proprietari della NBA ha ratificato all'unanimità l'ingresso di una nuova franchigia nella lega professionistica americana, con sede a Las Vegas a partire dalla stagione 2029. Il progetto milionario sarà sostenuto dai coniugi Nancy e Bill Laurie, pronti a versare tredici miliardi di dollari complessivi per l'operazione. La città del Nevada continua così la sua trasformazione in capitale mondiale dello sport professionistico.",
-      "category": "sport",
-      "subCategory": "generale",
+      "id": "finlandia-oggetto-non-identificato-confine",
+      "title": "La Finlandia abbatte un oggetto non identificato penetrato dal confine con la Russia",
+      "summary": "Le autorità di Helsinki confermano l'intercettazione del velivolo senza pilota nei cieli orientali del Paese.",
+      "details": "Le forze armate finlandesi hanno abbattuto un oggetto volante non identificato dopo che questo aveva violato lo spazio aereo orientale al confine con la Russia. I funzionari locali hanno riferito che si trattava verosimilmente di un drone o di un missile, mantenendo tuttavia il riserbo sull'esatta provenienza del lancio.",
+      "keyPoints": [
+        "Oggetto non identificato intercettato e abbattuto al confine orientale",
+        "Conferme preliminari sulla natura di drone o velivolo senza pilota",
+        "Massima allerta delle autorità di difesa finlandesi"
+      ],
+      "category": "esteri",
+      "isShocking": true,
+      "importance": 95,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 10:45",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Helsinki, Finlandia",
+        "lat": 60.1699,
+        "lon": 24.9384
+      }
+    },
+    {
+      "id": "serbia-nuovo-premier-movimento-studentesco",
+      "title": "Serbia: il movimento studentesco indica Dejan Šoškić come nuovo Primo Ministro",
+      "summary": "L'ex governatore della Banca Centrale assume l'incarico a due mesi dalla caduta dell'esecutivo precedente.",
+      "details": "A due mesi di distanza dal rovesciamento del governo di Aleksandar Vučić, il movimento studentesco serbo ha trovato l'intesa sul nome del nuovo premier. La scelta è ricaduta su Dejan Šoškić, ex governatore della Banca Nazionale di Serbia e figura di spicco dotata di solida esperienza nella gestione delle istituzioni statali.",
+      "keyPoints": [
+        "Dejan Šoškić designato come nuovo Primo Ministro della Serbia",
+        "Accordo raggiunto dal movimento studentesco dopo due mesi di stallo",
+        "Svolta istituzionale e amministrativa nel Paese balcanico"
+      ],
+      "category": "esteri",
       "isShocking": false,
       "importance": 81,
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "23 Dic • 03:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/23/nba-e-ufficiale-las-vegas-avra-una-nuova-franchigia-dal-2029_66b1812a-e898-49d8-bf14-28c342f9b3cb.html"
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 10:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Belgrado, Serbia",
+        "lat": 44.7866,
+        "lon": 20.4489
+      }
     },
     {
-      "id": "famiglie-italiane-risparmio-patrimonio",
-      "title": "Risparmio degli italiani, ecco a quanto ammonta il patrimonio e come cambiano gli investimenti",
-      "summary": "Un'analisi approfondita sulla ricchezza accumulata dalle famiglie italiane e sulle nuove strategie finanziarie. Cresce l'attenzione verso forme di impiego del capitale più dinamiche.",
-      "details": "Il patrimonio complessivo delle famiglie italiane continua a rappresentare una solida ancora per l'economia nazionale, pur registrando profonde evoluzioni nelle scelte di investimento. Secondo i dati emersi dal primo piano economico, i risparmiatori tendono a diversificare maggiormente i propri capitali, allontanandosi dai canali tradizionali per cercare strumenti più adatti a proteggere il potere d'acquisto dall'inflazione. L'educazione finanziaria si conferma una priorità strategica per il futuro del Paese.",
-      "category": "economia",
+      "id": "docente-padova-top-scienziate-mondo",
+      "title": "Eccellenza accademica: una docente dell'Università di Padova tra le cento scienziate top al mondo",
+      "summary": "Il prestigioso ranking di Ad Scientific Index premia la ricerca italiana, collocando il Paese al secondo posto globale.",
+      "details": "L'università italiana brilla sulla scena internazionale grazie ai risultati pubblicati dall'Ad Scientific Index. Una docente dell'ateneo di Padova è stata inserita nella classifica delle cento scienziate più influenti al mondo. Un riconoscimento che attesta l'alto livello della ricerca scientifica nazionale, che vede l'Italia stabilmente al secondo posto globale.",
+      "keyPoints": [
+        "Docente di Padova inserita nella top 100 mondiale della ricerca",
+        "Riconoscimento basato sul ranking internazionale Ad Scientific Index",
+        "Italia confermata seconda nazione al mondo per eccellenze scientifiche"
+      ],
+      "category": "scienza-tech",
       "isShocking": false,
-      "importance": 65,
+      "importance": 83,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "22 Dic • 14:00",
-      "url": "https://www.ansa.it/native/ansacom/2026/12/22/risparmio-degli-italiani-quanto-patrimonio-hanno-le-famiglie-e-come-cambiano-gli_bd0cc70a-9ed3-4b51-8a2a-b99195868dd5.html"
+      "publishedAt": "23 Dic • 09:30",
+      "url": "https://www.ansa.it/canale_legalita_scuola/notizie/universita_degli_studi_di_padova/2026/12/22/docente-universita-di-padova-tra-le-top-scienziate-del-mondo-rpt_ad7161c2-331d-4e1e-ad24-2c54e2f3a77a.html"
     },
     {
-      "id": "salute-benessere-attivita-fisica-sonno",
-      "title": "Salute e benessere, gli esperti spiegano l'importanza di bilanciare sonno e movimento quotidiano",
-      "summary": "Uno studio recente evidenzia che servono tra le 10 e le 22 ore giornaliere dedicate a stili di vita sani. Fondamentale trovare il giusto equilibrio per prevenire patologie.",
-      "details": "Mantenere uno stile di vita salubre richiede attenzione costante e la corretta gestione del tempo quotidiano tra attività fisica e riposo notturno. Secondo le indicazioni degli esperti del settore sanitario, combinare ore di sonno rigenerante e movimento fisico riduce in modo significativo l'insorgenza di numerose malattie croniche. La sfida principale per i cittadini resta quella di conciliare i ritmi lavorativi con i bisogni biologici dell'organismo.",
+      "id": "emissioni-industria-moda-record",
+      "title": "Impatto ambientale: le emissioni dell'industria della moda superano quota 1 miliardo di tonnellate",
+      "summary": "A pesare sul bilancio ecologico sono l'aumento della produzione fast fashion e l'uso massiccio di poliestere.",
+      "details": "L'industria globale della moda continua a pagare un tributo pesantissimo in termini di sostenibilità ambientale. Le emissioni di gas serra legate al settore hanno ufficialmente superato la soglia di un miliardo di tonnellate annue. Tra le cause principali figurano i volumi produttivi spinti dall'ultra fast fashion e la massiccia dipendenza dai materiali sintetici come il poliestere.",
+      "keyPoints": [
+        "Superata la soglia di 1 miliardo di tonnellate di emissioni annue",
+        "Fattori scatenanti: ultra fast fashion e poliestere",
+        "Necessità urgente di transizione ecologica nel settore tessile"
+      ],
       "category": "cronaca",
       "isShocking": false,
-      "importance": 60,
+      "importance": 78,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "22 Dic • 12:00",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html"
+      "publishedAt": "23 Dic • 09:00",
+      "url": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/le-emissioni-dellindustria-della-moda-hanno-superato-1-miliardo-di-tonnellate_f731d107-a073-47cf-9938-81bc7a3bc13c.html"
+    },
+    {
+      "id": "autismo-scuola-menu-inclusivi-crea",
+      "title": "Scuola e inclusione: il Crea sperimenta menù più sani e dedicati agli studenti autistici",
+      "summary": "Uno studio pilota evidenzia riscontri positivi nell'accettazione dei pasti e nella socializzazione a tavola.",
+      "details": "Un progetto sperimentale promosso dal Crea sta dimostrando importanti benefici nell'ambito dell'inclusione scolastica per gli studenti con autismo. Attraverso la proposta di menù alimentari mirati, lo studio pilota ha registrato segnali molto incoraggianti sia per quanto riguarda l'accettazione del cibo che per il miglioramento delle dinamiche di socializzazione durante i momenti trascorsi in mensa.",
+      "keyPoints": [
+        "Sperimentazione di menù sani e inclusivi nelle scuole",
+        "Miglioramento nella risposta alimentare dei ragazzi con autismo",
+        "Ottimi riscontri sulla socializzazione e l'integrazione collettiva"
+      ],
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 72,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 08:30",
+      "url": "https://www.ansa.it/responsabilmente/notizie/accessibilita/2026/12/22/autismo-e-scuola-il-crea-sperimenta-menu-piu-sani-e-inclusivi_a0e896c5-589d-4bea-94a0-745525b038f7.html"
+    },
+    {
+      "id": "mostre-natale-arte-pescara-napoli",
+      "title": "Arte e cultura sotto l'albero: da Hayez a Banksy, le grandi mostre aperte per le festività",
+      "summary": "Installazioni e percorsi espositivi animano le città italiane, da Pescara a Napoli, offrendo un ricco calendario culturale.",
+      "details": "Il panorama artistico italiano si arricchisce di importanti esposizioni in occasione delle festività natalizie. A Pescara trovano spazio le opere del collettivo Claire Fontaine, mentre Napoli propone un suggestivo dialogo culturale tra le creazioni di Longobardi e Gemito, affiancandosi ai grandi maestri della storia dell'arte visibili nei musei di tutta la penisola.",
+      "keyPoints": [
+        "Ricco calendario di mostre ed eventi artistici in tutta Italia",
+        "Esposizioni contemporanee e classiche da Pescara a Napoli",
+        "Grande affluenza di pubblico nei poli museali durante il periodo festivo"
+      ],
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 68,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 08:00",
+      "url": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html"
+    },
+    {
+      "id": "mercato-auto-mirafiori-tavolo-gennaio",
+      "title": "Crisi automotive, il futuro di Mirafiori al centro del Tavolo ministeriale del 22 gennaio",
+      "summary": "Il presidente piemontese Cirio ribadisce la centralità dello stabilimento torinese nelle strategie italiane ed europee.",
+      "details": "Il futuro dello stabilimento di Mirafiori sarà il tema centrale del prossimo Tavolo Automotive convocato per il 22 gennaio. Il governatore del Piemonte Alberto Cirio ha sottolineato l'importanza strategica del sito produttivo per l'intera filiera italiana ed europea, rimarcando la necessità di un confronto serrato con il governo per garantire il rilancio industriale.",
+      "keyPoints": [
+        "Convocazione del Tavolo Automotive per il prossimo 22 gennaio",
+        "Mirafiori confermata come nodo cruciale per l'industria auto italiana",
+        "Richiesta di interventi governativi a supporto del rilancio produttivo"
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 80,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 07:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/cirio-il-futuro-di-mirafiori-sara-al-centro-del-tavolo-automotive-del-22-gennaio_87403dc8-6b60-487d-bab7-9d91ddc398c9.html"
+    },
+    {
+      "id": "asta-terna-accumuli-energia-cip",
+      "title": "Transizione energetica: Cip si aggiudica contratti Terna per 1,2 GW di potenza in accumulatori",
+      "summary": "L'assegnazione riguarda dieci nuovi progetti di accumulo a batterie destinati a potenziare la rete nel Nord Italia.",
+      "details": "Importante passo avanti per la stabilità e l'efficienza della rete elettrica nazionale. Nell'ambito dell'asta promossa da Terna per i sistemi di accumulo, la società Cip si è aggiudicata contratti per una potenza complessiva di 1,2 Gigawatt, destinati alla realizzazione di dieci impianti a batterie strategici per le regioni del Nord Italia.",
+      "keyPoints": [
+        "Assegnati contratti per 1,2 GW di potenza in accumuli energetici",
+        "Coinvolti dieci nuovi progetti a batterie nel Nord Italia",
+        "Intervento chiave per la gestione delle fonti rinnovabili nella rete"
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 77,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 07:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/asta-terna-per-accumuli-cip-si-aggiudica-contratti-per-12-gw-di-potenza_1df34799-de52-43f5-a2d7-2a32759f0860.html"
+    },
+    {
+      "id": "bepicolombo-ostacoli-missione-mercurio",
+      "title": "Missioni spaziali: la complessità di BepiColombo frena il distacco dello scudo termico",
+      "summary": "La sonda europea diretta a Mercurio incontra un nuovo intoppo tecnico, ma l'impatto scientifico resta sotto controllo.",
+      "details": "La complessa missione interplanetaria BepiColombo sta affrontando nuovi ostacoli lungo la sua rotta verso Mercurio. Il mancato distacco dello scudo termico ha evidenziato come l'elevata complessità tecnologica della sonda possa generare criticità, sebbene gli esperti stimino che le ripercussioni sul ritorno scientifico finale saranno limitate.",
+      "keyPoints": [
+        "Problemi tecnici per la sonda europea BepiColombo in viaggio verso Mercurio",
+        "Difficoltà nel rilascio dello scudo termico protettivo",
+        "Impatto sulle rilevazioni scientifiche stimato come marginale dagli esperti"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 75,
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "23 Dic • 07:00",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+    },
+    {
+      "id": "spacex-starlink-restrizioni-ucraina",
+      "title": "SpaceX chiarisce in Congresso le limitazioni imposte all'uso di Starlink in Ucraina",
+      "summary": "L'azienda aerospaziale conferma la piena condivisione delle restrizioni sulle comunicazioni dei droni con l'Air Force.",
+      "details": "Nel corso di un'audizione parlamentare legata ad alcune inchieste congressuali, i vertici di SpaceX hanno fornito dettagli precisi in merito alle restrizioni applicate alla rete satellitare Starlink in territorio ucraino. L'azienda ha precisato che tali limitazioni sull'utilizzo operativo dei terminali per i droni militari sono state concordate preventivamente con le autorità della difesa statunitense.",
+      "keyPoints": [
+        "Chiarimenti ufficiali di SpaceX al Congresso degli Stati Uniti",
+        "Confermate le limitazioni sull'uso operativo dei terminali in Ucraina",
+        "Accordo preventivo con la difesa americana per la gestione delle frequenze"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 85,
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "23 Dic • 06:30",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+      "id": "calciomercato-serie-a-notizie-trattative",
+      "title": "Trattative di calciomercato: il Milan punta Tiago Gabriel, l'André-Napoli entra nel vivo",
+      "summary": "Movimenti in vista per le big della Serie A: idee Zaniolo per la Juventus e Balde nel mirino della Roma.",
+      "details": "Il mercato di gennaio si avvicina e le società di Serie A pianificano i rinforzi per la seconda parte della stagione. Il Milan ha messo nel mirino Tiago Gabriel, mentre appare ormai vicina alla conclusione la trattativa che porterà André al Napoli. Sul fronte bianconero prende corpo l'idea Zaniolo, mentre la Roma segue con attenzione il giovane Balde del Barcellona.",
+      "keyPoints": [
+        "Trattativa avanzata per il passaggio di André al Napoli",
+        "Il Milan monitora con interesse il profilo di Tiago Gabriel",
+        "Verifiche di mercato per Juventus e Roma con idee e obiettivi internazionali"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 73,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 06:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/il-milan-su-tiago-gabriel-quasi-fatta-per-andre-al-napoli_169189a5-1ef1-44bc-a68a-8c29cd1e8fce.html"
+    },
+    {
+      "id": "consiglio-figc-galliani-rinvio-vicepresidenti",
+      "title": "Primo consiglio Figc presieduto da Galliani: deciso il rinvio delle nomine dei vicepresidenti",
+      "summary": "Il dirigente si definisce super partes e punta alla distensione; Marani si sfila, il ministro Abodi chiede riforme.",
+      "details": "Si è svolto il primo consiglio federale della Figc guidato da Adriano Galliani nella veste di presidente. L'assemblea ha deliberato il rinvio della nomina dei vicepresidenti per favorire un clima di totale condivisione. Galliani ha ribadito il proprio ruolo di garante super partes, mentre il ministro dello Sport Abodi ha ribadito l'urgenza di riforme strutturali per il movimento calcistico.",
+      "keyPoints": [
+        "Rinviata la scelta dei vicepresidenti per favorire la mediazione interna",
+        "Galliani ribadisce la linea della neutralità e del dialogo costruttivo",
+        "Intervento del ministro Abodi sulla necessità di riforme per il calcio"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 76,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 05:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/primo-consiglio-figc-di-galliani-e-rinvio-sui-vice_cf8833ca-c7fa-47d8-a2ff-ae101fce43ba.html"
     }
   ]
 }
