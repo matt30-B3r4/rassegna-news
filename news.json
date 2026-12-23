@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T00:27:42.843427+01:00",
-  "editionLabel": "Aggiornato 23/12/2026 • 00:27",
+  "updatedAt": "2026-12-23T04:33:46.439369+01:00",
+  "editionLabel": "Aggiornato 23/12/2026 • 04:33",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -272,342 +272,370 @@
   "articles": [
     {
       "id": "manovra-bilancio-camera-approvazione",
+      "title": "La Camera approva la manovra: 210 voti a favore, il testo passa al Senato",
+      "summary": "La Camera dei deputati ha approvato la nuova manovra di bilancio con 210 voti favorevoli e 139 contrari. Il provvedimento si sposta ora a Palazzo Madama per l'esame definitivo e la votazione finale.",
+      "details": "L'iter parlamentare della manovra economica compie un passo avanti decisivo con il via libera della Camera. Le opposizioni hanno espresso parere contrario portando a 139 i voti contrari, ma la maggioranza ha tenuto confermando la bontà dell'impianto finanziario. Il testo adesso passa all'esame del Senato, dove si attende una rapida discussione prima della fine dell'anno per evitare l'esercizio provvisorio e garantire la continuità dei fondi.",
+      "keyPoints": [
+        "Approvazione alla Camera con 210 sì e 139 no.",
+        "Il provvedimento legislativo passa ora all'esame del Senato.",
+        "Misure cruciali per la stabilità finanziaria di fine anno."
+      ],
       "category": "economia",
-      "title": "La Camera approva la manovra finanziaria con 210 sì, il testo passa al Senato",
-      "summary": "L'aula della Camera ha dato il via libera al testo della manovra di bilancio con 210 voti favorevoli e 139 contrari. Il provvedimento si sposta ora a Palazzo Madama per l'esame e l'approvazione definitiva.",
-      "details": "L'iter parlamentare della legge di bilancio registra un passaggio fondamentale con il voto favorevole della Camera dei Deputati. La maggioranza ha sostenuto il provvedimento, che adesso attende il passaggio al Senato per la conversione definitiva prima della fine dell'anno, confermando gli obiettivi programmatici dell'esecutivo.",
-      "keyPoints": [
-        "Approvazione alla Camera con 210 voti a favore",
-        "Registrati 139 voti contrari durante la votazione",
-        "Il testo passa ora all'esame del Senato"
-      ],
+      "isShocking": false,
+      "importance": 90,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "22 Dic • 19:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html",
-      "isShocking": false,
-      "importance": 85
-    },
-    {
-      "id": "spacex-historic-double-catch",
-      "category": "scienza-tech",
-      "title": "SpaceX compie un'impresa storica: primo doppio recupero per il razzo Starship",
-      "summary": "La cattura dello stadio superiore del volo 16 di Starship segna un primato mondiale assoluto. Per la prima volta entrambe le sezioni di un razzo orbitale sono state recuperate intatte.",
-      "details": "Un nuovo capitolo nella storia dell'esplorazione spaziale è stato scritto in Texas. SpaceX è riuscita nell'impresa senza precedenti di recuperare non solo il propulsore ma anche lo stadio superiore del colossale sistema Starship, confermando la totale riutilizzabilità dei vettori spaziali pesanti.",
-      "keyPoints": [
-        "Recuperato con successo lo stadio superiore del volo Starship 16",
-        "È la prima volta che entrambe le sezioni di un razzo orbitale tornano a terra intatte",
-        "Segna una svolta epocale per la riduzione dei costi nei voli spaziali"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 16:45",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "isShocking": true,
-      "importance": 98
-    },
-    {
-      "id": "lazio-supercoppa-inter-gattuso",
-      "category": "sport",
-      "subCategory": "calcio",
-      "title": "La Lazio di Gattuso trionfa a San Siro: battuta l'Inter 2-1 e Supercoppa conquistata",
-      "summary": "Una straordinaria doppietta di Isaksen regala ai biancocelesti il trofeo in casa dei nerazzurri. Nonostante il gol di Spence, la formazione guidata da Gennaro Gattuso si impone con una prova di forza memorabile.",
-      "details": "La finale di Supercoppa regala spettacolo e colpi di scena al Meazza. La Lazio scende in campo con personalità e sblocca il match grazie a un ispiratissimo Isaksen, autore di due reti decisive. L'Inter prova a riaprire la gara nella ripresa con Spence, ma il muro difensivo laziale regge fino al triplice fischio, scatenando la festa di Gattuso e della squadra.",
-      "keyPoints": [
-        "Doppietta decisiva di Isaksen per i biancocelesti",
-        "Inutile per l'Inter la rete siglata da Spence",
-        "Grande soddisfazione per mister Gattuso al termine del match"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "23 Dic • 00:10",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
-      "isShocking": false,
-      "importance": 88
+      "publishedAt": "22 Dic • 23:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html"
     },
     {
       "id": "ex-ilva-taranto-piano-investimenti",
-      "category": "economia",
-      "title": "Ex Ilva, via libera del Consiglio dei Ministri al nuovo piano di rilancio industriale",
-      "summary": "Il governo approva gli investimenti strategici destinati allo stabilimento di Taranto. L'intervento punta con decisione alla riconversione ecologica e alla diversificazione produttiva del territorio.",
-      "details": "Il Consiglio dei Ministri ha ratificato il nuovo piano industriale per l'area di Taranto legato al polo Ex Ilva. L'obiettivo primario è risanare il tessuto economico locale attraverso la transizione verso processi produttivi sostenibili, tutelando al contempo i livelli occupazionali e garantendo standard ambientali rigorosi.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 18:20",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html",
-      "isShocking": false,
-      "importance": 82
-    },
-    {
-      "id": "ucraina-nuovo-missile-balistico",
-      "category": "esteri",
-      "location": {
-        "name": "Kyiv, Ucraina",
-        "lat": 50.4501,
-        "lon": 30.5234
-      },
-      "title": "Kiev annuncia il primo test riuscito del nuovo missile balistico nazionale",
-      "summary": "Il presidente ucraino Volodymyr Zelensky conferma l'impiego operativo di un ordigno sviluppato interamente nel paese. L'arma avrebbe colpito con successo un obiettivo russo designato.",
-      "details": "Mentre si intensificano gli scontri e gli attacchi sulle infrastrutture critiche e sui ponti in vista delle festività, l'Ucraina rivendica un importante progresso militare autonomo. Lo sviluppo di un missile balistico domestico rappresenta una svolta strategica significativa per le capacità di difesa di Kiev nel conflitto in corso.",
+      "title": "Ex Ilva, il Cdm dà il via libera al piano di rilancio industriale per Taranto",
+      "summary": "Il Consiglio dei ministri ha approvato ufficialmente il piano di investimenti destinato a Taranto. L'obiettivo principale è la riconversione ecologica e la diversificazione produttiva della zona.",
+      "details": "Un nuovo capitolo per il polo siderurgico e per il territorio di Taranto grazie al disco verde del Consiglio dei ministri. Il piano punta con decisione alla riconversione ambientale degli impianti e alla diversificazione produttiva, offrendo nuove prospettive economiche e occupazionali alla provincia ionica. L'accordo rappresenta un tassello fondamentale nelle politiche industriali nazionali per il risanamento delle aree di crisi complessa.",
       "keyPoints": [
-        "Confermato il primo impiego operativo del missile balistico ucraino",
-        "Colpito con successo un obiettivo strategico russo",
-        "Cresce la tensione sul fronte con attacchi mirati alle vie di comunicazione"
+        "Approvato in Cdm il nuovo piano per Taranto.",
+        "Focus su riconversione ecologica e diversificazione.",
+        "Rilancio occupazionale per l'area ionica."
       ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 15:10",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
-      "isShocking": false,
-      "importance": 89
-    },
-    {
-      "id": "virtus-bologna-real-madrid-eurolega",
-      "category": "sport",
-      "subCategory": "generale",
-      "title": "Basket Eurolega, la Virtus Bologna incanta: superato il Real Madrid 113-105",
-      "summary": "Prestazione offensiva straordinaria dei bianconeri nella nuova Unipol Arena. Gli emiliani piegano i colossi blancos confermando l'imbattibilità casalinga europea.",
-      "details": "Una notte da ricordare per il basket italiano in Eurolega. La Virtus Bologna offre una prova balistica e caratteriale eccezionale, domando il Real Madrid al termine di una sfida ricca di punteggio e capovolgimenti. Il fattore campo si conferma determinante per la marcia trionfale della squadra bolognese.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 23:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/22/basket-super-virtus-in-eurolega-battuto-in-casa-anche-il-real-madrid_4440e01f-aff8-41e3-9dcf-3aae8902c62b.html",
-      "isShocking": false,
-      "importance": 78
-    },
-    {
-      "id": "decreto-net-zero-investimenti-green",
       "category": "economia",
-      "title": "Il Cdm approva il decreto Net-Zero per accelerare gli investimenti nell'industria green",
-      "summary": "Il governo introduce nuove disposizioni per garantire regole certe e tempi rapidi ai progetti ecologici. Il ministro Urso sottolinea l'importanza di recuperare autonomia strategica rispetto ai mercati esteri.",
-      "details": "L'esecutivo punta con decisione sulla transizione ecologica industriale attraverso l'approvazione del decreto Net-Zero. Il provvedimento mira a snellire le procedure burocratiche per le aziende che investono in tecnologie pulite, riducendo la dipendenza economica da attori globali come la Cina e rafforzando la filiera produttiva nazionale.",
+      "isShocking": false,
+      "importance": 85,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "22 Dic • 17:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cdm-approva-decreto-net-zero-per-gli-investimenti-dellindustria-green_6f4f0aa9-c615-4c55-8a5e-2ee4541adff2.html",
-      "isShocking": false,
-      "importance": 80
+      "publishedAt": "22 Dic • 21:15",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html"
     },
     {
-      "id": "cina-ue-critiche-export-chip-usa",
-      "category": "esteri",
-      "location": {
-        "name": "Pechino, Cina",
-        "lat": 39.9042,
-        "lon": 116.4074
-      },
-      "title": "Stretta Usa sui microchip IA, Pechino e l'Unione Europea bocciano la misura",
-      "summary": "Il Ministero del Commercio cinese minaccia contromisure commerciali dopo il varo delle nuove leggi restrittive americane. Cresce il malcontento internazionale per le barriere tecnologiche.",
-      "details": "La decisione di Washington di imporre ulteriori restrizioni all'esportazione di chip avanzati per l'intelligenza artificiale suscita reazioni polemiche a livello globale. Mentre Bruxelles esprime perplessità sulla frammentazione dei mercati, la Cina avverte che risponderà adeguatamente per tutelare i propri interessi industriali.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 14:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "isShocking": false,
-      "importance": 81
-    },
-    {
-      "id": "astrofilo-italiano-scopre-supernova",
-      "category": "scienza-tech",
-      "title": "Astrofilo italiano scopre una supernova lontana milioni di anni luce",
-      "summary": "L'analisi dei dati pubblici del telescopio Rubin ha permesso a un appassionato italiano di individuare un'esplosione stellare remota. Una scoperta che arricchisce la ricerca astronomica amatoriale e professionale.",
-      "details": "Il cielo svela nuovi segreti grazie alla collaborazione tra cittadini scienziati e grandi infrastrutture di ricerca. Esaminando i dataset open access messi a disposizione dal telescopio Vera C. Rubin, un astrofilo italiano ha identificato con successo i resti di una violenta esplosione stellare avvenuta in una galassia distante.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 11:30",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/un-astrofilo-italiano-scopre-unesplosione-stellare-distante-milioni-di-anni-luce_337d9689-6691-4752-b371-53eb3654dd5e.html",
-      "isShocking": false,
-      "importance": 72
-    },
-    {
-      "id": "maradona-responsabilita-medica-sentenza",
-      "category": "esteri",
-      "location": {
-        "name": "Buenos Aires, Argentina",
-        "lat": -34.6037,
-        "lon": -58.3816
-      },
-      "title": "Morte di Diego Maradona: sei membri dell'équipe medica riconosciuti colpevoli",
-      "summary": "La giustizia argentina emette un verdetto sul decesso della leggenda del calcio avvenuto durante la convalescenza post-operatoria. I sanitari sono ritenuti responsabili di negligenza.",
-      "details": "Si conclude una tappa giudiziaria fondamentale relativa alla scomparsa di Diego Armando Maradona. Un tribunale ha stabilito la colpevolezza di sei professionisti sanitari che facevano parte dello staff medico incaricato di assistere il campione nella sua abitazione dopo l'intervento chirurgico al cervello.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 13:20",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
-      "isShocking": false,
-      "importance": 83
-    },
-    {
-      "id": "riforma-artigianato-via-libera-cdm",
+      "id": "riforma-artigianato-legge-quadro",
+      "title": "Via libera definitivo alla riforma della legge quadro sull'artigianato",
+      "summary": "Il Consiglio dei ministri ha approvato la riforma della legge quadro per il settore artigiano. Il ministro Urso parla di un momento storico e di un provvedimento atteso da oltre quarant'anni.",
+      "details": "Dopo decenni di attesa, il mondo dell'artigianato italiano vede finalmente l'approvazione definitiva della riforma della legge quadro. Il ministro delle Imprese e del Made in Italy Adolfo Urso ha sottolineato la portata storica del provvedimento, atteso da oltre quaranta anni dagli operatori del settore. La nuova normativa mira a modernizzare le imprese artigiane, semplificando le procedure e valorizzando le eccellenze produttive italiane.",
+      "keyPoints": [
+        "Approvazione definitiva in Consiglio dei ministri.",
+        "Riforma attesa da oltre 40 anni nel settore.",
+        "Semplificazione e modernizzazione per le imprese."
+      ],
       "category": "economia",
-      "title": "Legge quadro sull'artigianato, via libera definitivo del Cdm: attesa da oltre 40 anni",
-      "summary": "Il governo approva la riforma strutturale del settore artigiano. Il ministro Adolfo Urso definisce il provvedimento un traguardo storico per il tessuto produttivo italiano.",
-      "details": "Dopo decenni di attesa da parte delle categorie produttive, il Consiglio dei Ministri ha licenziato in via definitiva la riforma della legge quadro sull'artigianato. Il provvedimento modernizza le norme di accesso e gestione delle imprese artigiane, adeguandole alle sfide della digitalizzazione e dei mercati contemporanei.",
+      "isShocking": false,
+      "importance": 75,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "22 Dic • 16:15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_3353fec8-3938-4c70-89b0-68d106f6301e.html",
-      "isShocking": false,
-      "importance": 76
+      "publishedAt": "22 Dic • 20:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_3353fec8-3938-4c70-89b0-68d106f6301e.html"
     },
     {
-      "id": "nba-franchigia-las-vegas-2029",
-      "category": "sport",
-      "subCategory": "generale",
-      "title": "Basket NBA, ufficiale: Las Vegas avrà una nuova squadra a partire dal 2029",
-      "summary": "Voto unanime dei proprietari delle franchigie per l'espansione nella capitale del gioco d'azzardo. I coniugi Nancy e Bill Laurie guideranno la nuova proprietà con un investimento miliardario.",
-      "details": "La pallacanestro professionistica americana continua la sua espansione strategica. Il Board of Governors della NBA ha ratificato all'unanimità l'ingresso di una nuova franchigia con sede a Las Vegas a partire dal 2029, confermando la centralità della città nel panorama dello sport entertainment mondiale.",
+      "id": "decreto-net-zero-transizione-green",
+      "title": "Il Cdm approva il decreto Net-zero per gli investimenti nell'industria green",
+      "summary": "Adottato dal governo il nuovo decreto Net-zero per sostenere la transizione ecologica e l'industria verde. Urso evidenzia l'importanza di regole certe per recuperare autonomia strategica.",
+      "details": "Per rafforzare la competitività industriale e ridurre la dipendenza dai mercati esteri, in particolare dalla Cina, il Consiglio dei ministri ha approvato il decreto Net-zero. Il provvedimento introduce regole chiare e tempistiche certe per gli investimenti nelle tecnologie pulite e nella produzione sostenibile. Secondo l'esecutivo, si tratta di un passo essenziale per garantire l'autonomia strategica nazionale ed europea nel settore della transizione ecologica.",
+      "keyPoints": [
+        "Nuovo decreto Net-zero approvato dal Cdm.",
+        "Regole certe e tempi rapidi per gli investimenti green.",
+        "Riduzione della dipendenza strategica asiatica."
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 80,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "23 Dic • 08:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/23/nba-e-ufficiale-las-vegas-avra-una-nuova-franchigia-dal-2029_66b1812a-e898-49d8-bf14-28c342f9b3cb.html",
-      "isShocking": false,
-      "importance": 75
-    },
-    {
-      "id": "esplosione-serbia-bilancio-vittime",
-      "category": "esteri",
-      "location": {
-        "name": "Belgrado, Serbia",
-        "lat": 44.7866,
-        "lon": 20.4489
-      },
-      "title": "Tragedia in Serbia, sale a 20 morti il bilancio dell'esplosione: Mosca nega responsabilità",
-      "summary": "Le autorità locali non escludono la pista del sabotaggio dietro la catastrofe. Il Cremlino definisce prive di fondamento le accuse di un coinvolgimento russo.",
-      "details": "Il bilancio drammatico dell'esplosione avvenuta in Serbia continua ad aggravarsi, raggiungendo quota venti vittime. Mentre proseguono le complesse indagini tecniche per accertare le cause del disastro, si registrano polemiche diplomatiche e smentite ufficiali da parte di Mosca in merito a presunte interferenze esterne.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 12:50",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
-      "isShocking": true,
-      "importance": 87
-    },
-    {
-      "id": "risparmio-famiglie-italiane-patrimonio",
-      "category": "cronaca",
-      "title": "Risparmio degli italiani, radiografia dei patrimoni familiari tra nuove forme di investimento",
-      "summary": "Analisi approfondita sulla consistenza della ricchezza accumulata dalle famiglie nel paese. Mutano le preferenze verso strumenti finanziari orientati alla stabilità e alla protezione del capitale.",
-      "details": "Il dossier economico dedicato al risparmio evidenzia la resilienza del patrimonio privato delle famiglie italiane. Nonostante le pressioni inflazionistiche degli ultimi anni, la propensione al risparmio resta solida, sebbene si registri una progressiva diversificazione verso prodotti d'investimento più flessibili e orientati al medio-lungo termine.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 10:00",
-      "url": "https://www.ansa.it/native/ansacom/2026/12/22/risparmio-degli-italiani-quanto-patrimonio-hanno-le-famiglie-e-come-cambiano-gli_bd0cc70a-9ed3-4b51-8a2a-b99195868dd5.html",
-      "isShocking": false,
-      "importance": 74
-    },
-    {
-      "id": "stili-vita-salubri-ore-sonno-salute",
-      "category": "cronaca",
-      "title": "Salute e benessere, dagli esperti l'appello: servono fino a 22 ore giornaliere di abitudini sane",
-      "summary": "Uno studio medico evidenzia l'importanza cruciale di combinare attività fisica regolare e sonno ristoratore per prevenire patologie croniche.",
-      "details": "Mantenere uno stile di vita equilibrato richiede un impegno costante nella gestione del tempo quotidiano. Secondo le ultime indicazioni della comunità scientifica, dedicare adeguate fasce orarie al movimento fisico, al riposo e alla rigenerazione mentale riduce drasticamente l'insorgenza di svariate malattie, migliorando la qualità della vita.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 09:15",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html",
-      "isShocking": false,
-      "importance": 70
+      "publishedAt": "22 Dic • 19:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cdm-approva-decreto-net-zero-per-gli-investimenti-dellindustria-green_6f4f0aa9-c615-4c55-8a5e-2ee4541adff2.html"
     },
     {
       "id": "ifis-cessione-npl-hoist-finance",
+      "title": "Banca Ifis cede a Hoist Finance il 75% dei crediti deteriorati per un miliardo",
+      "summary": "Importante operazione finanziaria per Banca Ifis, che ha siglato l'accordo per la cessione del 75% dei propri Npl. L'operazione ha un valore complessivo di un miliardo di euro.",
+      "details": "Banca Ifis ha definito un accordo di grande rilevanza strategica nel mercato dei crediti deteriorati, cedendo una quota pari al 75% dei propri Npl a Hoist Finance. La transazione, dal controvalore complessivo di un miliardo di euro, prevede inoltre l'affidamento in esclusiva della piattaforma di gestione a Hipoges. L'accordo permette all'istituto di pulire ulteriormente il bilancio e ottimizzare la gestione patrimoniale.",
       "category": "economia",
-      "title": "Banca Ifis cede il 75% dei crediti deteriorati a Hoist Finance in un'operazione da un miliardo",
-      "summary": "Accordo strategico di rilievo nel settore bancario italiano per la gestione dei crediti Npl. A Hipoges andrà l'esclusiva per la piattaforma operativa.",
-      "details": "Importante operazione di pulizia e riassetto di bilancio per Banca Ifis, che ha perfezionato la cessione del 75% del proprio portafoglio di crediti deteriorati a Hoist Finance per un controvalore complessivo pari a un miliardo di euro. L'accordo prevede inoltre l'affidamento in esclusiva della gestione operativa della piattaforma.",
+      "isShocking": false,
+      "importance": 70,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "22 Dic • 15:40",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ifis-cedera-a-hoist-finance-il-75-dei-suoi-npl-per-1-miliardo_1c32f5f6-c33c-49e8-9145-1093a4e7a8a5.html",
+      "publishedAt": "22 Dic • 18:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ifis-cedera-a-hoist-finance-il-75-dei-suoi-npl-per-1-miliardo_1c32f5f6-c33c-49e8-9145-1093a4e7a8a5.html"
+    },
+    {
+      "id": "cipess-fondi-interventi-strategici",
+      "title": "Cipess stanzia 105 milioni di euro per trenta interventi strategici nazionali",
+      "summary": "Il comitato interministeriale ha assegnato risorse per oltre cento milioni destinate a infrastrutture e sicurezza. I fondi copriranno trenta interventi chiave su tutto il territorio italiano.",
+      "details": "Nuovi investimenti per lo sviluppo infrastrutturale e la messa in sicurezza del territorio arrivano dal Cipess, che ha approvato lo stanziamento di 105 milioni di euro. Le risorse saranno impiegate per finanziare trenta interventi strategici dislocati in diverse regioni italiane, concentrandosi su servizi essenziali, risanamento ambientale e ammodernamento delle infrastrutture viarie e locali.",
+      "category": "economia",
       "isShocking": false,
-      "importance": 77
+      "importance": 65,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "22 Dic • 17:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cipess-morelli-105-milioni-per-30-interventi-strategici-su-territorio-nazionale_efe61ba3-6c67-4ed4-8caf-d3a49b12cf8e.html"
+    },
+    {
+      "id": "sogesid-elettrificazione-porti-adriatici",
+      "title": "Sogesid avvia l'elettrificazione delle banchine nei porti di Marche e Abruzzo",
+      "summary": "Prende il via il progetto di cold ironing per i porti di Ancona, Pesaro, Pescara, San Benedetto del Tronto e Ortona. L'intervento ridurrà drasticamente le emissioni navali in banchina.",
+      "details": "La società in house Sogesid ha dato il via a un importante programma di sostenibilità ambientale per i porti della costa adriatica centrale. L'intervento prevede l'elettrificazione delle banchine nei scali di Ancona, Pesaro, Pescara, San Benedetto del Tronto e Ortona, consentendo alle navi ormeggiate di spegnere i motori ausiliari a combustibile. Una misura fondamentale per abbattere l'inquinamento acustico e atmosferico nei centri urbani costieri.",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 60,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "22 Dic • 16:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/sogesid-elettrifica-banchine-dei-porti-di-marche-e-abruzzo_c79b713a-1583-4fd7-b9ed-18796ec3b1e2.html"
+    },
+    {
+      "id": "spacex-historic-double-catch-starship",
+      "title": "SpaceX compie un'impresa storica: doppio recupero riuscito per il razzo Starship",
+      "summary": "La missione Starship Flight 16 segna un traguardo epocale per l'aerospazio con il recupero di entrambi gli stadi. È la prima volta che un razzo orbitale viene interamente recuperato.",
+      "details": "L'azienda aerospaziale SpaceX ha scritto una nuova pagina nella storia dei voli spaziali commerciali completando con successo il primo doppio recupero di un razzo orbitale. Durante il test del volo Starship Flight 16, sia il booster che lo stadio superiore sono stati catturati e recuperati intatti. Questa tecnologia apre definitivamente la strada alla piena riutilizzabilità dei vettori pesanti, riducendo drasticamente i costi dei futuri viaggi verso la Luna e Marte.",
+      "keyPoints": [
+        "Catturati con successo entrambi gli stadi di Starship.",
+        "Traguardo storico per la riutilizzabilità dei vettori orbitali.",
+        "Riduzione drastica dei costi per le future missioni spaziali."
+      ],
+      "category": "esteri",
+      "isShocking": true,
+      "importance": 98,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 02:00",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Boca Chica, Stati Uniti",
+        "lat": 26.0,
+        "lon": -97.15
+      }
+    },
+    {
+      "id": "ukraine-new-ballistic-missile",
+      "title": "L'Ucraina annuncia il primo test riuscito del suo nuovo missile balistico nazionale",
+      "summary": "Il presidente ucraino Zelensky ha confermato l'impiego operativo di un missile balistico sviluppato interamente nel Paese. L'arma avrebbe colpito con successo un obiettivo russo.",
+      "details": "In un momento di altissima tensione militare, Kiev ha annunciato di aver utilizzato per la prima volta un missile balistico di produzione interamente nazionale contro un obiettivo russo. Il presidente Volodymyr Zelensky ha lodato i tecnici e le forze armate per questo traguardo tecnologico e strategico. L'annuncio coincide con un'intensificazione dei bombardamenti sui ponti e sulle infrastrutture critiche da parte di entrambi gli schieramenti in vista delle festività.",
+      "category": "esteri",
+      "isShocking": true,
+      "importance": 92,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 01:30",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Kiev, Ucraina",
+        "lat": 50.45,
+        "lon": 30.52
+      }
+    },
+    {
+      "id": "serbia-blast-death-toll-rises",
+      "title": "Tragedia in Serbia: sale a venti morti il bilancio dell'esplosione, Mosca respinge le accuse",
+      "summary": "Le autorità serbe confermano l'aggravarsi del bilancio delle vittime dopo la violenta esplosione. Il Cremlino smentisce categoricamente ogni coinvolgimento definendo infondate le accuse.",
+      "details": "Il bilancio della drammatica esplosione avvenuta in Serbia è salito a venti vittime, mentre i soccorritori continuano le operazioni di ricerca tra le macerie. Sebbene le autorità locali non abbiano escluso alcuna pista, inclusa quella del sabotaggio, il governo russo ha definito prive di fondamento le voci e le accuse di un coinvolgimento di Mosca nella vicenda. La situazione diplomatica e di sicurezza nell'area resta estremamente tesa.",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 85,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "23 Dic • 01:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Belgrado, Serbia",
+        "lat": 44.78,
+        "lon": 20.44
+      }
+    },
+    {
+      "id": "israel-pm-eisenkot-meets-trump",
+      "title": "Il nuovo premier israeliano Eisenkot incontra Trump in Florida: al centro i rapporti con l'Iran",
+      "summary": "Il capo del governo di Israele vola negli Stati Uniti per il suo primo faccia a faccia con Donald Trump. Sul tavolo della discussione la strategia comune e la questione iraniana.",
+      "details": "Primo viaggio ufficiale negli Stati Uniti per il nuovo primo ministro israeliano Eisenkot, recatosi in Florida per incontrare Donald Trump. Il vertice diplomatico è destinato a tracciare la linea guida delle relazioni bilaterali e della sicurezza regionale per i prossimi anni. Tra i temi prioritari figurano il contenimento delle ambizioni nucleari dell'Iran e la stabilità in Medio Oriente.",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 80,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "22 Dic • 23:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Palm Beach, Stati Uniti",
+        "lat": 26.7,
+        "lon": -80.03
+      }
+    },
+    {
+      "id": "china-eu-criticise-us-ai-chips",
+      "title": "Export di chip IA, Cina ed Unione Europea criticano le nuove restrizioni imposte dagli Stati Uniti",
+      "summary": "Pechino minaccia contromisure commerciali dopo il varo delle nuove leggi americane sui semiconduttori avanzati. Anche Bruxelles esprime forti perplessità sulle misure unilaterali.",
+      "details": "La stretta decisa dagli Stati Uniti sull'esportazione di chip avanzati per l'intelligenza artificiale scatena la reazione dura della Cina e le perplessità dell'Unione Europea. Il Ministero del Commercio di Pechino ha avvertito che Washington subirà adeguate contromisure se le leggi restrittive troveranno piena applicazione. L'alleanza tecnologica globale rischia così di frammentarsi ulteriormente a causa della competizione sui semiconduttori.",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 78,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "22 Dic • 22:15",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Pechino, Cina",
+        "lat": 39.9,
+        "lon": 116.4
+      }
+    },
+    {
+      "id": "maradona-medical-team-guilty",
+      "title": "Morte di Diego Armando Maradona, colpevoli sei membri dell'equipe medica",
+      "summary": "Un tribunale ha stabilito la responsabilità penale di sei operatori sanitari nel decesso del fuoriclasse argentino. Maradona morì durante la convalescenza domiciliare post-operatoria.",
+      "details": "Si chiude un capitolo giudiziario doloroso e complesso legato alla scomparsa di Diego Armando Maradona. Sei membri dell'equipe medica che lo seguiva sono stati ritenuti colpevoli di negligenza e di aver contribuito con le loro omissioni alla morte del campione. Il leggendario calciatore argentino era deceduto mentre si trovava in convalescenza nella propria abitazione in seguito a un delicato intervento chirurgico alla testa.",
+      "category": "esteri",
+      "isShocking": false,
+      "importance": 75,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "22 Dic • 21:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "location": {
+        "name": "Buenos Aires, Argentina",
+        "lat": -34.6,
+        "lon": -58.38
+      }
     },
     {
       "id": "nasa-emergency-spacewalks-iss",
+      "title": "Problemi termici sulla Stazione Spaziale: la NASA programma passeggiate d'emergenza",
+      "summary": "Un'anomalia nel sistema di raffreddamento della ISS costringe i tecnici a interventi straordinari nello spazio. La NASA assicura procedure rapide per la sicurezza dell'equipaggio.",
+      "details": "La gestione della Stazione Spaziale Internazionale richiede un intervento straordinario a causa di un guasto tecnico registrato nel sistema di raffreddamento. La NASA ha dovuto riprogrammare con urgenza una serie di passeggiate spaziali extraveicolari per consentire agli astronauti di riparare il componente difettoso. L'agenzia spaziale americana vanta una lunga tradizione di interventi rapidi per risolvere criticità termiche in orbita.",
       "category": "scienza-tech",
-      "title": "Problemi termici sulla Stazione Spaziale Internazionale: la NASA pianifica attività extraveicolari",
-      "summary": "Un'anomalia al sistema di raffreddamento della base orbitante richiede interventi urgenti da parte degli astronauti nello spazio profondo.",
-      "details": "La gestione della Stazione Spaziale Internazionale richiede un monitoraggio costante e tempestivo. La scoperta di un guasto tecnico di natura termica nel sistema di condizionamento ha spinto i tecnici della NASA a programmare passeggiate spaziali d'emergenza per ripristinare la piena sicurezza degli impianti.",
+      "isShocking": false,
+      "importance": 74,
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "22 Dic • 14:15",
+      "publishedAt": "22 Dic • 21:45",
       "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "isShocking": false,
-      "importance": 79
-    },
-    {
-      "id": "emissioni-industria-moda-record",
-      "category": "cronaca",
-      "title": "Impatto ambientale, le emissioni globali dell'industria della moda superano il miliardo di tonnellate",
-      "summary": "A pesare sul bilancio ecologico sono l'esplosione dei volumi produttivi legati all'ultra fast fashion e l'uso massiccio di fibre sintetiche come il poliestere.",
-      "details": "Il settore tessile globale continua a fare i conti con la propria impronta ecologica. Rapporti recenti confermano che il totale delle emissioni inquinanti generate dalla moda ha superato la soglia critica del miliardo di tonnellate di CO2, trainato dai ritmi forsennati della produzione a basso costo e dall'abuso di materiali plastici.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "22 Dic • 08:30",
-      "url": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/le-emissioni-dellindustria-della-moda-hanno-superato-1-miliardo-di-tonnellate_f731d107-a073-47cf-9938-81bc7a3bc13c.html",
-      "isShocking": false,
-      "importance": 71
-    },
-    {
-      "id": "israele-nuovo-pm-eisenkot-incontra-trump",
-      "category": "esteri",
       "location": {
-        "name": "Washington D.C., Stati Uniti",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "title": "Il neo premier israeliano Eisenkot in viaggio in Florida per il primo colloquio con Donald Trump",
-      "summary": "Al centro dell'agenda dei colloqui bilaterali figurano le strategie regionali e il dossier nucleare iraniano per definire i rapporti futuri tra i due alleati.",
-      "details": "Primo viaggio istituzionale oltreoceano per il nuovo capo del governo israeliano Eisenkot. La missione negli Stati Uniti e l'incontro programmato con Donald Trump rappresentano un passaggio cruciale per stabilire le coordinate geopolitiche condivise in Medio Oriente, con particolare attenzione alla sicurezza e alle mosse di Teheran.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "22 Dic • 11:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-      "isShocking": false,
-      "importance": 84
+        "name": "Washington, Stati Uniti",
+        "lat": 38.89,
+        "lon": -77.03
+      }
     },
     {
       "id": "linux-kernel-flaw-root-access",
+      "title": "Vulnerabilità critica nel kernel Linux: un bug di otto anni fa concede accesso root",
+      "summary": "Scoperta una grave falla di sicurezza nei sistemi Linux risalente addirittura al dicembre 2018. Il difetto permette agli hacker malintenzionati di ottenere privilegi completi.",
+      "details": "Gli amministratori di sistema di tutto il mondo sono chiamati a correre ai ripari dopo la scoperta di una pericolosa vulnerabilità di scalabilità dei privilegi nel kernel Linux. Nota come 'Dirty Wrap', la falla informatica affonda le sue radici nel codice scritto nel dicembre del 2018 e rimasto nascosto fino a oggi. Sfruttando questo errore, i malintenzionati possono aggirare le difese ed eseguire codice con i massimi privilegi di root.",
       "category": "scienza-tech",
-      "title": "Vulnerabilità critica nel kernel Linux scoperta dopo otto anni: rischio accesso root",
-      "summary": "Una falla di sicurezza risalente al 2018 espone i sistemi informatici a potenziali scalate di privilegi da parte di malintenzionati.",
-      "details": "La sicurezza dei sistemi basati su kernel Linux finisce sotto i riflettori a causa della scoperta di una vulnerabilità di vecchia data nei meccanismi di gestione della memoria. La falla consente ad attaccanti informatici di ottenere privilegi di root se sfruttata correttamente, rendendo urgenti gli aggiornamenti di sicurezza.",
+      "isShocking": false,
+      "importance": 82,
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "22 Dic • 10:45",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "isShocking": false,
-      "importance": 80
+      "publishedAt": "22 Dic • 19:00",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
     },
     {
-      "id": "palazzina-caccia-stupinigi-tour-virtuale",
-      "category": "cronaca",
-      "title": "Patrimonio culturale, la Palazzina di Caccia di Stupinigi sbarca online con un percorso virtuale",
-      "summary": "Gli utenti possono esplorare le sale della residenza sabauda e analizzare da remoto decine di reperti e oggetti storici di pregio.",
-      "details": "La digitalizzazione del patrimonio artistico italiano compie un nuovo passo in avanti. La celebre Palazzina di Caccia di Stupinigi, capolavoro barocco piemontese, apre le porte al pubblico digitale attraverso una piattaforma interattiva che permette di visitare gli appartamenti storici e studiare in dettaglio oltre settanta oggetti d'arte.",
+      "id": "shinyhunters-hackers-indictment-unsealed",
+      "title": "Cybercrime, la giustizia americana incrimina i presunti hacker del gruppo ShinyHunters",
+      "summary": "Gli Stati Uniti svelano i nomi di due hacker ritenuti i capi del famigerato collettivo di cybercriminali. Rischiano decine di anni di reclusione se riconosciuti colpevoli.",
+      "details": "Il dipartimento di Giustizia degli Stati Uniti ha rimosso il segreto istruttorio sull'incriminazione di due presunti esponenti chiave del gruppo di hacker ShinyHunters. Responsabili di massicce violazioni di dati ai danni di grandi aziende globali, i due indagati rischiano pene detentive severissime che potrebbero superare i trent'anni di carcere. L'operazione conferma la determinazione delle autorità internazionali nel colpire i sindacati del ransomware.",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 70,
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "22 Dic • 18:15",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
+    },
+    {
+      "id": "astrofilo-italiano-scopre-supernova",
+      "title": "Astrofilo italiano scopre una spettacolare esplosione stellare a milioni di anni luce",
+      "summary": "Analizzando i dati pubblici del telescopio Rubin, un appassionato italiano ha identificato una supernova. Una scoperta che arricchisce la ricerca astronomica amatoriale e professionale.",
+      "details": "Il cielo non smette di riservare sorprese grazie al contributo fondamentale degli astrofili. Un appassionato italiano ha scoperto una lontanissima esplosione stellare, identificandola come una supernova, esaminando meticolosamente i dati pubblici rilasciati dal telescopio Vera C. Rubin. Questa scoperta dimostra ancora una volta l'importanza della condivisione aperta dei dati scientifici nella moderna astronomia digitale.",
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 68,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "22 Dic • 09:00",
-      "url": "https://www.ansa.it/canale_viaggi/regione/piemonte/2026/12/21/la-palazzina-di-caccia-di-stupinigi-anche-online-arriva-il-percorso-virtuale_bc304fa9-5308-4736-97c5-aac37c5c3de8.html",
-      "isShocking": false,
-      "importance": 65
+      "publishedAt": "22 Dic • 17:00",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/un-astrofilo-italiano-scopre-unesplosione-stellare-distante-milioni-di-anni-luce_337d9689-6691-4752-b371-53eb3654dd5e.html"
     },
     {
-      "id": "congresso-usa-stangata-export-controlli-cina",
-      "category": "esteri",
-      "location": {
-        "name": "Washington D.C., Stati Uniti",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "title": "Stati Uniti, il Congresso vara il pacchetto di restrizioni commerciali più severo di sempre contro la Cina",
-      "summary": "Nuovi ostacoli politici alla tregua economica tra Washington e Pechino. I legislatori americani blindano il regime dei controlli sulle esportazioni ad alta tecnologia.",
-      "details": "Il Congresso americano ha approvato una normativa giudicata tra le più rigide e restrittive della storia recente in materia di controlli commerciali con l'estero. La mossa rischia di compromettere la tenuta della tregua sui dazi stipulata con la Cina, la quale ha immediatamente bollato l'iniziativa come un atto di aperta coercizione economica.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "22 Dic • 16:30",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "id": "sam-altman-luxury-bunker-compound",
+      "title": "Sam Altman si blinda in un compound di lusso: lavori di ammodernamento per 30 milioni",
+      "summary": "Il numero uno di OpenAI avrebbe investito una cifra record per fortificare la propria residenza privata. Crescono le speculazioni sui piani di preparazione a scenari catastrofici.",
+      "details": "Il CEO di OpenAI Sam Altman fa parlare di sé non solo per i progressi dell'intelligenza artificiale ma per un imponente investimento immobiliare a fini difensivi. Secondo le ricostruzioni, il manager avrebbe speso circa trenta milioni di dollari per ristrutturare e blindare la sua proprietà di lusso, dotandola di sistemi avanzati di sicurezza. Una scelta che alimenta il dibattito sulla tendenza dei miliardari della Silicon Valley a prepararsi a eventuali crisi globali.",
+      "category": "scienza-tech",
       "isShocking": false,
-      "importance": 86
+      "importance": 72,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "21 Dic • 18:30",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/sam-altman-si-prepara-alla-fine-do-mondo-in-un-compound-di-lusso_8d4698f0-53dd-42b4-a36a-c0fe87c81e03.html"
+    },
+    {
+      "id": "lazio-gattuso-trionfo-supercoppa",
+      "title": "La Lazio di Gattuso espugna San Siro e conquista la Supercoppa battendo l'Inter 2-1",
+      "summary": "Decisiva la doppietta di Isaksen per i biancocelesti nella finale giocata in casa dei nerazzurri. Grande festa per la squadra di Gattuso, mentre Chivu invita i suoi a voltare pagina.",
+      "details": "Una prestazione di straordinaria solidità e carattere regala alla Lazio il trofeo della Supercoppa italiana al termine di una finale vibrante disputata a San Siro contro l'Inter. Mattatore della serata è stato Isaksen, autore della splendida doppietta che ha ribaltato le aspettative e fissato il punteggio sul 2-1 finale. Mister Gennaro Gattuso festeggia un successo prestigioso che ripaga il lavoro svolto, mentre l'allenatore nerazzurro Cristian Chivu riconosce i meriti degli avversari invitando la squadra a concentrarsi sul campionato.",
+      "keyPoints": [
+        "La Lazio batte l'Inter 2-1 a San Siro.",
+        "Doppietta decisiva firmata da Isaksen.",
+        "Primo grande trofeo per la gestione tecnica di Gattuso."
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 88,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 02:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html"
+    },
+    {
+      "id": "virtus-bologna-real-madrid-eurolega",
+      "title": "Spettacolo in Eurolega: la Virtus Bologna supera il Real Madrid 113-105",
+      "summary": "Partita pirotecnica e memorabile alla nuova Unipol Hall per le V Nere. I bolognesi confermano l'imbattibilità casalinga domando i giganti madrileni.",
+      "details": "La Virtus Bologna regala una serata di grande basket ai propri tifosi imponendosi sul Real Madrid con il punteggio di 113-105 in una sfida di Eurolega ricca di emozioni e punti. La formazione emiliana ha mostrato un potenziale offensivo stratosferico, confermandosi un vero e proprio fortino imbattuto nella nuova Unipol Hall. Una vittoria di enorme prestigio che rilancia le ambizioni europee del club italiano.",
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 84,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "22 Dic • 22:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/22/basket-super-virtus-in-eurolega-battuto-in-casa-anche-il-real-madrid_4440e01f-aff8-41e3-9dcf-3aae8902c62b.html"
+    },
+    {
+      "id": "nba-ufficiale-franchigia-las-vegas",
+      "title": "NBA, c'è l'ok definitivo: Las Vegas avrà una nuova franchigia a partire dal 2029",
+      "summary": "Voto unanime dei proprietari delle squadre per l'espansione della lega di basket americana. I coniugi Laurie investiranno una cifra record per portare la squadra nel Nevada.",
+      "details": "Il consiglio dei proprietari della NBA ha ratificato all'unanimità l'ingresso di una nuova franchigia nella lega professionistica americana, con sede a Las Vegas a partire dalla stagione 2029. Il progetto milionario sarà sostenuto dai coniugi Nancy e Bill Laurie, pronti a versare tredici miliardi di dollari complessivi per l'operazione. La città del Nevada continua così la sua trasformazione in capitale mondiale dello sport professionistico.",
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 81,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "23 Dic • 03:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/23/nba-e-ufficiale-las-vegas-avra-una-nuova-franchigia-dal-2029_66b1812a-e898-49d8-bf14-28c342f9b3cb.html"
+    },
+    {
+      "id": "famiglie-italiane-risparmio-patrimonio",
+      "title": "Risparmio degli italiani, ecco a quanto ammonta il patrimonio e come cambiano gli investimenti",
+      "summary": "Un'analisi approfondita sulla ricchezza accumulata dalle famiglie italiane e sulle nuove strategie finanziarie. Cresce l'attenzione verso forme di impiego del capitale più dinamiche.",
+      "details": "Il patrimonio complessivo delle famiglie italiane continua a rappresentare una solida ancora per l'economia nazionale, pur registrando profonde evoluzioni nelle scelte di investimento. Secondo i dati emersi dal primo piano economico, i risparmiatori tendono a diversificare maggiormente i propri capitali, allontanandosi dai canali tradizionali per cercare strumenti più adatti a proteggere il potere d'acquisto dall'inflazione. L'educazione finanziaria si conferma una priorità strategica per il futuro del Paese.",
+      "category": "economia",
+      "isShocking": false,
+      "importance": 65,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "22 Dic • 14:00",
+      "url": "https://www.ansa.it/native/ansacom/2026/12/22/risparmio-degli-italiani-quanto-patrimonio-hanno-le-famiglie-e-come-cambiano-gli_bd0cc70a-9ed3-4b51-8a2a-b99195868dd5.html"
+    },
+    {
+      "id": "salute-benessere-attivita-fisica-sonno",
+      "title": "Salute e benessere, gli esperti spiegano l'importanza di bilanciare sonno e movimento quotidiano",
+      "summary": "Uno studio recente evidenzia che servono tra le 10 e le 22 ore giornaliere dedicate a stili di vita sani. Fondamentale trovare il giusto equilibrio per prevenire patologie.",
+      "details": "Mantenere uno stile di vita salubre richiede attenzione costante e la corretta gestione del tempo quotidiano tra attività fisica e riposo notturno. Secondo le indicazioni degli esperti del settore sanitario, combinare ore di sonno rigenerante e movimento fisico riduce in modo significativo l'insorgenza di numerose malattie croniche. La sfida principale per i cittadini resta quella di conciliare i ritmi lavorativi con i bisogni biologici dell'organismo.",
+      "category": "cronaca",
+      "isShocking": false,
+      "importance": 60,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "22 Dic • 12:00",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html"
     }
   ]
 }
