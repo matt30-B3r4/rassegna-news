@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T23:34:14.270036+01:00",
-  "editionLabel": "Aggiornato 24/12/2026 • 23:34",
+  "updatedAt": "2026-12-25T03:55:24.608443+01:00",
+  "editionLabel": "Aggiornato 25/12/2026 • 03:55",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -273,452 +273,431 @@
     {
       "id": "natale-superluna-spettacolare",
       "title": "Natale con la Superluna più spettacolare dal 2018",
-      "summary": "Alle ore 02:28 del 24 dicembre la Luna piena ha raggiunto la distanza minima dalla Terra, regalando uno spettacolo celeste straordinario per la vigilia.",
-      "details": "Gli appassionati di astronomia e i cittadini hanno potuto ammirare una Superluna particolarmente luminosa e vicina in questa vigilia di Natale. Il fenomeno, che non offriva una visibilità così intensa dal 2018, ha caratterizzato la notte di festa con giochi di luce unici nei cieli italiani.",
+      "summary": "Alle ore 02:28 del 24 dicembre la Luna piena si è mostrata alla distanza minima, regalando uno spettacolo celeste straordinario per le festività natalizie.",
+      "details": "Gli appassionati di astronomia hanno potuto ammirare una Superluna di eccezionale luminosità e dimensioni apparenti. Il fenomeno, che non toccava questi livelli di visibilità dal 2018, ha caratterizzato la notte della vigilia con cieli limpidi in molte regioni italiane, offrendo uno scenario unico.",
       "keyPoints": [
-        "Picco massimo registrato alle ore 02:28 del 24 dicembre.",
-        "Distanza minima dalla Terra che ha accentuato la luminosità.",
-        "Il migliore spettacolo lunare natalizio degli ultimi otto anni."
+        "Picco massimo registrato alle 02:28 del 24 dicembre",
+        "Distanza minima dalla Terra per la Luna piena",
+        "Il fenomeno più spettacolare di questa magnitudo dal 2018"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 08:30",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "24 Dic • 10:00",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
       "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 70,
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html"
-    },
-    {
-      "id": "sinner-auguri-natale-2027",
-      "title": "Tennis, Sinner: 'Buon Natale a tutti, ci vediamo in campo nel 2027'",
-      "summary": "Il campione azzurro trascorrerà le festività a Sesto Pusteria insieme alla famiglia prima di preparare i prossimi impegni agonistici.",
-      "details": "Jannik Sinner si concede una breve pausa di relax nella sua Sesto Pusteria, circondato dall'affetto dei cari. Il tennista altoatesino ha voluto rivolgere un caloroso messaggio di auguri ai fan, confermando la totale concentrazione sugli obiettivi della prossima stagione tennistica 2027.",
-      "keyPoints": [
-        "Feste di Natale in famiglia a Sesto Pusteria per il numero uno.",
-        "Messaggio social di auguri rivolto a tutti i tifosi italiani.",
-        "Ritorno ufficiale in campo programmato per l'inizio del 2027."
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 10:15",
-      "category": "sport",
-      "subCategory": "tennis",
-      "isShocking": false,
       "importance": 75,
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-sinner-buon-natale-a-tutti-ci-vediamo-in-campo-nel-2027_ed9a391c-fc7a-4062-b4cc-a75ba695d1b8.html"
+      "isShocking": false
     },
     {
-      "id": "tregua-ucraina-putin-zelensky",
-      "title": "Zelensky e Putin concordano: la tregua regge, alleati chiedono proroga",
-      "summary": "Il leader ucraino definisce la situazione calma nella maggior parte dei settori, mentre Mosca ridimensiona la portata delle violazioni.",
-      "details": "Nonostante la tensione costante lungo la linea del fronte, la tregua di Natale sembra reggere in gran parte dei settori interessati dal conflitto. Il presidente ucraino Volodymyr Zelensky ha evidenziato la calma relativa, mentre la controparte russa ha definito le infrazioni come minori e irrilevanti, spingendo la comunità internazionale a valutare un'estensione dell'accordo.",
+      "id": "ucraina-tregua-zelensky-putin",
+      "title": "Zelensky e Putin confermano: la tregua regge in gran parte",
+      "summary": "Il leader ucraino definisce la situazione calma nella maggior parte dei settori, mentre Mosca parla di violazioni minori senza conseguenze significative.",
+      "details": "Nonostante la tensione rimanga alta lungo la linea del fronte, le dichiarazioni congiunte confermano il mantenimento di una fragile tregua natalizia. Le truppe restano in costante allerta nei pressi di Sumy, pronte a reagire a qualsiasi movimento sospetto, mentre gli alleati internazionali invocano un prolungamento dell'accordo.",
       "keyPoints": [
-        "Situazione definita calma nella maggioranza dei settori dal fronte.",
-        "Mosca sminuisce l'impatto delle violazioni registrate finora.",
-        "Pressione crescente degli alleati per prolungare la tregua."
+        "Situazione descritta come calma nella maggior parte dei settori",
+        "Mosca ridimensiona la portata delle violazioni registrate",
+        "Alleati internazionali al lavoro per chiedere un'estensione della tregua"
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "24 Dic • 14:00",
+      "publishedAt": "24 Dic • 12:15",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
-        "name": "Kyiv, Ucraina",
+        "name": "Kiev, Ucraina",
         "lat": 50.4501,
         "lon": 30.5234
       },
-      "isShocking": true,
-      "importance": 92,
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      "importance": 90,
+      "isShocking": true
     },
     {
-      "id": "allerta-natale-fronte-ucraina",
-      "title": "Truppe in costante allerta: un Natale teso vicino al fronte ucraino",
-      "summary": "I soldati di stanza vicino a Sumy confermano la massima vigilanza e la prontezza a intervenire in caso di improvvisi attacchi russi.",
-      "details": "L'atmosfera natalizia nei pressi della linea dei combattimenti è segnata da una forte apprensione e da una vigilanza implacabile. Le truppe ucraine dislocate nell'area di Sumy mantengono postazioni difensive rigorose, dichiarando di essere pronte a rispondere immediatamente a qualsiasi mossa ostile da parte delle forze russe.",
+      "id": "tempesta-natale-usa",
+      "title": "Una violenta tempesta di Natale causa caos nei voli e allerta alluvioni negli USA",
+      "summary": "Pesanti disagi per i viaggiatori e avvisi di inondazione nelle aree costiere di Stati Uniti e Canada, incluse zone del Connecticut.",
+      "details": "Il maltempo si è abbattuto sul Nord America proprio alla vigilia delle festività, bloccando centinaia di collegamenti aerei e mettendo a dura prova i piani di viaggio di milioni di cittadini. Le autorità locali hanno emesso allerte meteo per il rischio di esondazioni lungo le coste atlantiche.",
       "keyPoints": [
-        "Costante stato di allerta combattiva per i reparti al fronte.",
-        "Testimonianze dei soldati nell'area strategica di Sumy.",
-        "Clima di estrema circospezione durante le festività."
+        "Gravi ritardi e cancellazioni nei voli commerciali",
+        "Allerte per inondazioni costiere tra Stati Uniti e Canada",
+        "Coinvolte diverse aree del Connecticut e regioni limitrofe"
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "24 Dic • 13:20",
+      "publishedAt": "24 Dic • 14:30",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
-        "name": "Sumy, Ucraina",
-        "lat": 50.9077,
-        "lon": 34.7981
+        "name": "Washington, Stati Uniti",
+        "lat": 38.9072,
+        "lon": -77.0369
       },
-      "isShocking": false,
-      "importance": 80,
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "tempeste-natale-stati-uniti",
-      "title": "Tempeste della vigilia di Natale paralizzano i trasporti negli Stati Uniti",
-      "summary": "Gravi disagi nei cieli americani e allerta inondazioni estese dalle zone costiere del Connecticut fino al Canada.",
-      "details": "Una serie di violente tempeste si è abbattuta sul Nord America proprio alla vigilia di Natale, provocando pesanti ritardi e cancellazioni nei voli commerciali. Le autorità locali hanno inoltre diramato allerte per rischio inondazioni lungo le aree costiere degli Stati Uniti nord-orientali e nelle regioni canadesi limitrofe.",
-      "keyPoints": [
-        "Caos nei trasporti aerei e cancellazioni diffuse.",
-        "Allerta allagamenti per le fasce costiere di Stati Uniti e Canada.",
-        "Coinvolti diversi stati tra cui il Connecticut."
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "24 Dic • 15:10",
-      "category": "esteri",
-      "location": {
-        "name": "Washington D.C., Stati Uniti",
-        "lat": 38.8951,
-        "lon": -77.0364
-      },
-      "isShocking": false,
-      "importance": 78,
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+      "importance": 70,
+      "isShocking": false
     },
     {
       "id": "attentato-pakistan-funerale",
-      "title": "Attentato suicida a un funerale in Pakistan: almeno 19 vittime",
-      "summary": "Una violenta esplosione nella provincia di Khyber Pakhtunkhwa provoca decine di morti, con il bilancio destinato ad aggravarsi.",
-      "details": "Un tragico attentato suicida ha scosso il Pakistan durante una cerimonia funebre nella provincia nord-occidentale di Khyber Pakhtunkhwa. Le autorità sanitarie e locali confermano un bilancio provvisorio di almeno 19 persone uccise, mentre i soccorritori sono impegnati a prestare cure ai numerosi feriti gravi.",
+      "title": "Attentato suicida a un funerale in Pakistan: almeno 19 morti",
+      "summary": "Una drammatica esplosione nella provincia di Khyber Pakhtunkhwa ha provocato numerose vittime, con un bilancio che potrebbe aggravarsi.",
+      "details": "Un attentatore suicida si è fatto esplodere durante una cerimonia funebre, seminando morte e distruzione. I media locali riferiscono che i soccorritori sono al lavoro per estrarre eventuali feriti dalle macerie e il bilancio provvisorio di diciannove decessi rischia di salire ulteriormente nelle prossime ore.",
       "keyPoints": [
-        "Kamikaze in azione durante un rito funebre in Pakistan.",
-        "Almeno 19 morti accertati nella provincia di Khyber Pakhtunkhwa.",
-        "Timori di un ulteriore aggravamento del bilancio delle vittime."
+        "Esplosione avvenuta durante un funerale in Pakistan",
+        "Provincia di Khyber Pakhtunkhwa colpita duramente",
+        "Bilancio provvisorio di 19 vittime e timori di un aggravamento"
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "24 Dic • 11:45",
+      "publishedAt": "24 Dic • 16:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
         "name": "Peshawar, Pakistan",
         "lat": 34.0151,
         "lon": 71.5249
       },
-      "isShocking": true,
-      "importance": 88,
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "banche-canadesi-allarme-cyber",
-      "title": "Banche canadesi rassicurano sulla liquidità dopo i rischi cyber",
-      "summary": "Inviti alla prudenza e scorte di contante consigliate ai cittadini in seguito a segnalazioni di disservizi nei prelievi.",
-      "details": "Le istituzioni finanziarie del Canada stanno cercando di calmare i timori dei correntisti dopo che le autorità avevano suggerito di mantenere riserve di contante liquido. L'avviso era scattato per prevenire eventuali disagi legati a potenziali blackout digitali o attacchi informatici ai sistemi bancari online.",
-      "keyPoints": [
-        "Segnalati problemi isolati nei prelievi di contante.",
-        "Invito governativo a conservare una riserva monetaria fisica.",
-        "Le banche confermano la solidità delle infrastrutture di pagamento."
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "24 Dic • 12:00",
-      "category": "esteri",
-      "location": {
-        "name": "Ottawa, Canada",
-        "lat": 45.4215,
-        "lon": -75.6972
-      },
-      "isShocking": false,
-      "importance": 72,
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+      "importance": 85,
+      "isShocking": true
     },
     {
       "id": "crisi-politica-belgio-re",
-      "title": "Crisi politica in Belgio, il Re evoca l'interesse comune nel messaggio di Natale",
-      "summary": "Re Filippo punta il dito contro gli interessi di parte prevalenti sul bene collettivo dopo le dimissioni del premier.",
-      "details": "Nel tradizionale discorso natalizio, il re Filippo del Belgio ha espresso forte preoccupazione per l'attuale stallo istituzionale del Paese. Criticando aspramente il prevalere di logiche partitiche rispetto alle reali esigenze della cittadinanza, il sovrano ha chiesto una rapida risoluzione della crisi politica aperta dalle recenti dimissioni del primo ministro.",
+      "title": "Crisi politica in Belgio, il Re invoca l'interesse comune",
+      "summary": "Re Filippo punta il dito contro gli interessi di parte dopo le dimissioni del primo ministro, chiedendo unità per il bene del Paese.",
+      "details": "Nel tradizionale discorso di Natale, il sovrano belga ha espresso forte preoccupazione per lo stallo istituzionale che sta paralizzando la nazione. Le divisioni partitiche hanno prevalso sul benessere collettivo, spingendo il monarca a un appello urgente alla responsabilità politica.",
       "keyPoints": [
-        "Discorso di Natale incentrato sulla grave crisi di governo.",
-        "Accusa diretta del sovrano contro le logiche di partito.",
-        "Richiesta di unità istituzionale dopo l'addio del premier."
+        "Critiche aperte ai partiti per il prevalere degli interessi di parte",
+        "Discorso pronunciato dopo le dimissioni del premier",
+        "Appello reale per ritrovare la coesione nazionale"
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "24 Dic • 16:30",
+      "publishedAt": "24 Dic • 11:00",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
         "name": "Bruxelles, Belgio",
         "lat": 50.8503,
         "lon": 4.3517
       },
-      "isShocking": false,
-      "importance": 74,
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "passeggiata-spaziale-iss-problemi",
-      "title": "Problemi tecnici interrompono la passeggiata spaziale della Vigilia sulla ISS",
-      "summary": "Un connettore ostfioso blocca la missione d'emergenza di due astronauti per la sostituzione della pompa di raffreddamento.",
-      "details": "La missione extraveicolare programmata d'urgenza sulla Stazione Spaziale Internazionale ha incontrato imprevisti a causa di un connettore malfunzionante. Gli astronauti impegnati all'esterno non sono riusciti a disinnestare una delle linee dell'ammoniaca collegate al sistema di raffreddamento guasto, costringendo i tecnici a rivedere la strategia.",
-      "keyPoints": [
-        "Passeggiata spaziale straordinaria condotta alla vigilia.",
-        "Difficoltà tecniche con un connettore dell'impianto di raffreddamento.",
-        "Intervento fondamentale per la sicurezza della base orbitante."
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "24 Dic • 17:00",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 76,
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+      "importance": 65,
+      "isShocking": false
     },
     {
       "id": "meta-smart-glasses-olanda",
-      "title": "Vendita di occhiali smart Meta bloccata nei Paesi Bassi",
-      "summary": "Le autorità olandesi vietano la commercializzazione dei dispositivi indossabili; l'azienda annuncia immediato ricorso.",
-      "details": "Nuovi ostacoli normativi in Europa per i prodotti indossabili di Meta. Il governo dei Paesi Bassi ha imposto lo stop alla vendita dei propri smart glasses, giudicandoli non conformi alle normative locali sulla privacy. Meta ha replicato definendo la decisione basata su valutazioni errate e confermando l'intenzione di presentare appello.",
+      "title": "Bando alla vendita degli smart glasses Meta nei Paesi Bassi",
+      "summary": "Decisione restrittiva delle autorità olandesi sui visori intelligenti; l'azienda di Zuckerberg annuncia immediato ricorso.",
+      "details": "Il mercato olandese si chiude temporaneamente ai dispositivi indossabili di Meta a seguito di contestazioni sulla tutela della privacy. La multinazionale americana ha definito la misura basata su una valutazione errata dei propri standard di sicurezza e protezione dei dati personali.",
       "keyPoints": [
-        "Divieto ufficiale di vendita emesso nei Paesi Bassi.",
-        "Contestata la conformità del dispositivo con le leggi sulla privacy.",
-        "Meta annuncia battaglia legale e ricorso formale."
+        "Stop imposto alla commercializzazione nei Paesi Bassi",
+        "Meta contesta la decisione definendola basata su presupposti errati",
+        "Annunciato ricorso formale da parte della società"
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "24 Dic • 15:50",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 73,
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      "publishedAt": "24 Dic • 13:45",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Amsterdam, Paesi Bassi",
+        "lat": 52.3676,
+        "lon": 4.9041
+      },
+      "importance": 60,
+      "isShocking": false
     },
     {
-      "id": "urso-incontra-cappellano-mirafiori",
-      "title": "Urso incontra Cappellano: impegno per ricollocare i precari di Mirafiori",
-      "summary": "Nuovo vertice ministeriale con Stellantis fissato prima del 22 gennaio per delineare le prospettive del Piano Italia.",
-      "details": "Il ministro delle Imprese e del Made in Italy Adolfo Urso ha incontrato i vertici aziendali per fare il punto sulla situazione occupazionale nello stabilimento di Mirafiori. Al centro del colloquio la tutela dei lavoratori precari e la definizione di strategie industriali concrete in vista del prossimo tavolo istituzionale.",
+      "id": "urso-stellantis-mirafiori",
+      "title": "Mirafiori, incontro Mimit-Stellantis per i precari",
+      "summary": "Il ministro Urso incontra i vertici aziendali per definire un piano di ricollocazione dei lavoratori precari dello stabilimento torinese.",
+      "details": "Il confronto tra il Ministero delle Imprese e del Made in Italy e Stellantis ha delineato nuovi passi in vista dell'appuntamento decisivo fissato prima del 22 gennaio. Al centro del dibattito c'è il futuro industriale del sito di Mirafiori e la tutela occupazionale dei lavoratori a termine.",
       "keyPoints": [
-        "Focus governativo sui lavoratori precari dello stabilimento Stellantis.",
-        "Confermato un nuovo incontro ufficiale prima del 22 gennaio.",
-        "Verifica degli investimenti previsti dal Piano Italia."
+        "Nuovo vertice ufficiale programmato prima del 22 gennaio",
+        "Focus specifico sul Piano Italia e sul futuro di Mirafiori",
+        "Massimo impegno istituzionale per la salvaguardia dei precari"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 16:00",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "24 Dic • 15:20",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 79,
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html"
+      "importance": 75,
+      "isShocking": false
     },
     {
       "id": "borse-europa-rialzo-natale",
       "title": "Borse europee in lieve crescita, Francoforte chiude a +0,4%",
-      "summary": "Seduta positiva per i listini del continente, con Francoforte, Parigi e Londra che registrano timidi progressi in attesa delle festività.",
-      "details": "I mercati finanziari europei archiviano la seduta della vigilia in territorio moderatamente positivo, sostenuti da scambi ridotti per via delle festività natalizie. Francoforte guida i rialzi con un guadagno dello 0,4%, mentre a Londra il Ftse 100 sale dello 0,3% confermando la stabilità generale dei listini.",
+      "summary": "Seduta positiva per i listini del Vecchio Continente, sostenuti dalla tenuta dei mercati principali e da scambi ridotti per le festività.",
+      "details": "Chiusura in territorio positivo per le principali piazze finanziarie europee, con Francoforte che guida il modesto rialzo guadagnando lo 0,4%. Sostanziale stabilità per Madrid e Parigi, mentre i titoli di Stato registrano una seduta priva di contrattazioni di rilievo.",
       "keyPoints": [
-        "Francoforte chiude le contrattazioni in rialzo dello 0,4%.",
-        "Londra fissa il Ftse 100 in progresso dello 0,3%.",
-        "Volumi di scambio ridotti per la chiusura festiva."
+        "Francoforte archivia la seduta con un incremento dello 0,4%",
+        "Madrid e Parigi mantengono posizioni di lieve stabilità",
+        "Volumi di scambio ridotti per la vigilia di Natale"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 17:45",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "24 Dic • 17:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 68,
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html"
+      "importance": 60,
+      "isShocking": false
     },
     {
-      "id": "ft-usa-gas-gnl-ue",
-      "title": "Financial Times: Stati Uniti pronti a vendere 45 miliardi di dollari di GNL all'Unione Europea",
-      "summary": "Il piano energetico prevede l'arrivo del gas naturale liquefatto statunitense anche attraverso il terminale belga di Zeebrugge.",
-      "details": "Secondo quanto riportato dal Financial Times, gli Stati Uniti sarebbero pronti a finalizzare un maxi accordo commerciale per la fornitura di gas naturale liquefatto all'Unione Europea per un valore complessivo di 45 miliardi di dollari. L'infrastruttura di Zeebrugge in Belgio giocherà un ruolo chiave nella ricezione delle forniture.",
+      "id": "ft-usa-gas-ue",
+      "title": "Ft: gli Stati Uniti pronti a vendere 45 miliardi di Gnl all'UE",
+      "summary": "Secondo indiscrezioni economiche, ingenti forniture di gas naturale liquefatto statunitense dovrebbero transitare dal terminale belga di Zeebrugge.",
+      "details": "Un imponente accordo commerciale energetico si profila tra Washington e Bruxelles, con un valore stimato intorno ai 45 miliardi di dollari. L'iniziativa mira a rafforzare la sicurezza energetica del continente europeo attraverso rotte di fornitura alternative e stabili.",
       "keyPoints": [
-        "Accordo commerciale stimato in 45 miliardi di dollari.",
-        "Rafforzamento della sicurezza energetica e delle forniture all'UE.",
-        "Coinvolgimento strategico del terminale di Zeebrugge."
+        "Valore complessivo dell'accordo stimato a 45 miliardi di dollari",
+        "Terminale di Zeebrugge individuato come punto chiave di arrivo",
+        "Rafforzamento strategico delle forniture energetiche europee"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 15:20",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "24 Dic • 12:40",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/ft-gli-usa-pronti-a-vendere-45-miliardi-di-gnl-allue-2_a8612f66-6474-4402-ade7-0eb5f4a3dc71.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 85,
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/ft-gli-usa-pronti-migliaia-di-dollari-di-gnl-allue-2_a8612f66-6474-4402-ade7-0eb5f4a3dc71.html"
-    },
-    {
-      "id": "comunita-energetiche-incentivi",
-      "title": "Comunità energetiche, semplificato l'accesso agli incentivi statali",
-      "summary": "Il ministro Pichetto Fratin conferma l'obiettivo di favorire la rapida installazione di nuovi impianti di produzione pulita.",
-      "details": "Il governo ha introdotto nuove disposizioni per snellire le procedure burocratiche legate alle comunità energetiche rinnovabili. L'intervento punta a rimuovere gli ostacoli normativi che frenavano la nascita di impianti diffusi sul territorio, accelerando l'accesso ai benefici economici previsti.",
-      "keyPoints": [
-        "Semplificazione burocratica per le comunità energetiche.",
-        "Taglio dei tempi per l'ottenimento degli incentivi.",
-        "Spinta alla diffusione della produzione di energia verde."
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 14:30",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 71,
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/comunita-energetiche-semplificato-laccesso-agli-incentivi_6cb8e530-be5d-46b3-9c39-104dbdfadf3c.html"
+      "importance": 80,
+      "isShocking": false
     },
     {
       "id": "codacons-antitrust-gucci",
       "title": "Caso Gucci Marmont, esposto del Codacons all'Antitrust",
-      "summary": "L'associazione dei consumatori cita le recenti dichiarazioni della ceo aziendale relative alle politiche di prezzo.",
-      "details": "Il Codacons ha formalizzato un esposto all'Autorità Garante della Concorrenza e del Mercato in merito alle polemiche divampate attorno al modello Gucci Marmont. Nel mirino dell'associazione finiscono le frasi attribuite alla guida del marchio di lusso sulla gestione commerciale nei confronti della clientela.",
+      "summary": "L'associazione dei consumatori cita le recenti dichiarazioni della ceo aziendale e chiede verifiche sulla trasparenza commerciale.",
+      "details": "La polemica sulle politiche commerciali della celebre casa di moda approda sul tavolo dell'Autorità Garante della Concorrenza e del Mercato. Al centro dell'esposto ci sono le frasi attribuite ai vertici societari riguardo ai margini e al rapporto con la clientela.",
       "keyPoints": [
-        "Esposto depositato presso l'Antitrust nazionale.",
-        "Richiesta di verifiche sulle politiche di prezzo nel settore lusso.",
-        "Riferimento alle dichiarazioni pubbliche dei vertici aziendali."
+        "Segnalazione ufficiale presentata dal Codacons all'Antitrust",
+        "Nel mirino le dichiarazioni pubbliche dei vertici del marchio",
+        "Richiesta di accertamenti a tutela dei diritti dei consumatori"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 13:00",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "24 Dic • 14:10",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
       "category": "economia",
-      "isShocking": false,
+      "importance": 65,
+      "isShocking": false
+    },
+    {
+      "id": "comunita-energetiche-incentivi",
+      "title": "Comunità energetiche, arrivano regole più semplici per gli incentivi",
+      "summary": "Il Ministero dell'Ambiente e della Sicurezza Energetica semplifica le procedure per favorire la nascita di nuovi impianti sul territorio.",
+      "details": "Il governo punta a dare un'accelerata allo sviluppo delle energie rinnovabili diffuse attraverso un taglio della burocrazia per accedere ai benefici statali. L'obiettivo dichiarato è stimolare i cittadini e le imprese alla condivisione energetica locale.",
+      "keyPoints": [
+        "Semplificazione burocratica per l'accesso ai fondi",
+        "Fiducia del governo nella diffusione degli impianti rinnovabili",
+        "Supporto concreto alla transizione ecologica territoriale"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "24 Dic • 11:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/comunita-energetiche-semplificato-laccesso-agli-incentivi_6cb8e530-be5d-46b3-9c39-104dbdfadf3c.html",
+      "category": "economia",
       "importance": 70,
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html"
+      "isShocking": false
     },
     {
-      "id": "spaziale-esopianeti-oceani",
-      "title": "Una sonda spaziale scruta la Terra per imparare a individuare oceani sugli esopianeti",
-      "summary": "Osservare il nostro pianeta dallo spazio profondo aiuta gli astronomi a identificare i segni distintivi dei mondi abitabili.",
-      "details": "Comprendere l'aspetto visivo e spettrale della Terra vista come un esopianeta rappresenta la nuova frontiera della ricerca astrofisica. Analizzando i dati raccolti da sonde in allontanamento, i ricercatori affinano le tecniche per scorgere la presenza di grandi masse d'acqua liquida su pianeti extrasolari lontani.",
+      "id": "spacex-starlink-ucraina",
+      "title": "SpaceX dettagli le restrizioni sull'uso di Starlink in Ucraina",
+      "summary": "La società aerospaziale risponde alle interrogazioni congressuali confermando i limiti imposti sulle comunicazioni dei droni militari.",
+      "details": "Durante le audizioni con i legislatori statunitensi, SpaceX ha chiarito la natura delle limitazioni applicate alla rete satellitare nei teatri di conflitto. L'azienda ha ribadito che tali scelte operative hanno ottenuto il pieno consenso delle autorità militari americane.",
       "keyPoints": [
-        "Utilizzo della Terra come modello per la ricerca spaziale.",
-        "Miglioramento dei metodi di rilevazione di oceani alieni.",
-        "Nuove prospettive per lo studio di mondi abitabili."
+        "Chiariti i paletti posti all'uso bellico di Starlink",
+        "Confronto istituzionale con il Congresso degli Stati Uniti",
+        "Coinvolgimento dell'Aeronautica militare nelle decisioni di restrizione"
       ],
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "24 Dic • 09:00",
+      "publishedAt": "24 Dic • 09:15",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 77,
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-    },
-    {
-      "id": "spacex-starlink-restrizioni-ucraina",
-      "title": "SpaceX dettaglia al Congresso le restrizioni imposte su Starlink in Ucraina",
-      "summary": "L'azienda aerospaziale precisa che le limitazioni sull'uso militare delle antenne satellitari concordavano con le valutazioni dell'Aeronautica.",
-      "details": "Nel corso di un'indagine formale condotta da membri del Congresso americano, SpaceX ha fornito chiarimenti dettagliati riguardo ai limiti operativi applicati alla rete satellitare Starlink nei territori ucraini. La società ha ribadito che tali misure restrittive erano mirate a prevenire un'escalation non controllata dei droni d'attacco.",
-      "keyPoints": [
-        "Audizione e dossier presentati al Congresso degli Stati Uniti.",
-        "Conferma del coordinamento con i comandi militari americani.",
-        "Gestione dei confini d'impiego per le comunicazioni tattiche."
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "24 Dic • 11:00",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 81,
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-starlink-in-ukraine/"
-    },
-    {
-      "id": "bepicolombo-missione-mercurio",
-      "title": "BepiColombo, nuovo intoppo per la complessa missione europea verso Mercurio",
-      "summary": "Il mancato distacco dello scudo termico rappresenta un ulteriore ostacolo tecnico per la sonda diretta al pianeta più interno.",
-      "details": "La sonda congiunta ESA-JAXA BepiColombo ha dovuto affrontare un nuovo problema meccanico durante il suo lungo viaggio nel sistema solare interno. La difficoltà nel liberarsi dello scudo protettivo solare rischia di complicare alcune fasi di rilevamento scientifico, pur senza compromettere l'intera missione.",
-      "keyPoints": [
-        "Problema tecnico legato al rilascio dello scudo termico.",
-        "Impatto limitato ma da monitorare sul ritorno scientifico.",
-        "La complessa rotta di avvicinamento all'orbita di Mercurio."
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "24 Dic • 10:30",
-      "category": "scienza-tech",
-      "isShocking": false,
       "importance": 75,
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+      "isShocking": false
+    },
+    {
+      "id": "bepicolombo-sunshield-complication",
+      "title": "BepiColombo incontra nuovi ostacoli nella missione verso Mercurio",
+      "summary": "La sonda spaziale europea ha registrato difficoltà con il sistema di rilascio dello scudo solare, complicando le operazioni orbitali.",
+      "details": "Una delle missioni planetarie più complesse mai progettate dall'agenzia spaziale europea sta affrontando una fase critica lungo la sua rotta verso il pianeta più vicino al Sole. Gli ingegneri stanno valutando l'impatto tecnico che il blocco dello scudo potrebbe avere sui futuri rilievi scientifici.",
+      "keyPoints": [
+        "Problemi tecnici riscontrati nel distacco dello scudo termico",
+        "Missione congiunta europea e giapponese verso Mercurio",
+        "Analisi in corso per preservare il ritorno scientifico della sonda"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "24 Dic • 10:45",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "category": "scienza-tech",
+      "importance": 70,
+      "isShocking": false
+    },
+    {
+      "id": "giudice-uk-prompt-intelligenza-artificiale",
+      "title": "Intelligenza artificiale, giudice britannico bacchetta l'uso di testi ripetitivi",
+      "summary": "Di fronte a un eccesso di ricorsi generati da sistemi automatici, la magistratura inglese suggerisce prompt più precisi e meno americanismi.",
+      "details": "Il sistema giudiziario del Regno Unito fa i conti con l'aumento esponenziale di documenti legali scritti tramite intelligenza artificiale. I giudici hanno sottolineato come la scarsa qualità dei comandi utente produca testi sovrabbondanti e standardizzati, inadatti alle aule di tribunale.",
+      "keyPoints": [
+        "Aumento di ricorsi e documenti redatti tramite software di IA",
+        "Richiesta di maggiore accuratezza nei prompt di generazione",
+        "Critiche agli stili linguistici stereotipati e americanizzati"
+      ],
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "24 Dic • 13:20",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "category": "scienza-tech",
+      "importance": 65,
+      "isShocking": false
+    },
+    {
+      "id": "sinner-natale-sesto-pusteria",
+      "title": "Sinner: 'Buon Natale a tutti, ci vediamo in campo nel 2027'",
+      "summary": "Il campione altoatesino trascorre le festività natalizie a Sesto Pusteria in famiglia, pronto a ricaricare le pile per la nuova stagione.",
+      "details": "Dopo un anno trionfale ai vertici del tennis mondiale, Jannik Sinner si concede qualche giorno di meritato riposo nella sua terra d'origine. L'appuntamento con i tifosi è fissato per l'inizio del prossimo anno, quando tornerà a calcare i campi internazionali per difendere i suoi titoli.",
+      "keyPoints": [
+        "Feste di Natale trascorse a Sesto Pusteria con i familiari",
+        "Messaggio di auguri rivolto a tutti i fan",
+        "Ritorno ufficiale alle competizioni previsto per il 2027"
+      ],
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "24 Dic • 08:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-sinner-buon-natale-a-tutti-ci-vediamo-in-campo-nel-2027_ed9a391c-fc7a-4062-b4cc-a75ba695d1b8.html",
+      "category": "sport",
+      "subCategory": "tennis",
+      "importance": 80,
+      "isShocking": false
+    },
+    {
+      "id": "camila-giorgi-ritorno-2027",
+      "title": "Camila Giorgi pronta al rientro nel 2027: 'Sarà una grande vittoria'",
+      "summary": "L'ex tennista azzurra annuncia il ritorno alle competizioni agonistiche circondata dall'affetto di una nuova squadra di supporto.",
+      "details": "Cresce l'attesa per il ritorno in campo di Camila Giorgi, che ha confermato la volontà di rimettersi in gioco nel circuito professionistico. La tennista ha espresso grande entusiasmo per questa nuova avventura, sottolineando l'importanza di un team affiatato e pronto a sostenerla.",
+      "keyPoints": [
+        "Conferma ufficiale del rientro in campo nel corso del 2027",
+        "Entusiasmo ritrovato grazie a un nuovo team di supporto",
+        "Obiettivo di tornare a competere ai massimi livelli"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "24 Dic • 11:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-camila-giorgi-pronta-a-ritorno-in-campo-nel-2027-sara-una_986e112a-1435-4abc-adc4-369eb52ec967.html",
+      "category": "sport",
+      "subCategory": "tennis",
+      "importance": 60,
+      "isShocking": false
+    },
+    {
+      "id": "sci-cdm-stelvio-franzoni",
+      "title": "Sci alpino, Coppa del Mondo sulla Stelvio: rientra l'azzurro Franzoni",
+      "summary": "Tutto pronto per le gare di discesa e superG sulla pista di Bormio; l'atleta italiano valuterà la condizione fisica durante le prove.",
+      "details": "Il circuito di Coppa del Mondo maschile fa tappa sulla leggendaria pista Stelvio per le tradizionali sfide di fine anno. Tra i protagonisti più attesi c'è il rientrante Giovanni Franzoni, che testerà i propri progressi fisici e la tenuta agonistica già dai primi turni di prova.",
+      "keyPoints": [
+        "Gare di discesa e superG programmate sulla pista Stelvio",
+        "Rientro ufficiale nel Circo Bianco per Giovanni Franzoni",
+        "Valutazione della condizione atletica affidata ai riscontri delle prove"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "24 Dic • 10:20",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/sci-cdm-discesa-e-superg-sulla-stelvio-torna-franzoni_cb3a8d72-d43c-4315-9adc-a204d1611c77.html",
+      "category": "sport",
+      "subCategory": "generale",
+      "importance": 70,
+      "isShocking": false
     },
     {
       "id": "atletica-paralimpica-roma-fispes",
-      "title": "Atletica paralimpica, a Roma un nuovo open day Fispes per i giovani",
-      "summary": "L'iniziativa della federazione punta a favorire l'inclusione sportiva e a costruire un percorso di crescita per le nuove generazioni.",
-      "details": "La capitale ospita un nuovo appuntamento promozionale dedicato all'avvicinamento dei giovani con disabilità all'atletica leggera paralimpica. Organizzato dalla Fispes, l'evento mira a creare opportunità formative che vadano ben oltre la semplice pratica agonistica, promuovendo socializzazione e benessere.",
+      "title": "Atletica paralimpica, nuovo open day Fispes a Roma per i giovani",
+      "summary": "Iniziativa dedicata all'avvicinamento allo sport per ragazzi con disabilità, con l'obiettivo di creare un percorso di crescita completo.",
+      "details": "La capitale ospita una nuova giornata di promozione sportiva organizzata dalla Fispes, pensata per offrire ai giovani talenti l'opportunità di testare diverse discipline paralimpiche. L'evento mira a promuovere l'inclusione sociale e a valorizzare le potenzialità motorie dei partecipanti.",
       "keyPoints": [
-        "Open day giovanile organizzato dalla Fispes a Roma.",
-        "Promozione dell'inclusione attraverso lo sport paralimpico.",
-        "Attenzione alla crescita personale oltre all'attività agonistica."
+        "Open day organizzato dalla Fispes nella città di Roma",
+        "Attenzione focalizzata sui giovani atleti con disabilità",
+        "Percorsi mirati che uniscono sport e inclusione sociale"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 12:30",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "24 Dic • 09:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/atletica-paralimpica-a-roma-nuovo-open-day-fispes-dedicato-ai-giovani-con_0e27dc28-856c-4178-946c-1da0612249b1.html",
       "category": "sport",
       "subCategory": "generale",
-      "isShocking": false,
-      "importance": 65,
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/atletica-paralimpica-a-roma-nuovo-open-day-fispes-dedicato-ai-giovani-con_0e27dc28-856c-4178-946c-1da0612249b1.html"
+      "importance": 55,
+      "isShocking": false
     },
     {
       "id": "napoli-de-laurentiis-dichiarazioni",
       "title": "Napoli, De Laurentiis: 'Tifosi delusi? Non si può solo vincere'",
-      "summary": "Il presidente azzurro difende la programmazione del club sottolineando che la crescita passa inevitabilmente anche attraverso gli errori.",
-      "details": "In una riflessione sul percorso stagionale della squadra, il presidente del Napoli Aurelio De Laurentiis ha risposto ai malumori di una parte della tifoseria. Il massimo dirigente ha ribadito che nello sport non esiste la vittoria perpetua e che il raggiungimento di traguardi duraturi richiede margini di rischio e programmazione.",
+      "summary": "Il presidente azzurro analizza il momento della squadra e ricorda come la crescita passi anche attraverso la gestione degli errori.",
+      "details": "Nel corso di un intervento pubblico, il patron del club partenopeo ha risposto alle perplessità della piazza, invitando l'ambiente alla serenità. Per costruire un progetto solido e duraturo nel tempo è necessario accettare i momenti di difficoltà e lavorare con programmazione.",
       "keyPoints": [
-        "Commenti del presidente azzurro sul rendimento stagionale.",
-        "Richiesta di pazienza e sostegno rivolta alla piazza partenopea.",
-        "Analisi sulle difficoltà fisiologiche di un percorso vincente."
+        "Commento del presidente sulle aspettative della tifoseria",
+        "La crescita societaria e sportiva passa attraverso l'esperienza",
+        "Invito alla compattezza e alla fiducia nel progetto azzurro"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 14:15",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "24 Dic • 14:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/napoli-de-laurentiis-tifosi-delusi-non-si-puo-solo-vincere_364d2147-6b01-417f-9a2e-ee11f91d5101.html",
       "category": "sport",
       "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 72,
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/napoli-de-laurentiis-tifosi-delusi-non-si-puo-solo-vincere_364d2147-6b01-417f-9a2e-ee11f91d5101.html"
+      "importance": 65,
+      "isShocking": false
     },
     {
-      "id": "lecce-idea-bonucci",
+      "id": "lecce-panchina-bonucci-liverani",
       "title": "Lecce, idea Bonucci per la panchina dopo l'addio di Di Francesco",
-      "summary": "Il club salentino valuta i profili per la guida tecnica, mentre rallenta la pista che portava a Fabio Liverani.",
-      "details": "Il calciomercato delle panchine di Serie A registra novità importanti in casa Lecce. Dopo la separazione da Di Francesco, la dirigenza giallorossa sta vagliando diverse ipotesi per la successione, tra cui la sorprendente suggestione legata all'ingresso di Leonardo Bonucci nello staff tecnico.",
+      "summary": "I salentini valutano i profili per la guida tecnica della squadra, mentre rallenta la pista che portava a Fabio Liverani.",
+      "details": "La dirigenza del Lecce è al lavoro per definire il successore di Eusebio Di Francesco in vista della ripresa del campionato. Nelle ultime ore è emersa la pista suggestiva legata a Leonardo Bonucci, mentre restano in stand-by le valutazioni su altri candidati storici.",
       "keyPoints": [
-        "Ricerche in corso per il nuovo allenatore del Lecce.",
-        "Rallentamento nei contatti con Fabio Liverani.",
-        "Valutazione di profili alternativi per risollevare la squadra."
+        "Ricerca del nuovo allenatore per la formazione salentina",
+        "Ipotesi Bonucci al vaglio della dirigenza giallorossa",
+        "Rallentamento dei contatti per l'alternativa Fabio Liverani"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 15:00",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "24 Dic • 15:10",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/24/lecce-idea-bonucci-per-il-dopo-di-francesco_7e5749ba-9047-4bdb-85cc-7a2bd69e6f65.html",
       "category": "sport",
       "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 69,
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/24/lecce-idea-bonucci-per-il-dopo-di-francesco_7e5749ba-9047-4bdb-85cc-7a2bd69e6f65.html"
+      "importance": 60,
+      "isShocking": false
     },
     {
-      "id": "sci-cdm-stelvio-franzoni",
-      "title": "Sci alpino, discesa e superG sulla Stelvio: il ritorno di Giovanni Franzoni",
-      "summary": "L'atleta azzurro torna a calcare le nevi di Bormio in Coppa del Mondo e valuterà le condizioni fisiche durante le prove ufficiali.",
-      "details": "Cresce l'attesa per le classiche gare di Coppa del Mondo di sci alpino maschile sulla pista Stelvio di Bormio. Tra i protagonisti più attesi c'è il rientrante Giovanni Franzoni, pronto a testare la propria tenuta atletica direttamente sui difficili tracciati valtellinesi.",
+      "id": "stadio-cagliari-slittamento-bando",
+      "title": "Nuovo stadio di Cagliari, slitta di un mese e mezzo il bando di gara",
+      "summary": "Una correzione disciplinare sui requisiti tecnici sposta la scadenza ufficiale per la presentazione delle offerte al primo marzo 2027.",
+      "details": "L'iter burocratico per la realizzazione del nuovo impianto sportivo sardo registra un temporaneo allungamento dei tempi. Gli uffici competenti hanno modificato alcuni parametri del bando per garantire la massima partecipazione e trasparenza nella fase di assegnazione.",
       "keyPoints": [
-        "Discesa e SuperG di Coppa del Mondo sulla pista Stelvio.",
-        "Rientro ufficiale nel circuito per l'azzurro Giovanni Franzoni.",
-        "Test di efficienza fisica fissati durante le prove cronometrate."
+        "Modifica tecnica apportata ai requisiti del bando di gara",
+        "Scadenza ufficiale posticipata al 1° marzo 2027",
+        "Progetto del nuovo stadio in attesa dei prossimi passaggi"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 13:40",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "24 Dic • 12:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/nuovo-stadio-di-cagliari-slitta-di-un-mese-e-mezzo-termine-bando-di-gara_32332a2b-aaba-4058-8903-7b97a4cd0667.html",
       "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
+      "subCategory": "calcio",
+      "importance": 60,
+      "isShocking": false
+    },
+    {
+      "id": "totti-luis-enrique-roma",
+      "title": "Totti e il retroscena su Luis Enrique: 'A Roma non lo abbiamo aiutato'",
+      "summary": "L'ex capitano giallorosso ripercorre la stagione vissuta con il tecnico spagnolo, ammettendo le difficoltà di un'annata particolare.",
+      "details": "Nel corso di un'intervista esclusiva, Francesco Totti è tornato a parlare del periodo in cui Luis Enrique sedeva sulla panchina della Roma. Un'esperienza complessa in cui la squadra non è riuscita a supportare pienamente le idee innovative dell'allenatore.",
+      "keyPoints": [
+        "Ricordo dell'esperienza di Luis Enrique nella capitale",
+        "Ammissione sincera sulle responsabilità dello spogliatoio",
+        "Analisi del rapporto tra i giocatori e le idee tattiche del mister"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "24 Dic • 16:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/totti-e-retroscena-su-luis-enriquea-roma-non-gli-abbiamo-dato-una_e8e4f772-f3b7-45ef-abbb-d152c63a7089.html",
+      "category": "sport",
+      "subCategory": "calcio",
       "importance": 70,
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/sci-cdm-discesa-e-superg-sulla-stelvio-torna-franzoni_cb3a8d72-d43c-4315-9adc-a204d1611c77.html"
-    },
-    {
-      "id": "tennis-camila-giorgi-ritorno-2027",
-      "title": "Tennis, Camila Giorgi annuncia il rientro in campo nel 2027",
-      "summary": "L'ex tennista azzurra si dice felicissima di tornare a competere circondata da un team che la sostiene pienamente.",
-      "details": "Arrivano importanti novità sul futuro agonistico di Camila Giorgi, pronta a rimettersi in gioco nel circuito internazionale a partire dal 2027. La giocatrice ha espresso grande entusiasmo per la nuova avventura professionale, sottolineando il supporto della squadra che l'accompagnerà nel ritorno alle competizioni.",
-      "keyPoints": [
-        "Conferma ufficiale del rientro agonistico per il 2027.",
-        "Entusiasmo e motivazione per la nuova sfida sportiva.",
-        "Nuovo team di supporto al fianco dell'atleta."
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "24 Dic • 16:15",
-      "category": "sport",
-      "subCategory": "tennis",
-      "isShocking": false,
-      "importance": 71,
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-camila-giorgi-pronta-a-ritorno-in-campo-nel-2027-sara-una_986e112a-1435-4abc-adc4-369eb52ec967.html"
+      "isShocking": false
     }
   ]
 }
