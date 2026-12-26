@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T23:05:02.709228+01:00",
-  "editionLabel": "Aggiornato 25/12/2026 • 23:05",
+  "updatedAt": "2026-12-26T03:31:20.607334+01:00",
+  "editionLabel": "Aggiornato 26/12/2026 • 03:31",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,432 +271,418 @@
   },
   "articles": [
     {
-      "id": "nexi-incidente-informatico-transazioni",
-      "title": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
-      "summary": "L'azienda di pagamenti chiarisce l'entità del recente attacco informatico, confermando che sono state interessate quarantaduemila transazioni.",
-      "details": "A seguito del rilevamento di un accesso non autorizzato ai propri sistemi, Nexi ha avviato immediate verifiche tecniche per contenere i danni. L'azienda ha confermato che la violazione ha riguardato una porzione limitata di dati relativi a transazioni di pagamento. Tutti i clienti direttamente coinvolti sono già stati informati con le procedure di sicurezza standard.",
+      "id": "attacco-missilistico-kyiv-cessate-il-fuoco",
+      "title": "Russia lancia un attacco missilistico su Kyiv dopo la scadenza della tregua",
+      "summary": "Il sindaco Vitaly Klitschko ha segnalato diverse esplosioni nella capitale ucraina, invitando i residenti a cercare immediatamente riparo. L'attacco arriva subito dopo la scadenza del cessate il fuoco natalizio.",
+      "details": "Le forze russe hanno ripreso i bombardamenti su vasta scala colpendo la capitale ucraina Kyiv. Il sindaco Vitaly Klitschko ha confermato le esplosioni e raccomandato alla cittadinanza di rimanere nei rifugi protetti. L'episodio segna la drammatica ripresa delle ostilità dopo la tregua temporanea proclamata per le festività natalizie.",
       "keyPoints": [
-        "Coinvolte 42 mila transazioni di pagamento",
-        "Rilevato accesso non autorizzato ai sistemi",
-        "Clienti interessati già informati dall'azienda"
+        "Esplosioni segnalate in diverse zone della capitale ucraina",
+        "Invito urgente del sindaco Klitschko a rifugiarsi nei bunker",
+        "Ripresa dei bombardamenti allo scadere del cessate il fuoco natalizio"
       ],
-      "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "25 Dic • 10:15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
-      "category": "economia",
-      "importance": 85,
-      "isShocking": true
-    },
-    {
-      "id": "tregua-natale-russia-ucraina",
-      "title": "La tregua di Natale tra Russia e Ucraina si chiude senza attacchi maggiori",
-      "summary": "Il cessate il fuoco temporaneo mediato dagli Stati Uniti si conclude senza segnalazioni di grandi offensive sul campo.",
-      "details": "La breve tregua natalizia, la prima di tre tregue pianificate per la stagione delle festività tra Russia e Ucraina, si è conclusa senza incidenti critici di grande entità. L'accordo, sostenuto dalla diplomazia internazionale, aveva l'obiettivo di garantire una tregua temporanea durante le festività, sebbene permangano tensioni profonde in vista dei prossimi passaggi geopolitici.",
-      "keyPoints": [
-        "Prima tregua di tre concordate per le festività",
-        "Nessun rapporto di grandi attacchi registrato",
-        "Mediazione diplomatica guidata dagli Stati Uniti"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "25 Dic • 12:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
-        "name": "Kiev, Ucraina",
+        "name": "Kyiv, Ucraina",
         "lat": 50.4501,
         "lon": 30.5234
       },
-      "importance": 90,
-      "isShocking": false
-    },
-    {
-      "id": "cina-avverte-guerra-commerciale-usa-chip",
-      "title": "La Cina avverte sul rischio di caos economico globale per la legge Usa sui chip",
-      "summary": "Pechino lancia un duro monito contro la normativa statunitense, mentre la tensione commerciale tra le superpotenze torna a salire.",
-      "details": "Le autorità cinesi hanno espresso forte preoccupazione per le restrizioni tecnologiche imposte dagli Stati Uniti, avvertendo che la nuova legislazione sui semiconduttori rischia di innescare turbolenze e un conflitto commerciale su vasta scala. Lo stesso Donald Trump ha riconosciuto che le misure potrebbero comportare forti ripercussioni sui mercati globali.",
-      "keyPoints": [
-        "Misure restrittive sui semiconduttori al centro del contendere",
-        "Pechino denuncia rischi di destabilizzazione globale",
-        "Possibili ripercussioni pesanti sugli scambi internazionali"
-      ],
+      "importance": 92,
+      "isShocking": true,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "25 Dic • 11:30",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "25 Dic • 21:15",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "cina-avverte-guerra-commerciale-legge-chip-usa",
+      "title": "La Cina avverte su un potenziale caos economico globale legato alla legge Usa sui chip",
+      "summary": "Pechino lancia un duro monito contro la normativa statunitense sui semiconduttori. Lo stesso Donald Trump ha ammesso che la misura potrebbe scatenare una guerra commerciale su larga scala.",
+      "details": "Le tensioni commerciali tra le due superpotenze tornano a salire vertiginosamente dopo le dichiarazioni di Pechino in merito alla nuova legislazione sui chip promossa negli Stati Uniti. Il provvedimento rischia di destabilizzare le catene di approvvigionamento globali e di innescare ripercussioni economiche imprevedibili per i mercati internazionali.",
+      "keyPoints": [
+        "Pechino denuncia rischi di caos economico su scala globale",
+        "Ammissione di Trump sulla possibile escalation commerciale",
+        "Forte preoccupazione per le catene di fornitura tecnologiche"
+      ],
       "category": "esteri",
       "location": {
         "name": "Pechino, Cina",
         "lat": 39.9042,
         "lon": 116.4074
       },
-      "importance": 88,
-      "isShocking": true
-    },
-    {
-      "id": "maltempo-natale-stati-uniti",
-      "title": "Maltempo negli Stati Uniti: migliaia senza corrente e voli cancellati a Natale",
-      "summary": "Una violenta ondata di maltempo colpisce il nord-est degli Stati Uniti, provocando pesanti disagi ai trasporti nel giorno di festa.",
-      "details": "Le forti tempeste che si sono abbattute sul territorio statunitense hanno causato interruzioni generalizzate della fornitura elettrica per migliaia di cittadini. La situazione più critica si registra nel nord-est, dove si contano oltre duemila voli ritardati e centinaia di cancellazioni nei principali hub aeroportuali.",
-      "keyPoints": [
-        "Regione nord-orientale colpita duramente",
-        "Migliaia di utenze elettriche disattivate",
-        "Oltre 2.700 voli in ritardo e 400 cancellazioni"
-      ],
+      "importance": 85,
+      "isShocking": false,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "25 Dic • 14:10",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "25 Dic • 19:30",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "maltempo-natale-stati-uniti-voli-cancellati",
+      "title": "Tempeste negli Stati Uniti lasciano migliaia di case senza luce e paralizzano i voli",
+      "summary": "Il maltempo si è abbattuto duramente sul nord-est degli Stati Uniti nel giorno di Natale. Oltre 2.700 voli sono stati ritardati e circa 400 cancellati, causando disagi enormi ai passeggeri.",
+      "details": "Una violenta ondata di maltempo ha flagellato gli Stati Uniti orientali durante le festività natalizie, lasciando al buio migliaia di abitazioni e utenze commerciali. La situazione negli aeroporti è critica, con migliaia di passeggeri bloccati a causa dei forti ritardi e delle cancellazioni di massa disposte per motivi di sicurezza.",
+      "keyPoints": [
+        "Nord-est degli Stati Uniti colpito da tempeste eccezionali",
+        "Oltre 2.700 voli in ritardo e 400 cancellazioni registrate",
+        "Migliaia di famiglie senza energia elettrica a Natale"
+      ],
       "category": "esteri",
       "location": {
         "name": "New York, Stati Uniti",
         "lat": 40.7128,
         "lon": -74.006
       },
-      "importance": 82,
-      "isShocking": false
-    },
-    {
-      "id": "papa-leo-benedizione-natale",
-      "title": "Papa Leo prega per i bambini in Ucraina, Gaza e Sudan nel messaggio di Natale",
-      "summary": "Nel tradizionale discorso natalizio, il Pontefice rivolge un pensiero alle zone dilaniate dai conflitti e ai più deboli.",
-      "details": "Durante la benedizione Urbi et Orbi, Papa Leo ha ricordato le sofferenze dei minori intrappolati nelle guerre in corso, citando esplicitamente Ucraina, Gaza e Sudan. Il Santo Padre ha voluto sottolineare le tenebre vissute da chi affronta la solitudine e l'assenza di una casa in questo giorno di festività.",
-      "keyPoints": [
-        "Appello per i minori nei teatri di guerra",
-        "Riferimento esplicito a Ucraina, Gaza e Sudan",
-        "Attenzione rivolta a senzatetto e persone sole"
-      ],
+      "importance": 80,
+      "isShocking": false,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "25 Dic • 12:45",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "25 Dic • 18:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "papa-leone-benedizione-natale-bambini-conflitti",
+      "title": "Papa Leone invoca la pace per i bambini di Ucraina, Gaza e Sudan nel messaggio di Natale",
+      "summary": "Nel corso della tradizionale benedizione natalizia, il Pontefice ha ricordato le sofferenze causate dai conflitti dimenticati e dalle situazioni di estrema povertà in tutto il mondo.",
+      "details": "Durante il messaggio Urbi et Orbi di Natale, Papa Leone ha rivolto un pensiero commosso ai minori intrappolati nelle zone di guerra, citando esplicitamente Ucraina, Gaza e Sudan. Il Santo Padre ha evidenziato le tenebre generate dalle violenze armate, estendendo l'abbraccio della Chiesa anche ai senzatetto e alle persone sole.",
+      "keyPoints": [
+        "Riferimento esplicito ai conflitti in Ucraina, Gaza e Sudan",
+        "Appello accorato per la tutela dei bambini vittime di guerra",
+        "Vicinanza spirituale alle persone senzatetto e ai marginalizzati"
+      ],
       "category": "esteri",
       "location": {
         "name": "Città del Vaticano, Vaticano",
         "lat": 41.9029,
         "lon": 12.4534
       },
-      "importance": 86,
-      "isShocking": false
-    },
-    {
-      "id": "inondazioni-repubblica-democratica-congo",
-      "title": "Alluvioni devastanti in RD Congo: almeno 115 morti a Kinshasa",
-      "summary": "Piogge torrenziali e inondazioni colpiscono la capitale della Repubblica Democratica del Congo, provocando oltre un centinaio di vittime.",
-      "details": "Un bilancio drammatico colpisce la città di Kinshasa, dove le inondazioni di questa settimana hanno causato almeno 115 morti. Molte vittime sono annegate, mentre altre sono rimaste folgorate o schiacciate dal crollo di edifici strutturalmente compromessi dalla furia dell'acqua.",
-      "keyPoints": [
-        "Almeno 115 vittime confermate a Kinshasa",
-        "Vittime per annegamento, folgorazione e crolli",
-        "Emergenza umanitaria e strutturale nella capitale"
-      ],
+      "importance": 88,
+      "isShocking": false,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "25 Dic • 15:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "25 Dic • 14:00",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "alluvione-repubblica-democratica-congo-kinshasa",
+      "title": "Nubifragi e alluvioni nella Repubblica Democratica del Congo: almeno 115 morti a Kinshasa",
+      "summary": "Devastanti inondazioni hanno colpito la capitale Kinshasa, provocando oltre cento vittime tra annegamenti, folgorazioni e crolli strutturali di edifici residenziali.",
+      "details": "Un bilancio drammatico quello tracciato dalle autorità della Repubblica Democratica del Congo a seguito delle piogge torrenziali che hanno sommerso i quartieri di Kinshasa. Almeno 115 persone hanno perso la vita in pochi giorni, travolte dalla furia dell'acqua o colpite dal crollo di abitazioni precarie e infrastrutture danneggiate dal maltempo.",
+      "keyPoints": [
+        "Almeno 115 vittime confermate nella capitale Kinshasa",
+        "Vittime causate da annegamenti e crolli edilizi",
+        "Emergenza umanitaria e meteorologica nel Paese africano"
+      ],
       "category": "esteri",
       "location": {
         "name": "Kinshasa, Repubblica Democratica del Congo",
         "lat": -4.4419,
         "lon": 15.2663
       },
-      "importance": 89,
-      "isShocking": true
-    },
-    {
-      "id": "omicidio-sbahle-mpisane-johannesburg",
-      "title": "Influencer sudafricana Sbahle Mpisane trovata morta a Johannesburg",
-      "summary": "La nota star dei social e del fitness è stata trovata priva di vita nella metropoli sudafricana; la polizia apre un'indagine per omicidio.",
-      "details": "Sbahle Mpisane, trentatreenne influencer del fitness e personaggio televisivo molto noto in Sudafrica, è stata trovata morta con ferite da arma da taglio a Johannesburg. Le autorità locali hanno avviato le indagini per chiarire la dinamica dell'accaduto e risalire ai responsabili del crimine.",
-      "keyPoints": [
-        "La vittima aveva 33 anni ed era nota nel fitness",
-        "Corpo trovato con ferite da taglio a Johannesburg",
-        "Forze dell'ordine al lavoro sulle tracce dell'assassino"
-      ],
+      "importance": 86,
+      "isShocking": true,
       "readTime": "2 min",
       "source": "BBC News",
+      "publishedAt": "25 Dic • 12:45",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "nexi-incidente-informatico-transazioni",
+      "title": "Nexi fa chiarezza sull'incidente informatico: coinvolte solo 42 mila transazioni",
+      "summary": "L'azienda leader nei pagamenti digitali rassicura gli utenti dopo l'accesso non autorizzato ai propri sistemi. Già informati tutti i clienti interessati dalla sottrazione parziale dei dati.",
+      "details": "A seguito della rilevazione di un accesso informatico non autorizzato ai propri database, Nexi ha diramato una nota ufficiale per circoscrivere l'impatto dell'incidente. L'azienda ha confermato che la violazione ha riguardato esclusivamente 42 mila transazioni di pagamento, assicurando che tutti i clienti coinvolti sono stati tempestivamente avvisati.",
+      "keyPoints": [
+        "Accesso non autorizzato isolato a uno dei sistemi aziendali",
+        "Coinvolte 42 mila transazioni di pagamento",
+        "Clienti interessati già contattati direttamente da Nexi"
+      ],
+      "category": "economia",
+      "importance": 82,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "25 Dic • 11:20",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html"
+    },
+    {
+      "id": "wembanyama-spettacolare-nba-san-antonio-new-york",
+      "title": "NBA, show di Wembanyama: San Antonio sbanca New York con 41 punti del fenomeno francese",
+      "summary": "Prestazione memorabile della stella degli Spurs sul parquet del Madison Square Garden. Ai campioni in carica non sono bastati i 32 punti realizzati da un ottimo Jalen Brunson.",
+      "details": "Victor Wembanyama ha regalato una notte di pallacanestro straordinaria guidando i San Antonio Spurs alla vittoria in trasferta contro New York. Il lungo francese ha dominato la scatola statistica chiudendo con ben 41 punti personali, vanificando la splendida prova di Jalen Brunson, fermatosi a quota 32 per i padroni di casa.",
+      "keyPoints": [
+        "Wembanyama protagonista assoluto con 41 punti messi a referto",
+        "Vittoria di prestigio per San Antonio al Madison Square Garden",
+        "Inutili per New York i 32 punti siglati da Jalen Brunson"
+      ],
+      "category": "sport",
+      "subCategory": "generale",
+      "importance": 79,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "25 Dic • 10:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/25/nba-san-antonio-sbanca-new-york-con-41-punti-wembanyama_d324ddb8-7b46-4b95-9b8d-572e7edbecd6.html"
+    },
+    {
+      "id": "bonucci-rifiuta-panchina-lecce-resta-azzurro",
+      "title": "Leonardo Bonucci rifiuta la panchina del Lecce e sceglie di proseguire in Nazionale",
+      "summary": "L'ex difensore della Juventus ha deciso di declinare l'offerta salentina per continuare il proprio percorso nello staff tecnico azzurro come assistente del commissario tecnico Mancini.",
+      "details": "Niente esordio da allenatore capo in Serie A per Leonardo Bonucci in questa fase della stagione. L'ex centrale della Nazionale ha scelto di declinare la proposta ricevuta dal Lecce per rimanere focalizzato sul proprio ruolo federale, continuando a lavorare a stretto contatto con il ct Roberto Mancini all'interno dello staff azzurro.",
+      "keyPoints": [
+        "Rifiutata la proposta per la panchina del Lecce",
+        "Conferma dell'impegno nello staff tecnico della Nazionale italiana",
+        "Prosegue la collaborazione in azzurro con il ct Mancini"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "importance": 75,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
       "publishedAt": "25 Dic • 09:30",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "location": {
-        "name": "Johannesburg, Sudafrica",
-        "lat": -26.2041,
-        "lon": 28.0473
-      },
-      "importance": 78,
-      "isShocking": false
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_683a4c83-36b8-44df-b6cd-b0b20ae5f2b7.html"
     },
     {
-      "id": "kanada-richiesta-contanti-cyberattacco",
-      "title": "Canada: cresce la richiesta di contanti dopo l'allerta per possibili cyber-attacchi",
-      "summary": "Ottawa consiglia ai residenti di tenere scorte di denaro liquido per fronteggiare eventuali blackout digitali nei servizi bancari.",
-      "details": "A seguito di un'allerta ufficiale diramata in Canada riguardo alla vulnerabilità delle infrastrutture digitali, molti cittadini si sono precipitati agli sportelli per prelevare contanti. La misura preventiva mirava a tutelare la popolazione da potenziali interruzioni improvvise dei pagamenti elettronici e dell'online banking.",
+      "id": "tennis-beffa-natale-zhang-australian-open",
+      "title": "Beffa di Natale per Zhang: niente Australian Open perché l'agente dimentica l'iscrizione",
+      "summary": "Clamoroso errore burocratico per il tennista cinese, escluso dal torneo dello Slam australiano. Inutile il disperato tentativo di ottenere una deroga straordinaria dagli organizzatori.",
+      "details": "Una distrazione clamorosa costa cara al tennista cinese Zhang, costretto a saltare i prossimi Australian Open a causa di una dimenticanza del proprio management. L'agente non ha infatti provveduto nei termini all'iscrizione ufficiale al torneo e gli organizzatori hanno respinto la richiesta tardiva di una deroga eccezionale.",
       "keyPoints": [
-        "Avviso governativo per possibili interruzioni digitali",
-        "Aumento improvviso delle richieste di contante",
-        "Timori per la tenuta dei servizi bancari online"
+        "Mancata iscrizione agli Australian Open per un errore dell'agente",
+        "Respinta dai funzionari la richiesta di deroga straordinaria",
+        "Pesante danno d'immagine e sportivo per il tennista cinese"
       ],
+      "category": "sport",
+      "subCategory": "tennis",
+      "importance": 73,
+      "isShocking": false,
       "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "25 Dic • 13:20",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "25 Dic • 09:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/25/tennisbeffa-natale-zhang-niente-australian-open-perche-agente-si-scorda-iscriverlo_6c641eac-f47b-46a9-80dd-a8b53dc1030a.html"
+    },
+    {
+      "id": "anthropic-restrizioni-ricerca-intelligenza-artificiale",
+      "title": "Anthropic introdurrà nuove restrizioni nella ricerca con l'intelligenza artificiale",
+      "summary": "La stretta preventiva arriverà a partire dalla prossima versione del modello di linguaggio Opus, con l'obiettivo di limitare utilizzi impropri e rischi legati alla sicurezza digitale.",
+      "details": "La società Anthropic ha annunciato l'implementazione di rigidi controlli e limitazioni nelle funzioni di ricerca avanzata dei suoi sistemi di intelligenza artificiale. La modifica sarà effettiva a partire dal rilascio della nuova versione del modello Opus, segnando un giro di vite normativo da parte dei leader del settore tech.",
+      "keyPoints": [
+        "Nuove restrizioni operative in arrivo sul modello Opus",
+        "Misure mirate a prevenire usi illeciti o rischiosi dell'IA",
+        "Attenzione crescente dei produttori verso la sicurezza preventiva"
+      ],
+      "category": "scienza-tech",
+      "importance": 83,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "24 Dic • 16:45",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/24/anthropic-introdurra-restrizioni-nella-ricerca-con-lintelligenza-artificiale_590a4061-8487-4376-92c8-c5ad12560593.html"
+    },
+    {
+      "id": "natale-superluna-spettacolare-cielo",
+      "title": "Spettacolo in cielo per le festività: la Superluna di Natale è la più grande dal 2018",
+      "summary": "Alle prime ore del 24 dicembre il nostro satellite ha raggiunto la fase di Luna piena alla minima distanza dalla Terra, regalando un evento astronomico di straordinaria bellezza.",
+      "details": "Gli appassionati di astronomia hanno potuto ammirare una spettacolare Superluna durante la vigilia di Natale. Il fenomeno, culminato alle ore 02:28, ha mostrato il satellite naturale in condizioni di vicinanza eccezionale rispetto al pianeta Terra, risultando la Luna piena più luminosa e imponente visibile dai cieli di tutto il mondo dal 2018.",
+      "keyPoints": [
+        "Culmine del fenomeno registrato alle 02:28 del 24 dicembre",
+        "Minima distanza Terra-Luna per una visibilità eccezionale",
+        "La Superluna di Natale più brillante osservata dal 2018"
+      ],
+      "category": "scienza-tech",
+      "importance": 77,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "24 Dic • 10:30",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html"
+    },
+    {
+      "id": "mostre-natale-arte-pescara-napoli",
+      "title": "Da Hayez a Banksy e Stampone: le grandi mostre d'arte illuminano le festività natalizie",
+      "summary": "Da Pescara con il collettivo Claire Fontaine fino a Napoli con il dialogo tra Longobardi e Gemito, l'offerta culturale italiana offre percorsi imperdibili tra classico e contemporaneo.",
+      "details": "Il panorama artistico italiano si arricchisce di esposizioni di altissimo profilo per le festività di fine anno. A Pescara spicca l'installazione del collettivo Claire Fontaine, mentre a Napoli le sale museali accolgono un suggestivo confronto visivo tra la scultura di Vincenzo Gemito e la pittura contemporanea di Nino Longobardi, affiancando i grandi maestri storici.",
+      "keyPoints": [
+        "Installazioni del collettivo Claire Fontaine in esposizione a Pescara",
+        "Dialogo artistico tra Gemito e Longobardi nei musei di Napoli",
+        "Ampia offerta culturale che unisce i classici all'arte contemporanea"
+      ],
+      "category": "cronaca",
+      "importance": 65,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "23 Dic • 17:00",
+      "url": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html"
+    },
+    {
+      "id": "roberto-vecchioni-torna-teatro-tour-marzo",
+      "title": "Roberto Vecchioni torna a grande richiesta nei teatri: il nuovo tour al via dal 18 marzo",
+      "summary": "La partenza fissata dal teatro di Modena. Al centro del nuovo spettacolo musicale e culturale c'è il concetto del sogno inteso come atto di resistenza, desiderio e condivisione.",
+      "details": "Il Professor Roberto Vecchioni è pronto a riabbracciare il suo pubblico con una nuova e intensa tournée teatrale che prenderà il via il prossimo 18 marzo da Modena. Lo spettacolo metterà al centro della narrazione il valore del sogno come strumento di resistenza umana, unendo riflessioni poetiche e grandi successi discografici.",
+      "keyPoints": [
+        "Inizio del tour teatrale fissato per il 18 marzo a Modena",
+        "Il sogno come tema centrale di resistenza e condivisione",
+        "Unione di musica d'autore e narrazione culturale"
+      ],
+      "category": "cronaca",
+      "importance": 68,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "24 Dic • 15:10",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/roberto-vecchioni-torna-a-teatro-dal-18-marzo-in-tour_68f3cc57-b9e0-4dc2-a3bb-3b1411a3d5a0.html"
+    },
+    {
+      "id": "greccio-otto-appuntamenti-ottocento-anni-presepe",
+      "title": "Greccio celebra ottocento anni di storia: otto appuntamenti per la culla del primo presepe",
+      "summary": "Nel Natale che celebra gli ottola anni trascorsi dall'opera di San Francesco, il borgo laziale torna a vivere la rievocazione della tradizione che ha cambiato per sempre la festività.",
+      "details": "Il borgo di Greccio si trasforma nel cuore pulsante delle celebrazioni storiche per il giubileo francescano del presepe. Con un calendario fitto di otto appuntamenti culturali e religiosi, la località ricorda l'invenzione della prima nativita vivente al mondo ideata da San Francesco nel 1223, rinnovando un simbolo universale di pace.",
+      "keyPoints": [
+        "Celebrazione degli 800 anni dalla creazione del primo presepe",
+        "Otto eventi principali organizzati nel borgo medievale di Greccio",
+        "Rievocazione storica nel solco della tradizione francescana"
+      ],
+      "category": "cronaca",
+      "importance": 63,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "23 Dic • 14:30",
+      "url": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html"
+    },
+    {
+      "id": "follemente-capitolo-ii-paolo-genovese-cinema",
+      "title": "Paolo Genovese torna sul set: 'FolleMente Capitolo II' nei cinema dal 25 febbraio",
+      "summary": "Diffuse sui social e su YouTube le prime immagini ufficiali dal set del nuovo atteso film del regista. L'uscita nelle sale cinematografiche italiane è programmata per fine febbraio.",
+      "details": "Cresce l'attesa per il ritorno sul grande schermo del regista Paolo Genovese con il suo nuovo progetto cinematografico intitolato 'FolleMente Capitolo II'. Attraverso i canali social ufficiali e la piattaforma YouTube sono state pubblicate le prime clip esclusive dal set, svelando le prime atmosfere del film in arrivo in sala il 25 febbraio.",
+      "keyPoints": [
+        "Rilascio ufficiale nelle sale cinematografiche il 25 febbraio",
+        "Pubblicazione delle prime immagini e clip dal set su YouTube",
+        "Nuovo capitolo cinematografico firmato da Paolo Genovese"
+      ],
+      "category": "cronaca",
+      "importance": 60,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "24 Dic • 12:00",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/follemente-capitolo-ii-di-paolo-genovese-al-cinema-dal-25-febbraio_13b4b56b-257d-40fa-8855-7524750bcc1b.html"
+    },
+    {
+      "id": "jake-paul-sconfitto-ko-doumbe-pugilato",
+      "title": "Pugilato, pesante ko per Jake Paul: il popolare youtuber steso da Doumbé al sesto round",
+      "summary": "Seconda sconfitta consecutiva sul ring per il ventinovenne americano, battuto nettamente per knock-out tecnico nel corso di un incontro combattuto ad alti ritmi.",
+      "details": "La carriera pugilistica di Jake Paul subisce un duro arresto sul ring. Lo Youtuber americano è stato infatti steso per KO tecnico al sesto round dal rivale Doumbé, subendo la seconda battuta d'arresto consecutiva in pochi mesi e dimostrando i limiti tecnici accumulati finora nella sua esperienza nella boxe professionistica.",
+      "keyPoints": [
+        "Sconfitta per knock-out tecnico alla sesta ripresa",
+        "Secondo stop consecutivo nella carriera di Jake Paul",
+        "Vittoria convincente e autoritaria ottenuta da Doumbé"
+      ],
+      "category": "sport",
+      "subCategory": "generale",
+      "importance": 70,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "25 Dic • 08:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/pugilatoterribile-ko-per-jake-paul-pugile-youtuber-steso-da-doumbe-al-sesto-round_7737ade7-0ed5-4c70-b223-4abac473ffbc.html"
+    },
+    {
+      "id": "jurgen-klopp-nuova-vita-peso-capelli",
+      "title": "La nuova vita di Jurgen Klopp: 'Ho perso 20 chili e mi sono rifatto denti e capelli'",
+      "summary": "L'ex allenatore tedesco racconta il suo percorso di rinnovamento personale e fisico, sottolineando l'importanza di godersi la vita e rimanere attivi anche dopo l'addio alla panchina.",
+      "details": "In una lunga intervista incentrata sul suo benessere personale, Jurgen Klopp ha svelato dettagli inediti sulla sua trasformazione fisica dopo l'uscita dal mondo del calcio attivo. Il tecnico tedesco ha ammesso di aver perso venti chili e di essersi sottoposto a interventi estetici a denti e capelli, rivendicando la serenità ritrovata.",
+      "keyPoints": [
+        "Perdita di 20 kg nel percorso di trasformazione personale",
+        "Interventi estetici mirati a denti e capelli",
+        "Riflessione sull'importanza del benessere dopo la panchina"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "importance": 72,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "25 Dic • 08:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/calcio-la-nuova-vita-di-jurgen-klopp-perso-20-kg-e-mi-sono-rifatto-denti-e-capelli_fa3a2652-f18d-4dce-816e-e1cc6df1b356.html"
+    },
+    {
+      "id": "sci-azzurre-coppa-mondo-gosau",
+      "title": "Sci alpino, le sciatrici azzurre convocate per l'inedita tappa di Coppa del Mondo a Gosau",
+      "summary": "La squadra nazionale femminile è pronta a scendere in pista sulle nevi austriache per affrontare le gare di slalom gigante e slalom speciale.",
+      "details": "Il circuito di Coppa del Mondo di sci alpino fa tappa per la prima volta nella località di Gosau. Gli stp tecnici della nazionale italiana hanno sciolto le riserve sulle convocate azzurre che prenderanno parte alle competizioni tra le porte larghe del gigante e i pali stretti dello slalom speciale.",
+      "keyPoints": [
+        "Inedita tappa del massimo circuito internazionale a Gosau",
+        "Confermate le convocate azzurre per gigante e slalom",
+        "Massima concentrazione della squadra per le gare tecniche"
+      ],
+      "category": "sport",
+      "subCategory": "generale",
+      "importance": 64,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "25 Dic • 07:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/sci-le-azzurre-per-linedita-tappa-di-coppa-del-mondo-a-gosau_7eb0c057-875b-4bad-8f6c-720184d4f293.html"
+    },
+    {
+      "id": "spacex-starlink-restrizioni-ucraina-inchiesta",
+      "title": "SpaceX illustra al Congresso le restrizioni applicate alla rete Starlink in Ucraina",
+      "summary": "La società aerospaziale ha confermato che l'Aeronautica militare statunitense ha condiviso e approvato le limitazioni imposte all'uso delle comunicazioni per i droni militari ucraini.",
+      "details": "Nel corso di un'audizione parlamentare richiesta dalle commissioni congressuali, i dirigenti di SpaceX hanno fornito dettagli tecnici sulle limitazioni d'uso del servizio satellitare Starlink nei territori ucraini. L'azienda ha precisato che ogni restrizione operativa sulle comunicazioni dei droni è stata concordata con i vertici militari di Washington.",
+      "keyPoints": [
+        "Audizione e chiarimenti richiesti dal Congresso statunitense",
+        "Conferma del coordinamento con l'Aeronautica militare Usa",
+        "Limitazioni mirate all'uso operativo dei droni militari"
+      ],
+      "category": "scienza-tech",
+      "importance": 78,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "24 Dic • 13:15",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+      "id": "bepicolombo-missione-mercurio-ostacoli-complessita",
+      "title": "Missione spaziale Bepicolombo: la sonda europea affronta nuovi ostacoli tecnici",
+      "summary": "Il mancato sgancio dello scudo solare rischia di influenzare parzialmente i rendimenti scientifici della complessa missione planetaria diretta verso il pianeta Mercurio.",
+      "details": "La sonda congiunta Europa-Giappone Bepicolombo ha incontrato un nuovo imprevisto durante il suo lungo viaggio di avvicinamento a Mercurio. Un problema tecnico legato al mancato distacco dello scudo termico solare sta impegnando i tecnici del controllo missione, sebbene si stimi un impatto limitato sui futuri dati scientifici raccolti.",
+      "keyPoints": [
+        "Problema tecnico legato al mancato sgancio dello scudo solare",
+        "Complessità elevata della missione interplanetaria verso Mercurio",
+        "Impatto stimato come limitato sulle rilevazioni scientifiche"
+      ],
+      "category": "scienza-tech",
+      "importance": 74,
+      "isShocking": false,
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "24 Dic • 11:00",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+    },
+    {
+      "id": "demand-for-cash-canada-cyber-attack",
+      "title": "Canada, boom di richieste di contanti dopo l'allarme per potenziali attacchi informatici",
+      "summary": "Molti cittadini hanno segnalato difficoltà nel prelievo di denaro dopo che Ottawa ha raccomandato di tenere riserve cartacee per prevenire disservizi bancari digitali.",
+      "details": "La popolazione canadese si è riversata agli sportelli bancari e ai bancomat per prelevare denaro contante in seguito a un'esplicita allerta delle autorità governative. Ottawa aveva invitato i residenti a premunirsi di fondi fisici per fronteggiare eventuali interruzioni dei sistemi di pagamento online causate da minacce cibernetiche.",
+      "keyPoints": [
+        "Raccomandazione del governo canadese di tenere contanti",
+        "Aumento improvviso delle richieste di prelievo bancario",
+        "Timori legati a possibili blocchi dei canali digitali"
+      ],
       "category": "esteri",
       "location": {
         "name": "Ottawa, Canada",
         "lat": 45.4215,
         "lon": -75.6972
       },
-      "importance": 75,
-      "isShocking": false
-    },
-    {
-      "id": "bangladesh-sheikh-hasina-ritorno",
-      "title": "Bangladesh: l'ex leader deposta annuncia il ritorno, timori di nuove tensioni",
-      "summary": "Sheikh Hasina insiste sulla sua imminente rientro in patria nonostante la condanna a morte per crimini contro l'umanità.",
-      "details": "Nonostante la condanna capitale emessa nei suoi confronti a seguito della caduta del suo esecutivo, Sheikh Hasina ha dichiarato l'intenzione di rientrare in Bangladesh in qualsiasi momento. L'annuncio sta alimentando forti timori tra la popolazione locale riguardo al rischio di nuove ondate di violenza e disordini politici.",
-      "keyPoints": [
-        "L'ex leader condannata a morte per crimini contro l'umanità",
-        "Annuncio di un imminente ritorno nel Paese",
-        "Crescono le preoccupazioni per possibili scontri di piazza"
-      ],
+      "importance": 76,
+      "isShocking": false,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "25 Dic • 11:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "location": {
-        "name": "Dhaka, Bangladesh",
-        "lat": 23.8103,
-        "lon": 90.4125
-      },
-      "importance": 80,
-      "isShocking": false
-    },
-    {
-      "id": "anthropic-restrizioni-ricerca-intelligenza-artificiale",
-      "title": "Anthropic introdurrà restrizioni nella ricerca con l'intelligenza artificiale",
-      "summary": "A partire dalla prossima versione del modello Opus, la società di IA implementerà nuovi limiti operativi per le ricerche.",
-      "details": "Anthropic ha annunciato l'arrivo di restrizioni mirate all'interno delle funzionalità di ricerca basate sui suoi sistemi di intelligenza artificiale. La stretta debutterà con il rilascio del nuovo modello Opus, segnando un ulteriore passo verso la regolamentazione autonoma nell'uso di strumenti avanzati di generazione e analisi dati.",
-      "keyPoints": [
-        "Nuove limitazioni in arrivo per le funzioni di ricerca",
-        "Il giro di vite partirà con il modello Opus"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "24 Dic • 16:30",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/24/anthropic-introdurra-restrizioni-nella-ricerca-con-lintelligenza-artificiale_590a4061-8487-4376-92c8-c5ad12560593.html",
-      "category": "scienza-tech",
-      "importance": 81,
-      "isShocking": false
-    },
-    {
-      "id": "natale-superluna-spettacolare",
-      "title": "Natale con la Superluna più spettacolare dal 2018",
-      "summary": "Nelle prime ore del 24 dicembre il cielo notturno ha regalato lo spettacolo della Luna piena alla minima distanza dalla Terra.",
-      "details": "Gli appassionati di astronomia hanno potuto ammirare una Superluna d'eccezione nelle prime ore della vigilia di Natale. Si tratta del fenomeno di Luna piena più luminoso e ravvicinato registrato dal 2018, visibile in condizioni ottimali in molte regioni italiane e internazionali.",
-      "keyPoints": [
-        "Picco massimo registrato alle 02:28 del 24 dicembre",
-        "La Superluna più vistosa dal 2018"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "24 Dic • 10:00",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
-      "category": "scienza-tech",
-      "importance": 70,
-      "isShocking": false
-    },
-    {
-      "id": "bepicolombo-ostacoli-missione-mercurio",
-      "title": "BepiColombo: un nuovo ostacolo sulla rotta verso Mercurio",
-      "summary": "La complessa missione planetaria europea affronta criticità tecniche dopo il mancato distacco dello scudo termico.",
-      "details": "La sonda BepiColombo, impegnata in uno dei viaggi interplanetari più ambiziosi mai progettati verso Mercurio, ha incontrato una complicazione legata al meccanismo dello scudo solare. Gli ingegneri stanno valutando l'impatto di questo inconveniente sul ritorno scientifico complessivo della missione.",
-      "keyPoints": [
-        "Problemi con il distacco dello scudo solare",
-        "Missione congiunta complessa verso il pianeta Mercurio"
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "25 Dic • 08:00",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "category": "scienza-tech",
-      "importance": 76,
-      "isShocking": false
-    },
-    {
-      "id": "spacex-restrizioni-starlink-ucraina",
-      "title": "SpaceX dettaglia le restrizioni sull'uso di Starlink in Ucraina",
-      "summary": "La società aeroportuale chiarisce al Congresso i dettagli operativi e i limiti imposti alle comunicazioni dei droni.",
-      "details": "In risposta alle richieste di chiarimento arrivate dal Congresso statunitense, SpaceX ha illustrato le motivazioni dietro le limitazioni applicate al sistema Starlink in territorio ucraino. L'azienda ha precisato che tali limitazioni sono state concordate anche con il coinvolgimento delle autorità militari statunitensi.",
-      "keyPoints": [
-        "Inchiesta del Congresso sulle restrizioni di Starlink",
-        "Accordo con le autorità militari USA per l'uso strategico"
-      ],
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "25 Dic • 07:30",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "category": "scienza-tech",
-      "importance": 79,
-      "isShocking": false
-    },
-    {
-      "id": "mostre-natale-hayez-banksy-stampone",
-      "title": "Le mostre di Natale, da Hayez a Banksy e Stampone",
-      "summary": "Panoramica sugli eventi d'arte e cultura in Italia durante le festività, tra Pescara e Napoli.",
-      "details": "Il panorama artistico italiano offre diverse tappe imperdibili per le vacanze natalizie. A Pescara spicca l'installazione del collettivo Claire Fontaine, mentre a Napoli va in scena un suggestivo dialogo visivo tra le opere di Longobardi e Gemito, affiancate ai grandi classici della pittura.",
-      "keyPoints": [
-        "Installazioni del collettivo Claire Fontaine a Pescara",
-        "Dialogo artistico tra Longobardi e Gemito a Napoli"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "23 Dic • 14:00",
-      "url": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html",
-      "category": "cronaca",
-      "importance": 60,
-      "isShocking": false
-    },
-    {
-      "id": "roberto-vecchioni-torna-teatro-tour",
-      "title": "Roberto Vecchioni torna a teatro: dal 18 marzo al via il nuovo tour",
-      "summary": "Il celebre cantautore riparte da Modena con uno spettacolo incentrato sul valore del sogno come atto di resistenza.",
-      "details": "Roberto Vecchioni è pronto a tornare sul palco con una tournée teatrale che debutterà il prossimo 18 marzo a Modena. Al centro del nuovo progetto musicale e culturale ci sarà il concetto del sogno inteso come motore di condivisione, desiderio e resistenza civile.",
-      "keyPoints": [
-        "Partenza del tour fissata a Modena il 18 marzo",
-        "Tematiche incentrate sul sogno e sulla resistenza"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "24 Dic • 11:15",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/roberto-vecchioni-torna-a-teatro-dal-18-marzo-in-tour_68f3cc57-b9e0-4dc2-a3bb-3b1411a3d5a0.html",
-      "category": "cronaca",
-      "importance": 65,
-      "isShocking": false
-    },
-    {
-      "id": "greccio-primo-presepe-mondo-ottocento-anni",
-      "title": "Otto appuntamenti a Greccio per gli ottocento anni del primo presepe",
-      "summary": "Nel cuore dell'Umbria si celebrano le origini della tradizione natalizia istituita da San Francesco.",
-      "details": "In occasione del cinquecentenario e degli 800 anni trascorsi dalla creazione del primo presepe vivente della storia ad opera di San Francesco, il borgo di Greccio ospita un ciclo speciale di otto appuntamenti culturali e rievocativi per riscoprire la tradizione.",
-      "keyPoints": [
-        "Celebrazioni per gli ottocento anni del presepe",
-        "Otto appuntamenti culturali nel borgo di Greccio"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "23 Dic • 12:30",
-      "url": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html",
-      "category": "cronaca",
-      "importance": 62,
-      "isShocking": false
-    },
-    {
-      "id": "paolo-genovese-follemente-capitolo-ii",
-      "title": "'FolleMente Capitolo II' di Paolo Genovese al cinema dal 25 febbraio",
-      "summary": "Rilasciate le prime immagini dal set del nuovo progetto cinematografico firmato dal regista romano.",
-      "details": "A pochi giorni dall'annuncio, i canali social e YouTube hanno svelato le prime sequenze ufficiali dal set di 'FolleMente Capitolo II'. Il film, diretto da Paolo Genovese, arriverà nelle sale cinematografiche italiane a partire dal prossimo 25 febbraio.",
-      "keyPoints": [
-        "Uscita in sala fissata per il 25 febbraio",
-        "Prime immagini diffuse sui canali social ufficiali"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "24 Dic • 15:20",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/follemente-capitolo-ii-di-paolo-genovese-al-cinema-dal-25-febbraio_13b4b56b-257d-40fa-8855-7524750bcc1b.html",
-      "category": "cronaca",
-      "importance": 64,
-      "isShocking": false
-    },
-    {
-      "id": "nba-san-antonio-new-york-wembanyama",
-      "title": "Nba: San Antonio sbanca New York grazie a 41 punti di Wembanyama",
-      "summary": "Prestazione monstre del fuoriclasse francese che trascina i suoi al successo in trasferta contro i campioni in carica.",
-      "details": "Notte da ricordare per San Antonio nella regular season NBA. Sulla pista di New York, Victor Wembanyama ha messo a referto ben 41 punti, vanificando i 32 realizzati da Jalen Brunson e regalando alla propria squadra una vittoria di grande prestigio.",
-      "keyPoints": [
-        "Wembanyama protagonista assoluto con 41 punti",
-        "Inutili per i padroni di casa i 32 punti di Jalen Brunson"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "25 Dic • 08:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/25/nba-san-antonio-sbanca-new-york-con-41-punti-wembanyama_d324ddb8-7b46-4b95-9b8d-572e7edbecd6.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "importance": 77,
-      "isShocking": false
-    },
-    {
-      "id": "bonucci-rifiuta-panchina-lecce-resta-nazionale",
-      "title": "Leonardo Bonucci rifiuta la proposta del Lecce e resta in Nazionale",
-      "summary": "L'ex difensore della Juventus prosegue il proprio percorso nello staff tecnico azzurro come assistente del ct Mancini.",
-      "details": "Leonardo Bonucci ha sciolto le riserve sul proprio futuro professionale, declinando l'offerta pervenuta per la panchina del Lecce. L'ex centrale difensivo ha scelto di continuare l'esperienza al fianco della Nazionale italiana, confermando il suo ruolo di collaboratore tecnico dello staff federale.",
-      "keyPoints": [
-        "Rifiutata l'offerta di panchina pervenuta dal Lecce",
-        "Conferma nel ruolo di assistente in Nazionale"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "25 Dic • 11:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-nazionale_683a4c83-36b8-44df-b6cd-b0b20ae5f2b7.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "importance": 72,
-      "isShocking": false
-    },
-    {
-      "id": "jake-paul-ko-doumbe-pugilato",
-      "title": "Pugilato: pesante ko per Jake Paul, steso da Doumbé al sesto round",
-      "summary": "Seconda sconfitta consecutiva per il popolare youtuber americano, battuto nettamente sul ring.",
-      "details": "Serata amara per lo youtuber e pugile americano Jake Paul, sconfitto per knock-out tecnico alla sesta ripresa dal più esperto avversario Doumbé. Per il ventinovenne statunitense si tratta del secondo stop consecutivo nella sua carriera professionistica sul ring.",
-      "keyPoints": [
-        "Sconfitta per KO tecnico alla sesta ripresa",
-        "Secondo stop consecutivo nella carriera di Jake Paul"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "25 Dic • 09:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/pugilatoterribile-ko-per-jake-paul-pugile-youtuber-steso-da-doumbe-al-sesto-round_7737ade7-0ed5-4c70-b223-4abac473ffbc.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "importance": 74,
-      "isShocking": false
-    },
-    {
-      "id": "tennis-beffa-natale-zhang-australian-open",
-      "title": "Tennis: beffa di Natale per Zhang, niente Australian Open per una dimenticanza",
-      "summary": "Il tennista cinese costretto a saltare il torneo dello Slam a causa di un errore del proprio agente nella fase d'iscrizione.",
-      "details": "Incredibile disattenzione nel circuito tennistico professionistico: il giocatore cinese Zhang dovrà rinunciare alla partecipazione agli Australian Open poiché il suo agente ha dimenticato di iscriverlo nei termini previsti. Inutili i successivi tentativi di ottenere una deroga eccezionale dagli organizzatori.",
-      "keyPoints": [
-        "Mancata iscrizione causata da un errore dell'agente",
-        "Respinta la richiesta di deroga eccezionale al torneo"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "25 Dic • 12:15",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/25/tennisbeffa-natale-zhang-niente-australian-open-perche-agente-si-scorda-iscriverlo_6c641eac-f47b-46a9-80dd-a8b53dc1030a.html",
-      "category": "sport",
-      "subCategory": "tennis",
-      "importance": 73,
-      "isShocking": false
-    },
-    {
-      "id": "sci-azzurre-coppa-mondo-gosau",
-      "title": "Sci: le sciatrici azzurre convocate per la tappa di Coppa del Mondo a Gosau",
-      "summary": "La squadra italiana si prepara per i prossimi appuntamenti agonistici tra le nevi della località austriaca.",
-      "details": "La federazione di sci ha diramato le convocazioni ufficiali della squadra femminile italiana in vista dell'inedita tappa di Coppa del Mondo in programma a Gosau. Le atlete azzurre saranno impegnate nelle prove tecniche di slalom e gigante.",
-      "keyPoints": [
-        "Convocate le atlete azzurre per la tappa di Gosau",
-        "Impegni ufficiali in slalom e gigante"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "25 Dic • 13:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/sci-le-azzurre-per-linedita-tappa-di-coppa-del-mondo-a-gosau_7eb0c057-875b-4bad-8f6c-720184d4f293.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "importance": 66,
-      "isShocking": false
+      "publishedAt": "25 Dic • 15:30",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
     }
   ]
 }
