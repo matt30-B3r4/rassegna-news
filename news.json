@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T20:58:00.220498+01:00",
-  "editionLabel": "Aggiornato 26/12/2026 • 20:58",
+  "updatedAt": "2026-12-27T05:44:13.660998+01:00",
+  "editionLabel": "Aggiornato 27/12/2026 • 05:44",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,468 +271,351 @@
   },
   "articles": [
     {
-      "id": "addio-a-luciana-arrighi",
+      "id": "addio-a-luciana-arrighi-regina-della-scenografia-storica",
       "title": "Addio a Luciana Arrighi, regina della scenografia storica",
-      "category": "cronaca",
-      "subCategory": null,
-      "summary": "Si è spenta Luciana Arrighi, celebre scenografa di origini italiane vincitrice di un premio Oscar per il capolavoro 'Casa Howard'.",
-      "details": "Il mondo del cinema piange la scomparsa di Luciana Arrighi, figura di spicco della scenografia internazionale. Nel corso della sua straordinaria carriera ha ottenuto tre candidature agli Academy Awards, conquistando l'ambita statuetta per il film 'Casa Howard'. La sua visione artistica ha definito l'estetica di numerose produzioni storiche memorabili.",
+      "summary": "Si è spenta Luciana Arrighi, celebre scenografa di origini italiane. Tre candidature e un prestigioso premio Oscar vinto per il film Casa Howard.",
+      "details": "Il mondo del cinema piange la scomparsa di Luciana Arrighi, figura monumentale della scenografia internazionale. Nel corso della sua straordinaria carriera ha firmato le ambientazioni di capolavori cinematografici indimenticabili, conquistando l'Academy Award e lasciando un segno indelebile nella storia del cinema mondiale grazie alla sua meticolosa ricostruzione storica e al talento visivo.",
       "keyPoints": [
-        "Vincitrice del premio Oscar per 'Casa Howard'",
+        "Vincitrice di un premio Oscar per Casa Howard",
         "Tre candidature complessive agli Academy Awards",
-        "Protagonista della scenografia storica internazionale"
+        "Maestra indiscussa della scenografia cinematografica"
       ],
+      "category": "cronaca",
+      "isShocking": false,
       "importance": 78,
-      "isShocking": false,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "26 Dic • 10:00",
-      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/26/addio-a-luciana-arrighi-regina-della-scenografia-storica_4d7c565a-e202-4ffc-8217-28c9ff38244f.html",
-      "location": null
+      "publishedAt": "26 Dic • 18:30",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/26/addio-a-luciana-arrighi-regina-della-scenografia-storica_4d7c565a-e202-4ffc-8217-28c9ff38244f.html"
     },
     {
-      "id": "natale-superluna-spettacolare",
-      "title": "Natale con la Superluna più spettacolare dal 2018",
-      "category": "scienza-tech",
-      "subCategory": null,
-      "summary": "Il cielo di Natale ha regalato uno spettacolo astronomico straordinario con la Superluna piena alla minima distanza dalla Terra.",
-      "details": "Gli appassionati di astronomia hanno potuto ammirare una spettacolare Superluna durante le festività natalizie. Il fenomeno si è perfezionato nelle prime ore del 24 dicembre, offrendo un disco lunare di dimensioni apparenti superiori alla media e una luminosità particolarmente intensa, la più suggestiva registrata dall'anno 2018.",
+      "id": "il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo",
+      "title": "Il Natale com'era e come è: l'evoluzione delle feste tra tradizione e modernità",
+      "summary": "Analisi delle nuove abitudini degli italiani per le festività natalizie. Dai regali ai pranzi, come sono cambiati i trend della celebrazione.",
+      "details": "Le festività natalizie continuano a trasformarsi sotto la spinta di nuove abitudini sociali e digitali. Un'indagine approfondita mostra come siano mutate le consuetudini legate ai regali, ai grandi pranzi in famiglia e alle decorazioni, bilanciando il desiderio di mantenere vive le radici tradizionali con la ricerca di maggiore praticità e sostenibilità.",
       "keyPoints": [
-        "Picco massimo registrato il 24 dicembre alle ore 02:28",
-        "Minima distanza Terra-Luna per questa configurazione",
-        "La più imponente e luminosa dal 2018"
+        "Cambiamento nei trend di acquisto e regali",
+        "Nuove modalità di organizzazione dei pranzi",
+        "Bilanciamento tra tradizione e innovazione"
       ],
+      "category": "cronaca",
+      "isShocking": false,
       "importance": 65,
-      "isShocking": false,
       "readTime": "2 min",
       "source": "ANSA.it",
-      "publishedAt": "24 Dic • 08:30",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
-      "location": null
+      "publishedAt": "24 Dic • 10:15",
+      "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html"
     },
     {
-      "id": "zelensky-warning-russian-strikes",
-      "title": "Zelensky avverte su possibili attacchi massicci russi",
-      "category": "esteri",
-      "subCategory": null,
-      "summary": "Il presidente ucraino lancia l'allerta in vista della tregua dopo i recenti raid che hanno colpito Kiev, Zaporizhzhia e Odesa.",
-      "details": "Il presidente ucraino Volodymyr Zelensky ha messo in guardia la popolazione contro il rischio di nuovi raid aerei su larga scala da parte delle forze russe. L'avvertimento giunge a seguito di un attacco a Kiev che ha provocato una vittima e diversi feriti, con ulteriori bombardamenti segnalati nelle regioni di Zaporizhzhia e Odesa.",
+      "id": "hezbollah-top-military-commander-targeted-in-air-strike",
+      "title": "Medio Oriente: raid aereo mirato contro il principale comandante militare di Hezbollah",
+      "summary": "Israele colpisce i vertici militari di Hezbollah in un attacco considerato tra i più significativi dall'insediamento del premier Eisenkot.",
+      "details": "Le tensioni in Medio Oriente registrano una nuova e pericolosa escalation a seguito di un raid aereo mirato condotto da Israele contro il massimo comandante militare di Hezbollah. L'operazione rappresenta l'azione militare più rilevante intrapresa dallo Stato ebraico dall'inizio del mandato del nuovo primo ministro Gadi Eisenkot, alimentando i timori di una più ampia destabilizzazione regionale.",
       "keyPoints": [
-        "Allerta lanciata in vista del prossimo cessate il fuoco",
-        "Raid registrati a Kiev, Zaporizhzhia e Odesa",
-        "Bilancio provvisorio di un morto e tredici feriti nella capitale"
+        "Raid aereo mirato contro i vertici di Hezbollah",
+        "Massima tensione dall'arrivo del premier Eisenkot",
+        "Rischio di un'escalation su scala regionale"
       ],
-      "importance": 92,
-      "isShocking": true,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "26 Dic • 12:15",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Kiev, Ucraina",
-        "lat": 50.4501,
-        "lon": 30.5234
-      }
-    },
-    {
-      "id": "finland-airspace-violation",
-      "title": "La Finlandia accusa la Russia di una nuova violazione dello spazio aereo",
       "category": "esteri",
-      "subCategory": null,
-      "summary": "Il Ministero della Difesa finlandese ha aperto un'inchiesta formale dopo il recente abbattimento di un presunto missile.",
-      "details": "Le autorità di Helsinki hanno confermato una nuova presunta violazione dello spazio aereo nazionale da parte russa. Il ministro della Difesa ha dichiarato che l'episodio viene trattato con estrema serietà, confermando l'apertura immediata di un'indagine tecnica e diplomatica a pochi giorni dall'abbattimento di un bersaglio sospetto.",
-      "keyPoints": [
-        "Aperta un'inchiesta ufficiale dal governo di Helsinki",
-        "Massima allerta dopo recenti incidenti di confine",
-        "Il ministero definisce grave la condotta"
-      ],
-      "importance": 85,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "26 Dic • 11:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Helsinki, Finlandia",
-        "lat": 60.1699,
-        "lon": 24.9384
-      }
-    },
-    {
-      "id": "turkey-hamas-chief-protection",
-      "title": "La Turchia pone il leader di Hamas sotto protezione",
-      "category": "esteri",
-      "subCategory": null,
-      "summary": "Ankara avrebbe offerto riparo a Khalil al-Hayya dopo aver intercettato tracciati di presunti piani d'attacco israeliani.",
-      "details": "Secondo quanto riferito da fonti palestinesi alla BBC, i servizi di sicurezza turchi avrebbero preso sotto la propria protezione il dirigente di Hamas Khalil al-Hayya. La decisione sarebbe maturata in seguito all'intercettazione di messaggi segreti che indicavano un complotto mirato all'eliminazione dei leader del gruppo presenti sul territorio turco.",
-      "keyPoints": [
-        "Protezione accordata ad Ankara a Khalil al-Hayya",
-        "Rilevati messaggi su un presunto complotto israeliano",
-        "Conferme giunte da fonti diplomatiche palestinesi"
-      ],
-      "importance": 80,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "26 Dic • 09:45",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Ankara, Turchia",
-        "lat": 39.9334,
-        "lon": 32.8597
-      }
-    },
-    {
-      "id": "hezbollah-protests-beirut",
-      "title": "Nuove proteste di Hezbollah bloccano l'aeroporto di Beirut",
-      "category": "esteri",
-      "subCategory": null,
-      "summary": "Disagi per i viaggiatori e strade sbaragliate nella capitale libanese dopo la pausa natalizia, in un clima di forte tensione politica.",
-      "details": "La situazione in Libano torna a surriscaldarsi con la ripresa delle proteste organizzate da Hezbollah nei pressi dello scalo aeroportuale di Beirut. I manifestanti hanno bloccato le arterie stradali principali costringendo i viaggiatori a lunghi tratti a piedi con i bagagli, aggravando lo scontro istituzionale in corso da mesi.",
-      "keyPoints": [
-        "Strade bloccate e disagi per i passeggeri all'aeroporto",
-        "Ripresa delle proteste dopo la tregua delle festività",
-        "Tensione elevata tra il movimento e il governo libanese"
-      ],
-      "importance": 76,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "26 Dic • 14:20",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "location": {
         "name": "Beirut, Libano",
         "lat": 33.8938,
         "lon": 35.5018
-      }
+      },
+      "isShocking": true,
+      "importance": 95,
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "26 Dic • 21:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "crowd-crush-nigeria",
-      "title": "Tragedia in Nigeria: calca mortale per cibo e doni",
-      "category": "esteri",
-      "subCategory": null,
-      "summary": "Una drammatica ressa in un centro di distribuzione provoca decine di vittime, bissando un incidente analogo avvenuto nel sud del Paese.",
-      "details": "Un tragico bilancio di ventuno morti si registra in Nigeria a causa di una calca incontrollata generatasi tra la folla in attesa di ricevere generi alimentari e regali natalizi. L'episodio drammatico si è verificato a poca distanza da un analogo incidente avvenuto nel sud del Paese solo ventiquattro ore prima, sollevando polemiche sulla sicurezza degli eventi.",
+      "id": "zelensky-warns-of-potential-massive-russian-strikes",
+      "title": "Guerra in Ucraina: Zelensky lancia l'allarme per possibili massicci raid russi",
+      "summary": "Il presidente ucraino avverte la popolazione dopo i recenti attacchi su Kiev e altre città, mentre si discute della prossima tregua.",
+      "details": "Il presidente ucraino Volodymyr Zelensky ha messo in guardia il Paese contro il rischio di nuovi e massicci attacchi missilistici da parte delle forze russe in vista del prossimo cessate il fuoco. L'avvertimento giunge a seguito di una serie di raid che hanno colpito la capitale Kiev, Odesa e Zaporizhzhia, provocando vittime e gravi danni alle infrastrutture civili.",
       "keyPoints": [
-        "Ventuno vittime accertate nella calca",
-        "Folla in attesa di aiuti alimentari e doni festivi",
-        "Secondo incidente mortale consecutivo nel Paese africano"
+        "Allerta massima per possibili attacchi missilistici",
+        "Raid registrati a Kiev, Odesa e Zaporizhzhia",
+        "Tensioni crescenti in vista della tregua"
       ],
+      "category": "esteri",
+      "location": {
+        "name": "Kiev, Ucraina",
+        "lat": 50.4501,
+        "lon": 30.5234
+      },
+      "isShocking": true,
       "importance": 90,
-      "isShocking": true,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "26 Dic • 15:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "location": {
-        "name": "Abuja, Nigeria",
-        "lat": 9.0765,
-        "lon": 7.3986
-      }
+      "publishedAt": "26 Dic • 19:40",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "boko-haram-kills-chad-soldiers",
-      "title": "Assalto di Boko Haram in Ciad, uccisi 56 soldati",
+      "id": "finland-accuses-russia-of-new-airspace-violation",
+      "title": "La Finlandia accusa la Russia di una nuova violazione dello spazio aereo",
+      "summary": "Helsinki apre un'indagine formale dopo l'ennesima presunta intrusione nei cieli nazionali, pochi giorni dopo l'abbattimento di un missile.",
+      "details": "Il governo finlandese ha espresso forte preoccupazione per una nuova presunta violazione dello spazio aereo nazionale da parte di velivoli russi. Il ministero della Difesa ha confermato l'apertura immediata di un'inchiesta ufficiale, trattando l'incidente con la massima gravità, a pochi giorni di distanza dall'episodio in cui è stato intercettato e abbattuto un missile sospetto.",
+      "keyPoints": [
+        "Aperta un'indagine ufficiale dal ministero della Difesa",
+        "Secondo incidente in pochi giorni nei cieli finlandesi",
+        "Cresce la vigilanza lungo i confini orientali"
+      ],
       "category": "esteri",
-      "subCategory": null,
-      "summary": "Pesante bilancio di sangue nella regione del Lago Ciad in seguito a un attacco jihadista vicino al confine con il Niger.",
-      "details": "Un'offensiva sferrata dai miliziani di Boko Haram nella regione del Lago Ciad ha provocato la morte di cinquantasei militari ciadiani. L'assalto evidenzia la persistente e pericolosa ripresa delle attività jihadiste nell'area dell'Africa occidentale, che continua a mettere a dura prova la stabilità dei confini regionali.",
-      "keyPoints": [
-        "Cinquantasei militari uccisi nell'attacco",
-        "Area del Lago Ciad colpita dai miliziani",
-        "Confermata la recrudescenza della minaccia jihadista"
-      ],
-      "importance": 87,
-      "isShocking": true,
+      "location": {
+        "name": "Helsinki, Finlandia",
+        "lat": 60.1699,
+        "lon": 24.9384
+      },
+      "isShocking": false,
+      "importance": 82,
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "26 Dic • 16:45",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "26 Dic • 17:20",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "turkey-put-hamas-chief-under-protection",
+      "title": "Turchia: Hamas sotto protezione ad Ankara per timore di attentati israeliani",
+      "summary": "Funzionario palestinese rivela che la Turchia avrebbe blindato la sicurezza dei leader di Hamas presenti sul proprio territorio.",
+      "details": "Secondo quanto riferito da un alto funzionario palestinese alla BBC, le autorità turche avrebbero posto sotto speciale protezione il leader di Hamas Khalil al-Hayya. La decisione sarebbe maturata dopo che i servizi di sicurezza di Ankara hanno intercettato messaggi segreti relativi a un presunto piano d'azione mirato all'eliminazione dei vertici del gruppo armato all'estero.",
+      "keyPoints": [
+        "Protezione speciale garantita ad Ankara",
+        "Timori di operazioni mirate dei servizi esteri",
+        "Conferme indirette da fonti diplomatiche"
+      ],
+      "category": "esteri",
       "location": {
-        "name": "N'Djamena, Ciad",
-        "lat": 12.1348,
-        "lon": 15.0557
-      }
-    },
-    {
-      "id": "ansaldo-energia-franco-tosi",
-      "title": "Ansaldo Energia avvia i negoziati per l'acquisizione della Franco Tosi",
-      "category": "economia",
-      "subCategory": null,
-      "summary": "L'azienda conferma le trattative per l'operazione industriale volta a rafforzare la meccanica pesante italiana.",
-      "details": "Ansaldo Energia ha confermato ufficialmente l'apertura di un tavolo di trattative finalizzato all'acquisizione della storica azienda Franco Tosi. L'operazione strategica punta a consolidare il comparto della meccanica industriale e della componentistica pesante in Italia, preservando competenze e occupazione nel settore energetico.",
-      "keyPoints": [
-        "Confermata la trattativa per l'acquisizione industriale",
-        "Focus sul rilancio della meccanica pesante italiana",
-        "Salvaguardia delle competenze strategiche nazionali"
-      ],
-      "importance": 75,
+        "name": "Ankara, Turchia",
+        "lat": 39.9334,
+        "lon": 32.8597
+      },
       "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 11:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html",
-      "location": null
-    },
-    {
-      "id": "obbligo-telelettura-riscaldamento",
-      "title": "Condomini, dal 1 gennaio scatta l'obbligo di telelettura per il riscaldamento",
-      "category": "economia",
-      "subCategory": null,
-      "summary": "Nuove disposizioni in vigore con l'anno nuovo per i sistemi centralizzati, mirate a maggiore trasparenza e risparmio energetico.",
-      "details": "A partire dal primo gennaio entrerà in vigore l'obbligo di dotare i condomini con riscaldamento centralizzato di sistemi di telelettura dei consumi. La norma nazionale, che si inserisce nel quadro delle politiche di efficienza energetica, punta a garantire una rendicontazione trasparente dei consumi effettivi, pur prevedendo specifiche eccezioni tecniche.",
-      "keyPoints": [
-        "Entrata in vigore fissata per il 1 gennaio",
-        "Obbligo applicato agli impianti di riscaldamento centralizzati",
-        "Obiettivo di trasparenza dei consumi ed efficienza"
-      ],
-      "importance": 72,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 09:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html",
-      "location": null
-    },
-    {
-      "id": "italiani-proprietari-di-casa",
-      "title": "Mercato immobiliare, il 77% degli italiani vive in una casa di proprietà",
-      "category": "economia",
-      "subCategory": null,
-      "summary": "La percentuale dei proprietari tocca i massimi storici dal 2004, confermando la forte propensione all'acquisto mattone.",
-      "details": "Il mercato immobiliare italiano registra dati in controtendenza rispetto all'Europa, con una quota del 77% di cittadini che risiede in un'abitazione di proprietà. Il dato segna una crescita di quasi cinque punti percentuali rispetto ai livelli registrati nel 2004, confermando la storica preferenza degli italiani per il mattone come bene rifugio.",
-      "keyPoints": [
-        "Il 77% della popolazione vive in casa propria",
-        "Toccati i massimi storici di proprietà dal 2004",
-        "Conferma del mattone come pilastro del risparmio"
-      ],
-      "importance": 70,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 10:15",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
-      "location": null
-    },
-    {
-      "id": "banche-extra-ue-regole",
-      "title": "Stretta Bankitalia, le banche extra UE dovranno aprire succursali in Italia",
-      "category": "economia",
-      "subCategory": null,
-      "summary": "Nuove normative comunitarie operative da gennaio per intensificare i controlli sulla liquidità degli istituti esteri.",
-      "details": "A partire dal mese di gennaio si adegueranno alle nuove disposizioni europee e di Bankitalia gli istituti bancari extra Unione Europea operanti sul territorio italiano. La stretta normativa impone l'apertura formale di una succursale locale, garantendo standard più rigidi di trasparenza, vigilanza e controllo sulla liquidità.",
-      "keyPoints": [
-        "Obbligo di apertura succursale per banche extra UE",
-        "Inizio dell'operatività fissato per gennaio",
-        "Maggiore severità nella vigilanza sulla liquidità"
-      ],
-      "importance": 68,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 12:40",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html",
-      "location": null
-    },
-    {
-      "id": "riciclo-regali-avanzi-natale",
-      "title": "Santo Stefano all'insegna del recupero: 8 su 10 riciclano cibo e doni",
-      "category": "economia",
-      "subCategory": null,
-      "summary": "Indagini e stime confermano il boom del riciclo per gli avanzi alimentari e i regali natalizi non graditi.",
-      "details": "Le festività di Santo Stefano confermano una forte tendenza al risparmio e alla sostenibilità economica tra le famiglie italiane. Secondo le associazioni di categoria, otto cittadini su dieci riutilizzano le pietanze avanzate dai pranzi di Natale, mentre quasi un italiano su due sceglie di riciclare i regali ricevuti, muovendo un indotto di milioni di euro.",
-      "keyPoints": [
-        "Oltre l'80% delle famiglie riutilizza gli avanzi",
-        "Pratiche di riciclo estese anche ai doni natalizi",
-        "Riduzione degli sprechi alimentari ed economici"
-      ],
-      "importance": 60,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 13:10",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/a-s.-stefano-domina-il-risparmio-8-su-10-riciclano-gli-avanzi_bdaac3b7-bf01-491c-a14a-b1cb7923106f.html",
-      "location": null
-    },
-    {
-      "id": "allarme-ia-estinzione",
-      "title": "Nuovo allarme dei ricercatori sull'Intelligenza Artificiale",
-      "category": "scienza-tech",
-      "subCategory": null,
-      "summary": "Decine di leader tecnologici firmano un appello paragonando i rischi dell'IA avanzata a pandemie e catastrofi globali.",
-      "details": "Un gruppo autorevole composto da centinaia di esperti del settore tecnologico, inclusi amministratori delegati dei principali colossi dell'intelligenza artificiale, ha sottoscritto un documento di avvertimento sui pericoli esistenziali legati a uno sviluppo incontrollato della tecnologia. Il monito equipara i potenziali rischi a quelli di pandemie globali, sollecitando regolamentazioni internazionali stringenti.",
-      "keyPoints": [
-        "Firma di oltre trecento leader del settore tech",
-        "Paragone dei rischi con pandemie ed eventi catastrofici",
-        "Richiesta urgente di standard di sicurezza globali"
-      ],
-      "importance": 94,
-      "isShocking": true,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 08:00",
-      "url": "https://www.ansa.it/sito/notizie/tecnologia/hitech/2023/05/30/lallarme-dei-big-rischio-estinzione-con-ia-e-come-pandemie_3afde5e5-7bcf-464e-b3aa-aee6577a9b23.html",
-      "location": null
-    },
-    {
-      "id": "spacex-starlink-restrictions-ukraine",
-      "title": "SpaceX dettaglia le restrizioni sull'uso di Starlink in Ucraina",
-      "category": "scienza-tech",
-      "subCategory": null,
-      "summary": "L'azienda aerospaziale spiega al Congresso le limitazioni imposte alle comunicazioni dei droni militari ucraini.",
-      "details": "In risposta alle richieste di chiarimento giunte dal Congresso degli Stati Uniti, SpaceX ha illustrato i dettagli tecnici relativi alle limitazioni applicate al servizio Starlink in territorio ucraino. L'azienda ha precisato che le restrizioni operative mirate a impedire l'utilizzo delle antenne per la guida offensiva dei droni sono state concordate con i vertici della difesa americana.",
-      "keyPoints": [
-        "Audizione e dettagli forniti al Congresso USA",
-        "Limitazioni sull'uso militare dei terminali per droni",
-        "Intesa confermata con i vertici della difesa statunitense"
-      ],
       "importance": 79,
-      "isShocking": false,
       "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "26 Dic • 15:40",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-in-ukraine/",
-      "location": null
+      "source": "BBC News",
+      "publishedAt": "26 Dic • 15:10",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bepicolombo-sunshield-obstacle",
-      "title": "Missione BepiColombo, intoppo nella separazione dello scudo termico",
-      "category": "scienza-tech",
-      "subCategory": null,
-      "summary": "Complessità tecniche per la sonda europea diretta verso Mercurio, ma l'impatto scientifico complessivo resta limitato.",
-      "details": "La complessa missione spaziale BepiColombo, frutto della collaborazione tra l'Agenzia Spaziale Europea e quella giapponese, ha incontrato un ostacolo tecnico durante le manovre di sgancio dello scudo solare. Nonostante le difficoltà legate alla complessa architettura di volo verso Mercurio, gli ingegneri stimano che il ritorno scientifico finale non subirà compromissioni rilevanti.",
+      "id": "ansaldo-energia-conferma-negoziato-franco-tosi",
+      "title": "Ansaldo Energia conferma i negoziati in corso per l'acquisizione della Franco Tosi",
+      "summary": "Un'operazione strategica volta a rafforzare il comparto dell'industria meccanica pesante e della componentistica in Italia.",
+      "details": "Ansaldo Energia ha ufficialmente confermato l'apertura di trattative avanzate per l'acquisizione della Franco Tosi. Si tratta di un'operazione industriale di primario piano strategico, finalizzata a consolidare il tessuto della manifattura e della meccanica pesante italiana, tutelando il know-how tecnologico e i livelli occupazionali dello storico stabilimento.",
       "keyPoints": [
-        "Problemi tecnici riscontrati nello scudo solare",
-        "Sonda impegnata nel lungo viaggio verso Mercurio",
-        "Impatto stimato come limitato sul rendimento scientifico"
+        "Trattative ufficiali avviate tra le parti",
+        "Obiettivo di salvaguardia della meccanica pesante",
+        "Rafforzamento della filiera industriale nazionale"
       ],
-      "importance": 73,
+      "category": "economia",
       "isShocking": false,
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "26 Dic • 14:10",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "location": null
-    },
-    {
-      "id": "sinner-a-sesto-palatennis",
-      "title": "Sinner in visita a Sesto Pusteria per i 50 anni del Palatennis",
-      "category": "sport",
-      "subCategory": "tennis",
-      "summary": "Il campione azzurro festeggia l'anniversario dell'impianto sportivo locale accompagnato dai familiari.",
-      "details": "Jannik Sinner è tornato nella sua terra d'origine per prendere parte alle celebrazioni del cinquantesimo anniversario del Palatennis di Sesto. Il tennista, apparso in buone condizioni e sereno insieme alla famiglia, ha salutato i tifosi e gli appassionati presenti per rendere omaggio alla struttura che ha visto i suoi primi passi nella disciplina.",
-      "keyPoints": [
-        "Visita ufficiale per il cinquantenario del Palatennis",
-        "Accompagnato dai familiari nella sua Sesto Pusteria",
-        "Grande entusiasmo tra i fan presenti all'evento"
-      ],
-      "importance": 84,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 16:20",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/sinner-a-sesto-senza-stampelle-per-i-50-anni-del-palatennis_4668b74f-b517-4f9a-bf52-b2a6e6ec820a.html",
-      "location": null
-    },
-    {
-      "id": "calciomercato-serie-a-2027",
-      "title": "Calciomercato di Serie A, scattano le manovre in vista del 2027",
-      "category": "sport",
-      "subCategory": "calcio",
-      "summary": "Da lunedì si apre ufficialmente la sessione di trasferimenti: movimenti in entrata e uscita per i club principali.",
-      "details": "Con la fine delle festività natalizie, i club del massimo campionato italiano preparano le strategie per la sessione invernale di calciomercato. Tra cessioni programmate, prestiti e sondaggi per nuovi talenti internazionali, le dirigenze di Juventus, Napoli e delle altre big sono pronte a rinforzare le rose per la seconda parte della stagione.",
-      "keyPoints": [
-        "Apertura ufficiale della sessione fissata per lunedì",
-        "Ricerche di rinforzi e valutazioni sui prestiti in corso",
-        "Attenzione rivolta ai profili emergenti esteri"
-      ],
-      "importance": 71,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 15:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/26/calciomercato-prestiti-cessioni-e-qualche-colpo-la-serie-a-guarda-al-2027_df42fc2b-46c8-4738-b3de-28d76972c561.html",
-      "location": null
-    },
-    {
-      "id": "tottenham-de-zerbi-torna-a-vincere",
-      "title": "Premier League, il Tottenham di De Zerbi torna al successo",
-      "category": "sport",
-      "subCategory": "calcio",
-      "summary": "Vittoria importante per gli Spurs, mentre il Brighton dilaga contro il Fulham balzando al secondo posto in classifica.",
-      "details": "Il turno di Premier League regala emozioni e verdetti significativi per la classifica inglese. Il Tottenham guidato da Roberto De Zerbi ritrova i tre punti dopo un digiuno durato quasi un mese, rilanciando le proprie ambizioni europee. Nello stesso turno, il Brighton si impone con un rotondo quattro a zero sul Fulham, conquistando momentaneamente la seconda piazza.",
-      "keyPoints": [
-        "Successo fondamentale per il Tottenham di De Zerbi",
-        "Il Brighton cala il poker e sale al secondo posto",
-        "Spettacolo e gol nel Boxing Day della Premier"
-      ],
-      "importance": 77,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 18:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-il-tottenham-di-de-zerbi-torna-a-vincere-dopo-quasi-un-mese_ac5819af-c8df-442b-954f-c8429ffa07bb.html",
-      "location": null
-    },
-    {
-      "id": "lecce-ingaggia-antonio-calabro",
-      "title": "Lecce, ufficiale l'arrivo in panchina di Antonio Calabro",
-      "category": "sport",
-      "subCategory": "calcio",
-      "summary": "Il tecnico ha firmato un contratto triennale che lo legherà al club salentino fino al giugno del 2028.",
-      "details": "La società giallorossa ha ufficializzato l'ingaggio di Antonio Calabro come nuovo allenatore della prima squadra. Il tecnico ha sottoscritto un accordo contrattuale di lunga durata che scadrà nel giugno 2028, affiancato nello staff dal vice Del Rosso, con l'obiettivo di dare nuovo slancio al percorso stagionale del Lecce.",
-      "keyPoints": [
-        "Contratto ufficiale firmato fino a giugno 2028",
-        "Scelto Antonio Calabro per guidare la panchina",
-        "Definito anche lo staff tecnico di supporto"
-      ],
-      "importance": 66,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 17:15",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/lecce-ufficiale-larrivo-in-panchina-di-calabro_c65efbd4-ac50-4797-9505-0fbb8dbc97d6.html",
-      "location": null
-    },
-    {
-      "id": "ciclocross-casasola-vince-gavere",
-      "title": "Ciclocross, Sara Casasola trionfa a Gavere ed è cinquina",
-      "category": "sport",
-      "subCategory": "generale",
-      "summary": "Quinta vittoria consecutiva in Coppa del Mondo per l'azzurra che consolida il primato; tra gli uomini vince van der Poel.",
-      "details": "Straordinaria impresa di Sara Casasola nel ciclocross internazionale. L'atleta friulana ha conquistato a Gavere la sua quinta vittoria consecutiva in Coppa del Mondo, confermandosi leader indiscussa della classifica generale. Nella prova maschile, il successo di tappa è andato al fuoriclasse olandese Mathieu van der Poel.",
-      "keyPoints": [
-        "Quinto successo consecutivo in Coppa del Mondo per Casasola",
-        "Primato consolidato nella classifica generale",
-        "Vittoria di Mathieu van der Poel nella gara maschile"
-      ],
-      "importance": 74,
-      "isShocking": false,
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 17:40",
-      "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclocross-casasola-non-si-ferma-piu-a-gavere-la-5a-vittoria-di-cdm_5fcc2dce-4ccb-48c7-a101-0c2e18c5f4f8.html",
-      "location": null
-    },
-    {
-      "id": "nfl-pranzi-natale-multe-peso",
-      "title": "NFL, i pranzi di Natale mettono a rischio i giganti del football",
-      "category": "sport",
-      "subCategory": "generale",
-      "summary": "Regole severissime nella lega professionistica statunitense per monitorare il peso dei giocatori durante le festività.",
-      "details": "Il periodo delle festività natalizie rappresenta una vera e propria prova di autodisciplina per i colossi della NFL americana. Le franchigie impongono rigidi controlli e sanzioni economiche proporzionali a ogni chilo di troppo accumulato rispetto al peso forma concordato, per preservare la massima efficienza atletica in vista dei playoff.",
-      "keyPoints": [
-        "Controlli rigorosi sul peso forma nella lega NFL",
-        "Previste multe economiche per ogni chilo in eccesso",
-        "Necessità di mantenere la forma fisica per la fase cruciale"
-      ],
-      "importance": 58,
-      "isShocking": false,
+      "importance": 85,
       "readTime": "2 min",
       "source": "ANSA.it",
       "publishedAt": "26 Dic • 14:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/pranzi-di-natale-una-trappola-per-i-colossi-nfl-multa-per-ogni_80055097-454b-4e75-83e5-1ca6ad58e9bc.html",
-      "location": null
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html"
+    },
+    {
+      "id": "obbligo-telelettura-riscaldamento-condomini",
+      "title": "Dal 1 gennaio scatta l'obbligo di telelettura per il riscaldamento centralizzato",
+      "summary": "La nuova normativa mira a garantire maggiore trasparenza nei consumi energetici dei condomini, introducendo specifiche eccezioni.",
+      "details": "A partire dal prossimo primo gennaio entrerà in vigore l'obbligo di telelettura per gli impianti di riscaldamento centralizzato nei condomini. La misura, introdotta per favorire il risparmio energetico e la trasparenza nella contabilizzazione delle spese, richiederà l'adeguamento dei sistemi di rilevazione, pur prevedendo alcune deroghe mirate per casi particolari.",
+      "keyPoints": [
+        "Entrata in vigore prevista per il primo gennaio",
+        "Maggiore trasparenza nella ripartizione delle spese",
+        "Previste eccezioni specifiche per impianti particolari"
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 76,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 11:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html"
+    },
+    {
+      "id": "nuove-norme-banche-extra-ue-italia",
+      "title": "Banche extra UE in Italia: da gennaio obbligo di aprire una succursale fisica",
+      "summary": "Stretta della Banca d'Italia in linea con le direttive europee per aumentare i controlli sulla liquidità e sulla stabilità finanziaria.",
+      "details": "Nuove regole in arrivo per gli istituti bancari extra Unione Europea operanti sul territorio italiano. A partire da gennaio, in recepimento delle disposizioni comunitarie e delle linee guida di Bankitalia, sarà obbligatorio aprire una succursale formalmente registrata, aumentando in modo sensibile i requisiti di trasparenza e la supervisione sulla liquidità.",
+      "keyPoints": [
+        "Obbligo di apertura di una succursale sul territorio",
+        "Maggiore controllo di Bankitalia sulla liquidità",
+        "Adeguamento alle normative comunitarie vigenti"
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 80,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 09:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html"
+    },
+    {
+      "id": "confcooperative-quasi-un-italiano-su-due-ricicla-i-regali",
+      "title": "Confcooperative: Natale all'insegna del riuso, quasi un italiano su due ricicla i regali",
+      "summary": "Stimate transazioni per miliardi di euro tra cibo, vestiti e beni di consumo riproposti ad amici e parenti dopo le feste.",
+      "details": "Il fenomeno del riciclo dei regali di Natale si conferma una tendenza consolidata tra gli italiani. Secondo un'analisi diffusa da Confcooperative, circa un cittadino su due sceglie di riassegnare doni ricevuti, spaziando dai generi alimentari ai capi d'abbigliamento, dando vita a una 'controspesa' dal valore economico complessivo stimato in miliardi di euro.",
+      "keyPoints": [
+        "Quasi il 50% degli italiani pratica il riciclo dei doni",
+        "Settori principali: generi alimentari e vestiario",
+        "Un impatto economico stimato in miliardi di euro"
+      ],
+      "category": "economia",
+      "isShocking": false,
+      "importance": 60,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 08:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/confcooperative-cibo-o-vestiti-quasi-un-italiano-su-due-ricicla-regali_342262c5-cc85-4c1e-ac10-9ea3a2b8a5fe.html"
+    },
+    {
+      "id": "apple-risarcira-proprietari-di-macbook",
+      "title": "Apple risarcirà i proprietari di MacBook per i difetti alle tastiere a farfalla",
+      "summary": "Un giudice statunitense dà il via libera definitivo all'accordo transattivo da 50 milioni di dollari promosso dagli utenti.",
+      "details": "Si avvia verso la conclusione la lunga vicenda giudiziaria legata ai malfunzionamenti delle tastiere montate su diversi modelli di MacBook. Un tribunale federale statunitense ha ratificato l'accordo transattivo da 50 milioni di dollari proposto da Apple, destinato a rimborsare i consumatori che hanno dovuto sostenere spese di riparazione per i noti difetti di progettazione.",
+      "keyPoints": [
+        "Accordo transattivo da 50 milioni di dollari approvato",
+        "Rimborsi destinati ai possessori di MacBook difettosi",
+        "Chiusura di una complessa vertenza legale negli USA"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 74,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 12:00",
+      "url": "https://www.ansa.it/sito/notizie/tecnologia/hitech/2023/05/30/apple-risarcira-proprietari-di-macbook-per-le-tastiere-difettose_ce9214c7-b68d-4d8e-ad5f-7bd5bd04ecbe.html"
+    },
+    {
+      "id": "lia-puo-portare-allestinzione-allerta-ricercatori",
+      "title": "Intelligenza Artificiale: l'allarme dei massimi esperti mondiali sui rischi esistenziali",
+      "summary": "Centinaia di leader del settore tecnologico firmano un appello paragonando i pericoli dell'IA non regolamentata a quelli delle pandemie.",
+      "details": "Un gruppo autorevole composto da centinaia di ricercatori, accademici e dirigenti di primo piano delle principali aziende tecnologiche globali ha sottoscritto un duro ammonimento sui rischi legati allo sviluppo incontrollato dell'Intelligenza Artificiale. Tra i firmatari figurano i vertici di OpenAI e Google DeepMind, che chiedono interventi normativi urgenti per scongiurare scenari catastrofici.",
+      "keyPoints": [
+        "Oltre trecento leader dell'industria tech firmano l'appello",
+        "Paralogie tra i rischi dell'IA e le grandi pandemie globali",
+        "Richiesta di rigorose tutele etiche e legislative"
+      ],
+      "category": "scienza-tech",
+      "isShocking": true,
+      "importance": 92,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 10:00",
+      "url": "https://www.ansa.it/sito/notizie/tecnologia/hitech/2023/05/30/-lia-puo-portare-allestinzione-lallerta-di-decine-di-ricercatori-_f2907c59-c053-4af7-b511-410cbb0bc59b.html"
+    },
+    {
+      "id": "whatsapp-lavora-su-nomi-utente-e-condivisione-schermo",
+      "title": "WhatsApp introduce nuove funzioni: in arrivo nomi utente e condivisione dello schermo",
+      "summary": "La celebre applicazione di messaggistica si aggiorna per competere direttamente con le piattaforme dedicate allo smart working.",
+      "details": "L'ecosistema di WhatsApp si arricchisce di nuove funzionalità orientate alla produttività e alla privacy degli utenti. Gli sviluppatori stanno ultimando l'introduzione dei nomi utente personalizzati, che eviteranno di dover condividere il numero di telefono, e la funzione di condivisione dello schermo, avvicinando sempre più l'app agli standard dei software professionali.",
+      "keyPoints": [
+        "Arrivano i nomi utente per una maggiore privacy",
+        "Introdotta la condivisione dello schermo in tempo reale",
+        "Maggiore integrazione con le esigenze di lavoro agile"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 70,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 08:00",
+      "url": "https://www.ansa.it/sito/notizie/tecnologia/hitech/2023/05/30/whatsapp-lavora-su-nomi-utente-e-condivisione-schermo-8a05827c-5a40-4e46-b25c-e1212b6eda6e.html"
+    },
+    {
+      "id": "a-spacecraft-looked-back-at-earth-per-oceani-esopianeti",
+      "title": "Astronomia: una sonda spaziale analizza la Terra per individuare oceani sugli esopianeti",
+      "summary": "Osservare il nostro pianeta dallo spazio profondo aiuta gli scienziati a comprendere come identificare mondi in grado di ospitare la vita.",
+      "details": "Utilizzando i dati raccolti da una sonda spaziale inquadrata verso la Terra, un team di astronomi ha sviluppato nuovi modelli per individuare la presenza di acqua liquida e oceani sugli esopianeti lontani. Questa tecnica di osservazione retrospettiva offre parametri di riferimento fondamentali per la ricerca di mondi potenzialmente abitabili nell'universo.",
+      "keyPoints": [
+        "Analisi della Terra come modello planetario di riferimento",
+        "Nuovi metodi per identificare oceani su mondi extrasolari",
+        "Passo avanti nella ricerca di pianeti abitabili"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 75,
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "26 Dic • 13:15",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+    },
+    {
+      "id": "spacex-details-restrictions-on-starlink-in-ukraine",
+      "title": "SpaceX risponde al Congresso USA dettagliando le restrizioni sull'uso di Starlink in Ucraina",
+      "summary": "L'azienda aerospaziale conferma che le limitazioni operative sui droni militari sono state concordate con il Dipartimento della Difesa.",
+      "details": "In risposta alle richieste di chiarimento avanzate da alcune commissioni parlamentari statunitensi, SpaceX ha fornito dettagli precisi sulle limitazioni applicate al servizio satellitare Starlink nei territori ucraini. La società ha ribadito che tali restrizioni tecniche sull'impiego delle telecomunicazioni per fini militari sono state concordate preventivamente con le autorità militari americane.",
+      "keyPoints": [
+        "Chiarimenti ufficiali forniti al Congresso degli Stati Uniti",
+        "Limitazioni su Starlink concordate con le forze armate",
+        "Gestione delicata delle infrastrutture di comunicazione in zona di guerra"
+      ],
+      "category": "scienza-tech",
+      "isShocking": false,
+      "importance": 81,
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "26 Dic • 16:30",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+      "id": "morto-ernesto-colnago-geniale-sarto-delle-biciclette",
+      "title": "Addio a Ernesto Colnago, leggendario costruttore e pioniere del ciclismo mondiale",
+      "summary": "Si è spento all'età di 94 anni il celebre artigiano brianzolo le cui biciclette hanno accompagnato le vittorie dei più grandi campioni.",
+      "details": "Il mondo dello sport piange la scomparsa di Ernesto Colnago, maestro artigiano e imprenditore visionario che ha rivoluzionato la storia del ciclismo. Dalla sua officina di Cambiago sono uscite biciclette iconiche guidate dai più grandi campioni della disciplina, trasformando il marchio italiano in un simbolo ineguagliabile di innovazione, qualità e passione sportiva.",
+      "keyPoints": [
+        "Scomparso all'età di 94 anni nella sua Brianza",
+        "Innovatore straordinario nella progettazione ciclistica",
+        "Fornitore dei campioni che hanno fatto la storia del ciclismo"
+      ],
+      "category": "sport",
+      "subCategory": "generale",
+      "isShocking": false,
+      "importance": 86,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 17:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_bfe30255-18db-4377-a6b3-bdfe1bdb07f1.html"
+    },
+    {
+      "id": "simone-inzaghi-operato-durgenza-al-hilal",
+      "title": "Calcio, Simone Inzaghi operato d'urgenza: l'annuncio dell'Al Hilal",
+      "summary": "Il tecnico italiano sottoposto a un intervento chirurgico improvviso. La famiglia rassicura sulle sue condizioni di salute.",
+      "details": "Momenti di apprensione per Simone Inzaghi, tecnico dell'Al Hilal, sottoposto a un intervento chirurgico d'urgenza per un attacco d'appendicite. Il club saudita ha confermato la riuscita dell'operazione e l'avvio della degenza, mentre i familiari hanno voluto tranquillizzare i sostenitori sottolineando che l'allenatore sta bene e potrà rientrare presto in panchina.",
+      "keyPoints": [
+        "Intervento chirurgico d'urgenza per appendicite",
+        "Comunicato ufficiale diramato dal club saudita Al Hilal",
+        "Rassicurazioni della famiglia sui tempi di recupero"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 83,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 18:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/simone-inzaghi-operato-durgenza_88805412-601d-463b-a164-f114a0901e4a.html"
+    },
+    {
+      "id": "premier-league-manchester-city-vince-a-newcastle",
+      "title": "Premier League: il Manchester City supera il Newcastle tra le polemiche per una papera di Donnarumma",
+      "summary": "Un errore del portiere italiano non frena la formazione di Guardiola, trascinata da Haaland e Doku verso il successo per 2-1.",
+      "details": "Spettacolo e brividi nella scoppiettante sfida di Premier League tra Newcastle e Manchester City. I Citizens si sono imposti per 2-1 grazie alle reti di Haaland e Doku, riscattando prontamente la clamorosa incertezza del portiere Gianluigi Donnarumma, autore di una colpevole respinta difettosa che aveva momentaneamente regalato il pareggio ai padroni di casa.",
+      "keyPoints": [
+        "Vittoria esterna per 2-1 del Manchester City",
+        "Gol decisivi firmati da Erling Haaland e Jeremy Doku",
+        "Errore tecnico di Donnarumma sul gol del Newcastle"
+      ],
+      "category": "sport",
+      "subCategory": "calcio",
+      "isShocking": false,
+      "importance": 77,
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "26 Dic • 20:30",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-altra-papera-di-donnarumma-ma-il-manchester-city-vince-di-nuovo_0554b8e0-c0c8-4c33-b5d1-8c83de3c33e6.html"
     }
   ]
 }
