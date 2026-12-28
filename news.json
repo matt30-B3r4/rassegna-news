@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T12:38:12.768655+01:00",
-  "editionLabel": "Aggiornato 27/12/2026 • 12:38",
+  "updatedAt": "2026-12-28T02:58:57.733964+01:00",
+  "editionLabel": "Aggiornato 28/12/2026 • 02:58",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,67 +271,214 @@
   },
   "articles": [
     {
-      "id": "cybersicurezza-fiducia-digitale-2027",
-      "title": "Cibersicurezza: nel 2027 rischiamo di perdere fiducia nel digitale",
-      "summary": "Gli esperti lanciano l'allarme: con l'Intelligenza Artificiale viene chiesto alle persone un affidamento tecnologico senza precedenti.",
-      "details": "L'evoluzione galoppante dell'Intelligenza Artificiale e la crescente pervasività degli strumenti digitali impongono una riflessione profonda sul rapporto tra cittadinanza e tecnologia. Secondo gli analisti, il prossimo anno potrebbe segnare un punto di svolta critico in cui la fiducia degli utenti rischia di incrinarsi a causa di vulnerabilità e aspettative disattese.",
+      "id": "manovra-bilancio-senato-dicembre-2026",
+      "title": "La manovra approda al Senato: voto finale previsto entro martedì in commissione",
+      "summary": "Il testo della legge di bilancio arriva all'esame della commissione Bilancio del Senato, accompagnato da circa 1.200 emendamenti presentati dalle opposizioni.",
+      "details": "L'iter parlamentare della manovra entra nella sua fase cruciale con l'approdo a Palazzo Madama. Le opposizioni hanno depositato oltre un migliaio di emendamenti, sollevando dure critiche sul provvedimento. Dal Partito Democratico la legge viene definita 'la legge della resa', mentre il dibattito si concentra su misure che spaziano dal fisco al lavoro, passando per la sanità e i fondi dedicati a specifiche categorie e bonus.",
       "keyPoints": [
-        "Crescente richiesta di affidamento cieco verso le nuove tecnologie",
-        "Rischio di disaffezione e calo di fiducia nel corso del 2027",
-        "Necessità di normative più rigide sulla trasparenza digitale"
+        "Presentati circa 1.200 emendamenti dalle forze di opposizione",
+        "Voto finale atteso in commissione Bilancio entro martedì",
+        "Al centro del confronto ci sono misure per famiglie, lavoro e sanità"
       ],
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 15:00",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_93539ab8-552f-412f-a932-ccc7e14d84c7.html",
-      "category": "politica",
-      "isShocking": false,
-      "importance": 72
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "27 Dic • 14:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+      "category": "economia",
+      "importance": 85,
+      "isShocking": false
     },
     {
-      "id": "progetto-andrea-pazienza-bologna",
-      "title": "Bologna ricorda Andrea Pazienza con un ciclo di videomapping",
-      "summary": "In Piazza Verdi arriva dal 28 dicembre il progetto 'Amati riflessi', un omaggio artistico al celebre fumettista.",
-      "details": "La città felsinea si prepara a celebrare l'arte di Andrea Pazienza attraverso un suggestivo percorso di videomapping urbano. L'iniziativa, intitolata 'Amati riflessi', vedrà la partecipazione di Zanardi e degli altri iconici personaggi nati dalla matita dell'artista, trasformando il cuore di Piazza Verdi in una galleria a cielo aperto.",
+      "id": "elezioni-serbia-vittoria-studenti-2026",
+      "title": "Serbia, il movimento guidato dagli studenti dichiara la vittoria alle presidenziali",
+      "summary": "Il candidato della Student List Radomir Saičić ha ottenuto l'83,7% dei voti secondo i dati preliminari diffusi dall'istituto demoscopico CRTA.",
+      "details": "Una svolta clamorosa scuote la scena politica serba dopo che il movimento di protesta guidato dagli studenti ha annunciato una netta affermazione alle elezioni presidenziali. I dati preliminari raccolti dall'organizzazione CRTA indicano un consenso plebiscitario per il candidato Radomir Saičić, segnalando un profondo desiderio di cambiamento politico nel Paese balcanico e aprendo a scenari inediti per la stabilità regionale.",
       "keyPoints": [
-        "Inizio delle proiezioni previsto per il 28 dicembre",
-        "Coinvolgimento di storici compagni d'arte e amici di Pazienza",
-        "Valorizzazione culturale dello spazio pubblico bolognese"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "27 Dic • 10:15",
-      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/progetto-dedicato-ad-andrea-pazienza-nuovo-ciclo-di-videomapping-a-bologna_0e79cd9e-b8eb-45b5-a5bc-20ed6bbfe6e5.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 60
-    },
-    {
-      "id": "addio-a-luciana-arrighi",
-      "title": "Addio a Luciana Arrighi, la regina della scenografia storica",
-      "summary": "Si è spenta la celebre scenografa di origini italiane, vincitrice di un premio Oscar per il capolavoro 'Casa Howard'.",
-      "details": "Il mondo del cinema piange la scomparsa di Luciana Arrighi, figura monumentale della scenografia internazionale. Nel corso della sua straordinaria carriera ha collezionato tre candidature e conquistato la prestigiosa statuetta hollywoodiana, firmando le ambientazioni di pellicole che hanno fatto la storia della cinematografia mondiale.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 18:30",
-      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/26/addio-a-luciana-arrighi-regina-della-scenografia-storica_4d7c565a-e202-4ffc-8217-28c9ff38244f.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 65
-    },
-    {
-      "id": "hezbollah-commander-killed-beirut",
-      "title": "Medio Oriente: alto comandante militare di Hezbollah ucciso in un raid israeliano",
-      "summary": "L'attacco aereo segna un'escalation drammatica nel confronto militare e politico regionale.",
-      "details": "Un raid aereo attribuito alle forze israeliane ha eliminato un vertice militare di Hezbollah, acuendo ulteriormente la tensione geopolitica nell'area. L'operazione rappresenta uno degli attacchi più significativi da quando sono avvenuti i recenti cambi di guardia governativi nella regione, provocando immediate ripercussioni sulla sicurezza dei voli e sul traffico civile a Beirut.",
-      "keyPoints": [
-        "Uccisione del massimo comandante militare di Hezbollah",
-        "Momento di altissima tensione politica e militare",
-        "Disagi e sospensioni temporanee dei voli sull'aeroporto di Beirut"
+        "Il candidato Saičić si attesta all'83,7% delle preferenze",
+        "I dati preliminari provengono dal monitoraggio di CRTA",
+        "Forte mobilitazione dei giovani e del movimento studentesco"
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "27 Dic • 08:00",
+      "publishedAt": "27 Dic • 11:15",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Belgrado, Serbia",
+        "lat": 44.7866,
+        "lon": 20.4489
+      },
+      "importance": 90,
+      "isShocking": true
+    },
+    {
+      "id": "allarme-ia-estinzione-ricercatori",
+      "title": "L'intelligenza artificiale può portare all'estinzione: l'allarme dei leader tecnologici",
+      "summary": "Un gruppo di centinaia di esperti e amministratori delegati, inclusi i vertici di OpenAI e Google DeepMind, lancia un severo ammonimento sui rischi esistenziali dell'IA.",
+      "details": "Il dibattito sulla sicurezza tecnologica raggiunge nuovi livelli di guardia con la pubblicazione di una lettera aperta firmata da oltre 350 leader dell'industria hi-tech. Tra i firmatari figurano i massimi esponenti di OpenAI e Google DeepMind, insieme a importanti accademici e ricercatori internazionali. Il documento paragona i rischi legati a uno sviluppo incontrollato dell'intelligenza artificiale a minacce globali come le pandemie e persino l'estinzione della specie.",
+      "keyPoints": [
+        "Oltre 350 leader e ricercatori firmano l'appello sui rischi dell'IA",
+        "Paragonati gli scenari di pericolo a pandemie ed eventi catastrofici",
+        "Coinvolti i vertici delle principali aziende globali del settore"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Tecnologia - ANSA.it",
+      "publishedAt": "27 Dic • 09:30",
+      "url": "https://www.ansa.it/sito/notizie/tecnologia/hitech/2023/05/30/lallarme-dei-big-rischio-estinzione-con-ia-e-come-pandemie_3afde5e5-7bcf-464e-b3aa-aee6577a9b23.html",
+      "category": "scienza-tech",
+      "importance": 95,
+      "isShocking": true
+    },
+    {
+      "id": "musetti-vittoria-medvedev-six-kings-slam",
+      "title": "Tennis, grande impresa di Musetti: batte Medvedev a Riad e vola in semifinale",
+      "summary": "L'azzurro supera il tennista russo al Six Kings Slam e si prepara ad affrontare Carlos Alcaraz nel prossimo turno del torneo.",
+      "details": "Lorenzo Musetti conferma il suo eccellente stato di forma imponendosi con autorevolezza contro Daniil Medvedev nel prestigioso appuntamento di Riad. Un successo che rilancia le ambizioni del tennista italiano, il quale ha ammesso di aver ritrovato motivazioni e gioia dopo i recenti stop fisici. Ora per lui la strada verso la finale si scontra con il talento di Carlos Alcaraz, in una sfida che promette spettacolo ed emozioni forti.",
+      "keyPoints": [
+        "Vittoria convincente in due set contro Daniil Medvedev",
+        "Prossimo avversario in semifinale sarà lo spagnolo Carlos Alcaraz",
+        "Obiettivo stabile il rientro tra i primi dieci del ranking mondiale"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "27 Dic • 18:45",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
+      "category": "sport",
+      "subCategory": "tennis",
+      "importance": 82,
+      "isShocking": false
+    },
+    {
+      "id": "premier-league-arsenal-city-brighton",
+      "title": "Premier League, l'Arsenal frena con il Crystal Palace e inseguitrici si avvicinano",
+      "summary": "I Gunners pareggiano 1-1 e vedono ridursi il vantaggio in classifica, mentre Manchester City e Brighton accorciano le distanze.",
+      "details": "La lotta per il titolo in Inghilterra si fa ancora più incandescente dopo i risultati dell'ultimo turno di campionato. L'Arsenal non va oltre l'uno a uno nel derby contro il Crystal Palace, mancando l'occasione di allungare in vetta. Ne approfittano le dirette rivali: il Manchester City e il Brighton conquistano punti preziosi che riducono il distacco dalla capolista, rimescolando le carte in vista della seconda parte della stagione.",
+      "keyPoints": [
+        "Arsenal fermato sull'1-1 dal Crystal Palace",
+        "Manchester City e Brighton riducono lo svantaggio in classifica",
+        "Campionato di Premier League sempre più equilibrato e combattuto"
+      ],
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "27 Dic • 21:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/in-premier-league-manchester-city-e-brighton-avvicinano-larsenal_4fd6e739-e813-4e7a-8102-916c692e9561.html",
+      "category": "sport",
+      "subCategory": "calcio",
+      "importance": 78,
+      "isShocking": false
+    },
+    {
+      "id": "espero-digitale-fiducia-2027",
+      "title": "Cybersecurity, l'esperto avvisa: 'Nel 2027 potremmo iniziare a perdere fiducia nel digitale'",
+      "summary": "Corioni evidenzia come l'avvento pervasivo dell'intelligenza artificiale richieda un livello di affidamento tecnologico senza precedenti storici.",
+      "details": "Il futuro della sicurezza informatica e del rapporto tra cittadinanza e tecnologia riserva sfide complesse per l'anno che verrà. Secondo le analisi di settore, la diffusione massiccia di strumenti basati sull'IA sta spingendo gli utenti a delegare decisioni e dati con una fiducia inedita. Questo fenomeno potrebbe generare vulnerabilità psicologiche e sistemiche, portando potenzialmente a una crisi di scetticismo collettivo nei confronti dei servizi digitali.",
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "26 Dic • 10:00",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_93539ab8-552f-412f-a932-ccc7e14d84c7.html",
+      "category": "cronaca",
+      "importance": 70,
+      "isShocking": false
+    },
+    {
+      "id": "carnevale-rio-concorrente-russa",
+      "title": "Sorpresa a Rio de Janeiro: una cittadina russa tra le candidate regine del Carnevale",
+      "summary": "I video in cui balla la samba sono rapidamente diventati virali sulle piattaforme social, conquistando il pubblico brasiliano.",
+      "details": "L'edizione imminente del celebre Carnevale di Rio riserva una curiosa novità internazionale. Tra le aspiranti al titolo di regina della manifestazione spicca infatti una partecipante proveniente dalla Russia, capace di sorprendere giudici e appassionati grazie a una padronanza eccezionale dei passi di samba. Le sue esibizioni, condivise online, hanno raccolto milioni di visualizzazioni, scatenando entusiasmo e dibattiti mediatici.",
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "26 Dic • 12:30",
+      "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_b334e33c-6596-489c-ad48-3067e4ede4fb.html",
+      "category": "cronaca",
+      "importance": 60,
+      "isShocking": false
+    },
+    {
+      "id": "andrea-pazienza-videomapping-bologna",
+      "title": "Bologna celebra Andrea Pazienza con un nuovo ciclo di videomapping in piazza Verdi",
+      "summary": "Il progetto artistico 'Amati riflessi' animerà il cuore della città a partire dal 28 dicembre con contributi di Zanardi e amici.",
+      "details": "L'arte visiva e il fumetto d'autore tornano protagonisti nel capoluogo emiliano attraverso un'installazione multimediale immersiva. Da lunedì 28 dicembre, piazza Verdi farà da sfondo a 'Amati riflessi', un percorso di videomapping interamente dedicato alla memoria e al genio creativo di Andrea Pazienza. L'iniziativa vedrà la partecipazione e il ricordo di figure storiche vicine all'artista, tra cui Zanardi e i suoi compagni di viaggio.",
+      "readTime": "2 min",
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "27 Dic • 15:20",
+      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/progetto-dedicato-ad-andrea-pazienza-nuovo-ciclo-di-videomapping-a-bologna_0e79cd9e-b8eb-45b5-a5bc-20ed6bbfe6e5.html",
+      "category": "cronaca",
+      "importance": 65,
+      "isShocking": false
+    },
+    {
+      "id": "morto-alessandro-falciai-roma",
+      "title": "Economia in lutto: è morto a Roma l'ex presidente di Mps Alessandro Falciai",
+      "summary": "Il manager sessantacinquenne aveva guidato la presidenza della banca toscana nel delicato biennio tra la fine del 2016 e il 2017.",
+      "details": "Il mondo della finanza italiana piange la scomparsa di Alessandro Falciai, noto dirigente d'azienda ed ex presidente del Monte dei Paschi di Siena. Falciai, che aveva assunto la guida dell'istituto di credito in una delle fasi più complesse della sua storia recente, è deceduto a Roma. La notizia ha suscitato profondo cordoglio negli ambienti economici e bancari del Paese, dove era stimato per le sue competenze manageriali.",
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "27 Dic • 16:40",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
+      "category": "economia",
+      "importance": 80,
+      "isShocking": false
+    },
+    {
+      "id": "tokyo-borsa-apertura-calo-dicembre",
+      "title": "Borse Asia, Tokyo apre in calo dello 0,41% tra prudenza tecnologica e valute",
+      "summary": "Sessione cauta per i listini giapponesi con vendite concentrate sul comparto tech e sull'intelligenza artificiale, mentre lo yen resta stabile.",
+      "details": "Avvio di seduta negativo per la Borsa di Tokyo, che registra una flessione frazionale dello 0,41%. Gli investitori mantengono un atteggiamento di attesa e cautela, in particolare sui titoli legati all'innovazione tecnologica e allo sviluppo dei semiconduttori e dell'IA. Nel frattempo, sul mercato valutario il cambio dello yen si mantiene poco variato sia nei confronti del dollaro statunitense sia verso la moneta unica europea.",
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "28 Dic • 02:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-tokyo-apertura-in-calo-041_1f36b065-b062-4f28-9ee1-78bbc346c5d5.html",
+      "category": "economia",
+      "importance": 72,
+      "isShocking": false
+    },
+    {
+      "id": "codacons-saldi-invernali-rischio-flop",
+      "title": "Codacons avvisa sui saldi invernali: rischio flop a causa di inflazione e e-commerce",
+      "summary": "Le associazioni di categoria stimano un giro d'affari inferiore rispetto ai 4,6 miliardi registrati nell'anno precedente.",
+      "details": "L'imminente stagione dei saldi invernali si apre sotto i cattivi auspici delle stime previsionali fornite dal Codacons. Secondo le analisi preliminari, il potere d'acquisto ridotto dalle spinte inflattive e la concorrenza aggressiva delle vendite online rischiano di frenare gli acquisti nei negozi fisici. Il volume d'affari complessivo potrebbe non raggiungere la soglia toccata nel corso del 2026, penalizzando il commercio di vicinato.",
+      "readTime": "2 min",
+      "source": "RSS di Economia - ANSA.it",
+      "publishedAt": "27 Dic • 13:50",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/codacons-i-saldi-invernali-rischiano-il-flop-pesano-inflazione-e-vendite-online_5efe6b5a-d666-493b-b60c-c1df5aa7119e.html",
+      "category": "economia",
+      "importance": 68,
+      "isShocking": false
+    },
+    {
+      "id": "bepicolombo-ostacoli-missione-mercurio",
+      "title": "Missione spaziale BepiColombo: un imprevisto tecnico rallenta il viaggio verso Mercurio",
+      "summary": "La sonda europea incontra difficoltà nello sgancio dello scudo solare, complicando le manovre di avvicinamento al pianeta.",
+      "details": "Le complessità dell'esplorazione spaziale tornano a farsi sentire per la sonda BepiColombo, missione congiunta dell'Agenzia Spaziale Europea e di quella giapponese. Durante il suo lungo tragitto verso Mercurio, il veicolo ha registrato un ostacolo imprevisto legato al mancato distacco di una protezione termica. Gli ingegneri stanno valutando l'impatto di questo inconveniente sulle future misurazioni scientifiche e sulle traiettorie orbitali.",
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "27 Dic • 16:00",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "category": "scienza-tech",
+      "importance": 75,
+      "isShocking": false
+    },
+    {
+      "id": "spacex-starlink-restrizioni-ucraina",
+      "title": "SpaceX chiarisce in Congresso le limitazioni imposte a Starlink in Ucraina",
+      "summary": "L'azienda aeroportuale conferma la collaborazione con la difesa statunitense nella gestione delle comunicazioni per droni.",
+      "details": "In seguito a specifiche richieste di chiarimento giunte dal Congresso degli Stati Uniti, SpaceX ha fornito dettagli approfonditi circa le limitazioni operative applicate alla rete satellitare Starlink sul fronte ucraino. I vertici dell'azienda fondata da Elon Musk hanno spiegato che le restrizioni concordate rispondono a valutazioni strategiche condivise con l'Aeronautica militare americana per prevenire usi non previsti dei terminali.",
+      "readTime": "2 min",
+      "source": "Ars Technica",
+      "publishedAt": "27 Dic • 14:15",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "category": "scienza-tech",
+      "importance": 77,
+      "isShocking": false
+    },
+    {
+      "id": "funerali-comandante-hezbollah-libano",
+      "title": "Medio Oriente, celebrati i funerali del comandante di Hezbollah ucciso nel raid israeliano",
+      "summary": "La cerimonia segna un momento di estrema tensione dopo l'attacco ordinato dal governo guidato da Gadi Eisenkot.",
+      "details": "Il Libano ha dato l'addio al alto esponente militare di Hezbollah eliminato nel recente attacco aereo condotto da Israele. L'evento funebre rappresenta il culmine di una fase di forte escalation militare nella regione, la più grave registrata dall'inizio del mandato del nuovo esecutivo israeliano. La comunità internazionale segue con apprensione gli sviluppi sul confine, temendo ulteriori ritorsioni armate.",
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "27 Dic • 17:30",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
@@ -339,71 +486,53 @@
         "lat": 33.8938,
         "lon": 35.5018
       },
-      "isShocking": true,
-      "importance": 95
+      "importance": 88,
+      "isShocking": true
     },
     {
-      "id": "pro-netanyahu-protesters-clash-tel-aviv",
-      "title": "Scontri a Tel Aviv tra manifestanti pro-Netanyahu e polizia",
-      "summary": "La polizia in assetto anti-sommossa ha impiegato granate stordenti per disperdere i dimostranti sulla principale autostrada.",
-      "details": "Momenti di forte tensione si sono registrati nel cuore di Tel Aviv, dove centinaia di manifestanti a sostegno del governo hanno forzato le barricate riversandosi sull'asse autostradale principale. L'intervento delle forze dell'ordine è stato deciso, con l'uso di strumenti di contenimento e la gestione di numerosi feriti tra i partecipanti.",
+      "id": "bolivia-ondata-caldo-el-nino",
+      "title": "Bolivia, ondata di caldo estremo collegata a El Niño: registrate tredici vittime",
+      "summary": "Il presidente Rodrigo Paz esprime profondo cordoglio mentre le temperature massime toccano punte record di quaranta gradi.",
+      "details": "Una grave emergenza climatica sta colpendo la Bolivia a causa di una violenta ondata di calore attribuita agli effetti del fenomeno meteorologico El Niño. Le temperature estreme hanno causato finora la morte di tredici persone in diverse regioni del Paese. Il presidente boliviano Rodrigo Paz ha dichiarato lo stato di allerta e vicinanza alle famiglie colpite, mentre le autorità sanitarie invitano la popolazione a evitare l'esposizione prolungata al sole.",
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "27 Dic • 09:15",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "27 Dic • 12:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
-        "name": "Tel Aviv, Israele",
-        "lat": 32.0853,
-        "lon": 34.7818
+        "name": "La Paz, Bolivia",
+        "lat": -16.5,
+        "lon": -68.15
       },
-      "isShocking": false,
-      "importance": 80
+      "importance": 76,
+      "isShocking": false
     },
     {
-      "id": "zelensky-warns-russian-strikes-ukraine",
-      "title": "Ucraina: Zelensky avverte su possibili attacchi massicci russi",
-      "summary": "L'avvertimento arriva dopo nuovi bombardamenti che hanno colpito Kiev, Zaporizhzhia e Odesa.",
-      "details": "Il presidente ucraino Volodymyr Zelensky ha lanciato un avviso ufficiale alla popolazione circa il rischio imminente di nuovi raid a suolo ucraino in vista dei prossimi passaggi negoziali e delle tregue. Le autorità locali segnalano già diverse vittime e feriti a seguito dei recenti missili caduti nella capitale e nei principali snodi del sud.",
+      "id": "parigi-chiusura-storico-bhv",
+      "title": "Parigi, chiude lo storico grande magazzino BHV dopo centosettanta anni di attività",
+      "summary": "Il celebre punto vendita aperto nel 1856 abbassa definitivamente le saracinesche a causa di prolungate difficoltà economiche.",
+      "details": "Un pezzo di storia commerciale della capitale francese scompare definitivamente. Il grande magazzino BHV, inaugurato nel lontano 1856 nel cuore di Parigi, ha chiuso i battenti dopo aver esaurito le opzioni di salvataggio e i tentativi di acquisizione falliti negli ultimi anni. La notizia segna la fine di un'epoca per lo shopping parigino e lascia un grande vuoto urbanistico e sentimentale tra i residenti.",
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "27 Dic • 07:30",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "27 Dic • 15:45",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
-        "name": "Kiev, Ucraina",
-        "lat": 50.4501,
-        "lon": 30.5234
+        "name": "Parigi, Francia",
+        "lat": 48.8566,
+        "lon": 2.3522
       },
-      "isShocking": true,
-      "importance": 88
+      "importance": 73,
+      "isShocking": false
     },
     {
-      "id": "finland-accuses-russia-airspace-violation",
-      "title": "La Finlandia accusa la Russia di una nuova violazione dello spazio aereo",
-      "summary": "Il Ministero della Difesa di Helsinki ha avviato un'indagine formale sull'incidente.",
-      "details": "A pochi giorni dall'intercettazione e dall'abbattimento di un presunto missile nei cieli finlandesi, il governo di Helsinki denuncia una nuova presunta violazione dei propri confini territoriali aerei da parte russa. Le autorità militari trattano l'episodio con la massima serietà, confermando l'apertura immediata di accertamenti approfonditi.",
+      "id": "cameroun-calca-concerto-tiakola",
+      "title": "Tragedia in Camerun, oltre venti morti in una calca all'ingresso di un concerto",
+      "summary": "La forte pressione della folla ai cancelli del locale ha provocato il crollo e il calpestamento di numerosi spettatori.",
+      "details": "Una grave tragedia si è verificata in Camerun prima dell'esibizione dell'artista Tiakola, dove più di venti persone hanno perso la vita a causa di una calca incontrollata. Secondo le testimonianze raccolte sul posto, la folla ammassata agli ingressi della struttura ha iniziato a spingere con violenza, facendo cadere molti partecipanti che sono stati travolti. Le autorità locali hanno avviato un'indagine per accertare le responsabilità sulla gestione della sicurezza.",
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "27 Dic • 06:45",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "location": {
-        "name": "Helsinki, Finlandia",
-        "lat": 60.1699,
-        "lon": 24.9384
-      },
-      "isShocking": false,
-      "importance": 78
-    },
-    {
-      "id": "cameroon-stadium-crush-concert",
-      "title": "Tragedia in Camerun: nove morti in una calca prima del concerto",
-      "summary": "La calca si è formata all'ingresso della struttura a causa della forte pressione della folla accorsa per assistere all'evento.",
-      "details": "Una drammatica congestione di pubblico all'ingresso di un palazzetto in Camerun ha causato la morte di nove persone, rimaste calpestate durante le fasi di accesso a un concerto musicale molto atteso. Numerosi i feriti soccorsi sul posto e trasportati d'urgenza nelle strutture ospedaliere della zona.",
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "27 Dic • 05:20",
+      "publishedAt": "27 Dic • 19:20",
       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
       "location": {
@@ -411,189 +540,81 @@
         "lat": 3.848,
         "lon": 11.5021
       },
-      "isShocking": true,
-      "importance": 82
+      "importance": 86,
+      "isShocking": true
     },
     {
-      "id": "fismo-confesercenti-caos-pre-saldi",
-      "title": "Fismo-Confesercenti lancia l'allarme: caos pre-saldi online e social",
-      "summary": "Le vendite sottobanco e l'elusione delle regole digitali costano al settore perdite stimate fino a 500 milioni di euro.",
-      "details": "Il comparto del commercio al dettaglio affronta un periodo di forte turbolenza in vista della stagione degli sconti invernali. Secondo le rilevazioni di Fismo-Confesercenti, la diffusione incontrollata di promozioni irregolari attraverso piattaforme social e canali digitali sta alterando la concorrenza leale, sottraendo risorse preziose agli esercizi commerciali tradizionali.",
-      "keyPoints": [
-        "Perdite economiche stimate fino a 500 milioni di euro",
-        "Elusione sistematica delle normative sui saldi tramite i social media",
-        "Richiesta urgente di controlli mirati sul commercio elettronico"
-      ],
+      "id": "guinea-ct-duarte-dimissioni-stipendi",
+      "title": "Calcio internazionale, il CT della Guinea Duarte si dimette denunciando i mancati stipendi",
+      "summary": "Il tecnico portoghese ha ufficializzato l'addio alla panchina spiegando che i mesi di arretrati non pagati hanno reso inevitabile la decisione.",
+      "details": "Scossone nel calcio africano con le dimissioni del commissario tecnico della selezione nazionale della Guinea, il portoghese Duarte. L'allenatore ha motivato la separazione con la gravità della situazione finanziaria federale, denunciando il mancato pagamento di numerosi mesi di stipendio. Una scelta sofferta ma ritenuta indispensabile per tutelare la propria dignità professionale e dare una scossa all'ambiente sportivo.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "27 Dic • 11:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fismo-confesercenti-caos-pre-saldi-online-e-sui-social-si-aggirano-i-divieti_23df6eb2-1a52-418a-874f-1f1b4353bf9a.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 74
-    },
-    {
-      "id": "ansaldo-energia-franco-tosi",
-      "title": "Ansaldo Energia conferma la trattativa per l'acquisizione della Franco Tosi",
-      "summary": "Un'operazione industriale strategica finalizzata a consolidare il comparto della meccanica pesante italiana.",
-      "details": "Proseguono i negoziati tra Ansaldo Energia e la storica realtà produttiva della Franco Tosi. La trattativa rappresenta un tassello fondamentale nel piano di rilancio e riorganizzazione dell'industria meccanica nazionale, con l'obiettivo di preservare competenze tecniche d'eccellenza e garantire la stabilità occupazionale sul territorio.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 16:20",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 70
-    },
-    {
-      "id": "obbligo-telelettura-riscaldamento-condomini",
-      "title": "Condomini, dal 1 gennaio scatta l'obbligo di telelettura per il riscaldamento",
-      "summary": "La nuova normativa mira a incrementare la trasparenza dei consumi energetici e a favorire il risparmio domestico.",
-      "details": "A partire dal prossimo primo gennaio entrerà in vigore l'obbligo di installazione dei sistemi di telelettura per gli impianti di riscaldamento centralizzati nei condomini italiani. La misura, che prevede specifiche eccezioni tecniche, punta a fornire agli utenti dati puntuali sui consumi effettivi, incentivando comportamenti virtuosi ed efficientamento energetico.",
-      "keyPoints": [
-        "Decorrenza ufficiale fissata al 1° gennaio",
-        "Trasparenza e contabilizzazione puntuale dei consumi condominiali",
-        "Previste deroghe tecniche per particolari casistiche impiantistiche"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 14:10",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 76
-    },
-    {
-      "id": "italiani-proprietari-di-casa-massimi",
-      "title": "Mercato immobiliare: il 77% degli italiani vive in una casa di proprietà",
-      "summary": "Il dato tocca i massimi storici dal 2004, confermando la forte propensione all'acquisto mattone su mattone.",
-      "details": "L'Italia si conferma un paese di proprietari immobiliari. Secondo i dati diffusi, quasi otto cittadini su dieci risiedono oggi in un'abitazione di proprietà, registrando un incremento significativo di quasi cinque punti percentuali rispetto agli ultimi anni e riportando l'indicatore ai livelli record registrati nel 2004.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 12:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
-      "category": "economia",
-      "isShocking": false,
-      "importance": 68
-    },
-    {
-      "id": "allarme-esperti-estinzione-ia",
-      "title": "Intelligenza Artificiale, l'allarme dei ricercatori: 'Rischio estinzione'",
-      "summary": "Una vasta platea di scienziati e leader industriali paragona la minaccia dell'IA avanzata a quella delle pandemie.",
-      "details": "Decine di luminari della tecnologia, inclusi vertici di spicco delle principali aziende globali e ricercatori italiani, hanno sottoscritto un appello formale per mettere in guardia l'umanità dai pericoli esistenziali legati a uno sviluppo incontrollato dell'Intelligenza Artificiale. Il documento richiede l'istituzione immediata di protocolli di sicurezza internazionali.",
-      "keyPoints": [
-        "Lettera aperta firmata da oltre 350 leader dell'industria tecnologica",
-        "Parallelogramma tra rischi dell'IA e crisi pandemiche globali",
-        "Appello urgente per una governance globale e vincolante"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 11:30",
-      "url": "https://www.ansa.it/sito/notizie/tecnologia/hitech/2023/05/30/lallarme-dei-big-rischio-estinzione-rispetto-ia_3afde5e5-7bcf-464e-b3aa-aee6577a9b23.html",
-      "category": "scienza-tech",
-      "isShocking": true,
-      "importance": 92
-    },
-    {
-      "id": "spacex-starlink-restrictions-ukraine",
-      "title": "SpaceX dettaglia al Congresso le restrizioni sull'uso di Starlink in Ucraina",
-      "summary": "La società aerospaziale difende i limiti imposti alle comunicazioni dei droni in accordo con i vertici militari.",
-      "details": "In risposta alle recenti interrogazioni parlamentari negli Stati Uniti, i dirigenti di SpaceX hanno illustrato i criteri tecnici e strategici che hanno guidato la limitazione d'uso della rete satellitare Starlink nei territori ucraini. L'azienda ha ribadito che tali misure restrittive sono state adottate in pieno coordinamento con le valutazioni della difesa americana.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "27 Dic • 09:00",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 75
-    },
-    {
-      "id": "bepicolombo-spacecraft-mercury-obstacle",
-      "title": "Missione BepiColombo: una nuova complicazione sulla rotta verso Mercurio",
-      "summary": "Un intoppo nel meccanismo di sgancio dello scudo solare mette alla prova la complessità della sonda europeo-giapponese.",
-      "details": "La sonda interplanetaria BepiColombo, impegnata in uno dei viaggi più complessi mai progettati dall'Agenzia Spaziale Europea, sta affrontando una sfida tecnica legata al mancato distacco dello scudo termico protettivo. Gli ingegneri della missione stanno analizzando i dati per valutarne le ripercussioni sul ritorno scientifico complessivo.",
-      "readTime": "2 min",
-      "source": "Ars Technica",
-      "publishedAt": "27 Dic • 08:30",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 73
-    },
-    {
-      "id": "torino-riprende-gli-allenamenti-filadelfia",
-      "title": "Torino: mister Abate ritrova la squadra al Filadelfia in vista del Venezia",
-      "summary": "Dopo la sosta natalizia, i granata tornano in campo per preparare i prossimi impegni di campionato.",
-      "details": "Ricomincia l'attività sportiva in casa Torino dopo la pausa festiva. Al centro sportivo Filadelfia, l'allenatore Ignazio Abate ha radunato il gruppo per avviare la preparazione in vista della prossima e delicata sfida di Serie A contro il Venezia, focalizzandosi su carichi di lavoro e recupero atletico.",
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "27 Dic • 11:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/torino-abate-ritrova-i-suoi-al-filadelfia-riprendono-i-lavori_f4af360e-4feb-4ebe-b387-ffb06e2993a8.html",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "28 Dic • 08:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_210e8e16-0186-4f9e-be43-197788023e24.html",
       "category": "sport",
       "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 62
+      "importance": 71,
+      "isShocking": false
     },
     {
-      "id": "donnarumma-errori-boxing-day-premier",
-      "title": "Premier League, critiche dei media inglesi per Donnarumma dopo il Boxing Day",
-      "summary": "La stampa britannica boccia la prestazione del portiere definendo 'ridicoli' gli errori commessi durante la giornata di festa.",
-      "details": "Il turno di campionato inglese del Boxing Day lascia strascichi polemici per il portiere italiano, finito nel mirino dei tabloid locali a causa di imprecisioni decisive che hanno condizionato il risultato della sua squadra. Il tecnico Maresca è intervenuto invocando maggiore concentrazione e un periodo di riposo per ritrovare la forma ottimale.",
+      "id": "zverev-ruud-six-kings-slam-semifinale",
+      "title": "Tennis, Alexander Zverev batte Casper Ruud e conquista la semifinale del torneo",
+      "summary": "Il tennista norvegese è stato sconfitto in due set dal numero uno del ranking ATP in una sfida intensa.",
+      "details": "Prosegue lo spettacolo nel torneo esibizione Six Kings Slam con l'affermazione di Alexander Zverev ai danni di Casper Ruud. Il tennista tedesco ha imposto il proprio gioco fin dalle prime battute, chiudendo la pratica in due set e guadagnandosi l'accesso alla fase successiva. Ad attenderlo in semifinale ci sarà adesso il numero uno del mondo Novak Djokovic, in un match che promette scintille sul terreno di gioco.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "27 Dic • 10:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/27/premier-league-donnarumma-ci-ricasca-nel-boxing-day-i-media-inglesi-errori_c29a7d3e-baf6-43c5-ac07-3ff2b522fb89.html",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "27 Dic • 22:15",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
+      "category": "sport",
+      "subCategory": "tennis",
+      "importance": 74,
+      "isShocking": false
+    },
+    {
+      "id": "calciomercato-invernale-serie-a-2026",
+      "title": "Calciomercato invernale ai nastri di partenza: da Dorgu a Varela, tutti a caccia del colpo",
+      "summary": "La sessione di riparazione sta per aprirsi ufficialmente: la Juventus valuta Taylor mentre il Napoli punta su Zirkzee.",
+      "details": "Con l'avvicinarsi dell'apertura ufficiale della finestra di trasferimenti invernale, i direttori sportivi dei club di Serie A sono pronti a definire le strategie per rinforzare le rose. Le voci e le trattative preliminari si intensificano: tra i profili più ambiti figurano giovani talenti e giocatori di esperienza internazionale. La Juventus segue con attenzione le evoluzioni per la difesa e il centrocampo, mentre il Napoli cerca soluzioni offensive di spessore.",
+      "readTime": "2 min",
+      "source": "RSS di Sport - ANSA.it",
+      "publishedAt": "27 Dic • 18:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/27/calciomercato-da-dorgu-a-varela-da-domani-tutti-a-caccia-del-colpo_f8574ff0-531d-4e61-b1dd-129203990bf4.html",
       "category": "sport",
       "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 71
+      "importance": 79,
+      "isShocking": false
     },
     {
-      "id": "simone-inzaghi-appendicite-operazione",
-      "title": "Simone Inzaghi operato d'urgenza per appendicite: le condizioni",
-      "summary": "Intervento perfettamente riuscito per il tecnico dell'Al Hilal, che tornerà in panchina tra pochi giorni.",
-      "details": "Momenti di apprensione rientrati per l'allenatore italiano Simone Inzaghi, sottoposto a un'operazione chirurgica d'urgenza a causa di un attacco acuto di appendicite. Dalle rassicurazioni diffuse dai familiari e dal club saudita emerge che il tecnico sta recuperando rapidamente e riprenderà la guida della squadra nel giro di pochissimi giorni.",
+      "id": "himalaya-neve-record-valanghe",
+      "title": "Himalaya, nevicate e piogge record provocano valanghe e almeno dodici vittime",
+      "summary": "Le precipitazioni anomale degli ultimi due giorni mettono in pericolo la regione montana, con esperti che collegano il fenomeno a El Niño.",
+      "details": "Condizioni meteorologiche estreme colpiscono la catena montuosa dell'Himalaya, dove eccezionali nevicate e piogge torrenziali hanno causato la morte di almeno dodici persone nelle ultime quarantotto ore. L'allarme valanghe e smottamenti rimane elevato in tutto il settore montano. I meteorologi spiegano che l'intensità insolita delle precipitazioni è riconducibile agli impatti globali del ciclo climatico di El Niño sulla regione.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 19:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/simone-inzaghi-operato-durgenza_88805412-601d-463b-a164-f114a0901e4a.html",
-      "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 67
+      "source": "BBC News",
+      "publishedAt": "27 Dic • 13:10",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Kathmandu, Nepal",
+        "lat": 27.7172,
+        "lon": 85.324
+      },
+      "importance": 81,
+      "isShocking": false
     },
     {
-      "id": "nba-flagg-trascinatore-dallas-quarta",
-      "title": "NBA: Dallas cala il poker, Flagg illumina la notte con 41 punti e 15 assist",
-      "summary": "Il ventenne prodigio continua a infrangere record storici guidando i Mavericks alla quarta vittoria consecutiva.",
-      "details": "Prosegue inarrestabile la marcia dei Dallas Mavericks nella regular season NBA grazie alle prestazioni strabilianti del loro giovane fuoriclasse. Nella última uscita, il ventenne ha fatto registrare cifre monumentali con 41 punti e 15 assist refertati, confermando una leadership tecnica precoce e trascinando la squadra al quarto successo di fila.",
+      "id": "progetto-arte-rugby-zagabria",
+      "title": "Inclusione e sport: il programma europeo Fridas porta il rugby in carrozzina a Zagabria",
+      "summary": "Giovani provenienti da cinque Paesi si riuniscono nell'ambito dell'iniziativa Erasmus+ Sport per abbattere ogni barriera.",
+      "details": "Lo sport come veicolo universale di integrazione e superamento delle disabilità trova nuova espressione nella tappa zagabrotta del progetto internazionale Fridas. Sostenuto dal programma europeo Erasmus+ Sport, l'evento ha visto la partecipazione attiva di ragazzi e ragazze dagli undici ai diciassette anni. Attraverso laboratori artistici e partite dimostrative di rugby in carrozzina, i giovani partecipanti hanno promosso valori di solidarietà e rispetto reciproco.",
       "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "27 Dic • 08:10",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/27/nba-flagg-ancora-trascinatore-dallas-vince-la-quarta-di-fila_e1c8858d-621e-435d-8dc0-22f7e3703004.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 79
-    },
-    {
-      "id": "addio-ernesto-colnago-maestro-bici",
-      "title": "Addio a Ernesto Colnago, leggendario costruttore di biciclette",
-      "summary": "Si è spento a 94 anni l'artigiano brianzolo che ha scritto la storia del ciclismo mondiale con le sue creazioni.",
-      "details": "Il mondo dello sport piange Ernesto Colnago, autentico genio e pioniere della meccanica applicata al ciclismo. Con le sue biciclette innovative e curate nei minimi dettagli, intere generazioni di campioni leggendari hanno conquistato le corse più prestigiose del pianeta, consacrandolo come il sarto indiscusso delle due ruote.",
-      "keyPoints": [
-        "Scompare all'età di 94 anni il celebre costruttore brianzolo",
-        "Le sue biciclette hanno trionfato nelle competizioni internazionali più importanti",
-        "Cordoglio unanime da parte della Federazione Ciclistica Italiana e dei campioni storici"
-      ],
-      "readTime": "2 min",
-      "source": "ANSA.it",
-      "publishedAt": "26 Dic • 15:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_bfe30255-18db-4377-a6b3-bdfe1bdb07f1.html",
-      "category": "sport",
-      "subCategory": "generale",
-      "isShocking": false,
-      "importance": 85
+      "source": "Primo piano ANSA - ANSA.it",
+      "publishedAt": "26 Dic • 15:00",
+      "url": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
+      "category": "cronaca",
+      "importance": 62,
+      "isShocking": false
     }
   ]
 }
