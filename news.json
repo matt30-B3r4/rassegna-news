@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T06:45:27.355897+01:00",
-  "editionLabel": "Aggiornato 01/01/2027 • 06:45",
+  "updatedAt": "2027-01-01T22:37:02.343328+01:00",
+  "editionLabel": "Aggiornato 01/01/2027 • 22:37",
   "sportCenter": {
     "calcio": {
       "standings": [
@@ -271,435 +271,439 @@
   },
   "articles": [
     {
-      "id": "valanga-kashmir-vittime",
-      "title": "Tragedia in Kashmir: almeno 60 morti dopo che una valanga ha seppellito un villaggio",
-      "summary": "Una massiccia valanga ha travolto un villaggio in Kashmir provocando almeno sessanta vittime. Le operazioni di soccorso procedono con estrema difficoltà a causa delle condizioni meteorologiche proibitive.",
-      "details": "La situazione sul campo resta drammatica dopo il distacco della slavina che ha isolato l'area montana. Le autorità locali denunciano la durezza del clima che rallenta il recupero dei corpi e l'assistenza ai sopravvissuti. Si teme che il bilancio finale possa aggravarsi ulteriormente nelle prossime ore.",
+      "id": "stop-home-banking-banche-hacker",
+      "title": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
+      "summary": "Sospensione precauzionale disposta dal Cse per sventare minacce informatiche. Clienti temporaneamente impossibilitati a effettuare bonifici e operazioni online.",
+      "details": "Diverse banche italiane hanno interrotto i servizi di home banking in via cautelativa per fronteggiare una serie di attacchi informatici coordinati. La misura, coordinata dal Cse, durerà fino al 4 gennaio per consentire il rafforzamento delle difese digitali e la messa in sicurezza dei dati sensibili degli utenti.",
       "keyPoints": [
-        "Almeno 60 vittime accertate tra la popolazione locale",
-        "Condizioni meteo estreme che bloccano i soccorsi",
-        "Villaggio completamente distrutto dalla massa di neve"
+        "Sospensione attiva fino a lunedì 4 gennaio",
+        "Impossibilità temporanea di eseguire bonifici e pagamenti online",
+        "Misura precauzionale del Cse per tutelare i sistemi"
       ],
       "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "31 Dic • 21:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": true,
-      "importance": 98,
-      "location": {
-        "name": "Kashmir",
-        "lat": 33.2778,
-        "lon": 75.3412
-      }
-    },
-    {
-      "id": "escalation-tasse-auto-usa-canada",
-      "title": "Guerra commerciale: Trump alza i dazi doganali Usa sulle auto del Canada",
-      "summary": "Il presidente statunitense ha inasprito i dazi sul settore automobilistico canadese, alimentando nuove tensioni commerciali. Gli esperti avvertono sui rischi per la filiera nordamericana, la seconda al mondo per dimensioni.",
-      "details": "La mossa dell'amministrazione Usa rappresenta una nuova escalation nella politica dei dazi, colpendo duramente l'interscambio con il Canada. Gli analisti temono ripartire catene di montaggio e forniture transfrontaliere, con forti contraccolpi sui mercati finanziari e industriali dell'intera regione.",
-      "keyPoints": [
-        "Innalzamento unilaterale dei dazi sulle auto dal Canada",
-        "Rischio di blocco per la seconda filiera automotive globale",
-        "Preoccupazione tra i produttori e gli esperti di economia"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "31 Dic • 20:30",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": true,
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 12:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html",
+      "category": "cronaca",
       "importance": 90,
-      "location": {
-        "name": "Ottawa, Canada",
-        "lat": 45.4215,
-        "lon": -75.6972
-      }
+      "isShocking": true
     },
     {
-      "id": "iran-allerta-crisi-petrolio",
-      "title": "Tensioni nel Golfo, l'Iran avverte gli Stati Uniti mentre il greggio vola oltre l'8%",
-      "summary": "Teheran si dichiara pronta al confronto mentre Washington valuta nuove opzioni militari. L'instabilità geopolitica fa impennare i prezzi del petrolio e del gas sui mercati internazionali.",
-      "details": "Il clima di tensione nell'area mediorientale continua a surriscaldarsi, con dichiarazioni bellicose da parte iraniana e indiscrezioni sui piani di risposta statunitensi. Gli operatori finanziari reagiscono immediatamente spingendo al rialzo le quotazioni energetiche, con il Brent che supera quota 89 dollari al barile.",
+      "id": "attacchi-usa-cantiere-navale-l'avana",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "Il corrispondente della BBC visita la struttura militare cubana distrutta dai recenti raid statunitensi. Le autorità locali parlano di droni difensivi.",
+      "details": "Nei giorni successivi ai raid aerei condotti dagli Stati Uniti, il corrispondente della BBC Will Grant ha potuto esaminare i danni all'interno del cantiere navale e della struttura militare a L'Avana. I vertici militari cubani hanno dichiarato che il complesso ospitava esclusivamente droni a uso difensivo, respingendo ogni accusa di finalità offensive.",
       "keyPoints": [
-        "Iran in stato di massima allerta militare",
-        "Prezzi del petrolio in forte rialzo sui timori di conflitto",
-        "Mercati energetici globali in forte fibrillazione"
+        "Ispezione giornalistica nel cantiere navale colpito",
+        "Le autorità cubane negano la natura offensiva dei droni custoditi",
+        "Tensioni crescenti tra Washington e L'Avana"
       ],
       "readTime": "2 min",
       "source": "BBC News",
-      "publishedAt": "31 Dic • 19:45",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "01 Gen • 10:15",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "category": "esteri",
-      "isShocking": true,
-      "importance": 95,
-      "location": {
-        "name": "Teheran, Iran",
-        "lat": 35.6892,
-        "lon": 51.389
-      }
-    },
-    {
-      "id": "tornado-california-maltempo-capodanno",
-      "title": "Maltempo estremo in California: un tornado si abbatte su Los Angeles",
-      "summary": "Una tempesta violenta ha scompaginato i festeggiamenti di Capodanno nella California meridionale. Allagamenti, forti venti e piogge torrenziali mettono a dura prova la regione.",
-      "details": "La situazione meteorologica resta critica in tutta la costa occidentale degli Stati Uniti, colpita da precipitazioni eccezionali e persino da un raro tornado nell'area di Los Angeles. Le autorità locali invitano i cittadini alla massima prudenza di fronte al rischio di inondazioni estese.",
-      "keyPoints": [
-        "Tornado inatteso nell'area metropolitana di Los Angeles",
-        "Festeggiamenti di Capodanno compromessi dal maltempo",
-        "Allerta prolungata per piogge torrenziali e allagamenti"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "31 Dic • 18:30",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 78,
-      "location": {
-        "name": "Los Angeles, Stati Uniti",
-        "lat": 34.0522,
-        "lon": -118.2437
-      }
-    },
-    {
-      "id": "russia-ucraina-scambio-prigionieri-tregua",
-      "title": "Ucraina, scatta lo scambio di prigionieri mentre la tregua di Capodanno resiste",
-      "summary": "Mosca e Kiev procedono a un nuovo rilascio di detenuti nonostante le accuse reciproche di violazione del cessate il fuoco. La tregua di quarantotto ore mostra segnali di tenuta sul terreno.",
-      "details": "Nonostante le denunce di limitati scontri e la perdita di alcune vite umane nel primo giorno, il fragile accordo di tregua per le festività continua a reggere in gran parte del fronte. Lo scambio di prigionieri rappresenta un piccolo spiraglio di dialogo in un contesto di conflitto ancora apertissimo.",
-      "keyPoints": [
-        "Nuovo scambio di prigionieri tra Russia e Ucraina",
-        "Cessate il fuoco di 48 ore formalmente rispettato",
-        "Segnalate comunque violazioni isolate e vittime nei primi giorni"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "31 Dic • 17:15",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 82,
-      "location": {
-        "name": "Kiev, Ucraina",
-        "lat": 50.4501,
-        "lon": 30.5234
-      }
-    },
-    {
-      "id": "cuba-difficolta-tensioni-usa",
-      "title": "L'Avana tra crisi economica e tensioni con gli Stati Uniti: l'anno più duro per Cuba",
-      "summary": "Strade e quartieri dell'Avana riflettono un clima di forte tensione in seguito alle recenti pressioni e ai raid statunitensi. La popolazione locale affronta una fase di gravissima difficoltà economica.",
-      "details": "Il reportage dalla capitale cubana evidenzia il malcontento e le ristrettezze vissute dai cittadini in un momento storico particolarmente complesso per l'isola caraibica. Le ripercussioni delle tensioni geopolitiche si sommano a una crisi strutturale che strangola i servizi e la vita quotidiana.",
-      "keyPoints": [
-        "Clima di forte tensione sociale e politica all'Avana",
-        "Impatto economico e politico dei recenti scontri con Washington",
-        "Difficoltà crescenti per la popolazione civile"
-      ],
-      "readTime": "2 min",
-      "source": "BBC News",
-      "publishedAt": "31 Dic • 16:00",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "category": "esteri",
-      "isShocking": false,
-      "importance": 76,
       "location": {
         "name": "L'Avana, Cuba",
         "lat": 23.1136,
         "lon": -82.3666
-      }
+      },
+      "importance": 85,
+      "isShocking": true
     },
     {
-      "id": "greggio-gas-rialzo-hormuz",
-      "title": "Mercati energetici in subbuglio: volano greggio e gas dopo gli incidenti nello Stretto di Hormuz",
-      "summary": "Le tensioni geopolitiche e gli incidenti navali a Hormuz spingono le quotazioni del petrolio sopra gli 89 dollari e fanno schizzare il gas naturale. Preoccupazione per l'impatto sull'inflazione europea.",
-      "details": "Il blocco parziale e le minacce alla navigazione mercantile nello Stretto di Hormuz si ripercuotono immediatamente sui listini energetici internazionali. Il Brent e il metano registrano balzi consistenti, costringendo i governi a monitorare con attenzione la stabilità degli approvvigionamenti all'avvio del nuovo anno.",
+      "id": "attacchi-israeliani-gaza-vittime",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "Nuova escalation nella striscia di Gaza con un bilancio di 18 vittime palestinesi. Proseguono le operazioni militari sotto l'esecutivo di Gadi Eisenkot.",
+      "details": "Testimoni oculari e fonti mediche locali confermano che una serie di attacchi israeliani ha provocato la morte di 18 persone a Gaza. Le offensive fanno parte della campagna militare intensificata da quando il primo ministro Gadi Eisenkot ha assunto l'incarico con l'obiettivo dichiarato di smantellare definitivamente il governo di Hamas.",
       "keyPoints": [
-        "Brent stabilmente sopra quota 89 dollari al barile",
-        "Gas naturale oltre i 66,5 euro per effetto delle tensioni",
-        "Rischio contraccolpi per le economie occidentali"
+        "18 vittime confermate da medici e testimoni",
+        "Attacchi quasi quotidiani nella regione",
+        "Obiettivo strategico del governo guidato da Gadi Eisenkot"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "31 Dic • 18:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
+      "source": "BBC News",
+      "publishedAt": "01 Gen • 09:30",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Gaza, Territori Palestinesi",
+        "lat": 31.5016,
+        "lon": 34.4668
+      },
+      "importance": 88,
+      "isShocking": true
+    },
+    {
+      "id": "esplosione-camion-new-york",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "Un'esplosione di un camion nel quartiere di East Village a New York ferisce otto persone. Le autorità escludono la pista dolosa.",
+      "details": "Un violento scoppio ha scosso a mezzogiorno il quartiere di East Village a New York City, causando il ferimento di otto persone. Secondo i primi rilievi effettuati dalle autorità locali, l'episodio sarebbe di natura accidentale e legato a cause fortuite, escludendo al momento ipotesi di attentato.",
+      "keyPoints": [
+        "Otto persone ferite nell'esplosione",
+        "Incidente avvenuto nel quartiere East Village",
+        "Autorità orientate verso la pista accidentale"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "01 Gen • 18:45",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "New York, Stati Uniti",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "importance": 78,
+      "isShocking": false
+    },
+    {
+      "id": "valanga-kashmir-sopravvissuti",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "In Kashmir gli abitanti locali hanno scavato per giorni tra la neve alla ricerca di superstiti dopo una valanga devastante.",
+      "details": "Isolati dal blackout delle telecomunicazioni e con le strade bloccate dalla neve, i residenti di un villaggio in Kashmir hanno dovuto organizzarsi autonomamente per scavare tra i detriti e cercare i sopravvissuti alla recente valanga, lamentando il ritardo dei soccorsi istituzionali.",
+      "keyPoints": [
+        "Soccorsi locali improvvisati per giorni",
+        "Reti mobili oscurate e vie di comunicazione bloccate",
+        "Testimonianze raccolte dalla BBC sul campo"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "01 Gen • 11:20",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Srinagar, Kashmir",
+        "lat": 34.0837,
+        "lon": 74.7973
+      },
+      "importance": 80,
+      "isShocking": false
+    },
+    {
+      "id": "anniversario-incendio-crans-montana",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "A un anno dal tragico incendio nella località sciistica svizzera di Crans-Montana, le vittime e i feriti lottano per ricostruire le proprie vite.",
+      "details": "Mentre Crans-Montana commemora le 41 persone decedute nel rogo dell'anno precedente, i sopravvissuti con lesioni permanenti raccontano il difficile percorso di recupero fisico e psicologico. Ogni passo in avanti viene vissuto come una simbolica vittoria contro il trauma.",
+      "keyPoints": [
+        "Commemorazione delle 41 vittime del rogo",
+        "Le testimonianze dei feriti gravi a un anno di distanza",
+        "Il difficile ritorno alla normalità nella località svizzera"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "01 Gen • 08:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Crans-Montana, Svizzera",
+        "lat": 46.3129,
+        "lon": 7.4828
+      },
+      "importance": 72,
+      "isShocking": false
+    },
+    {
+      "id": "personale-ambasciata-britannica-iran",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "Il Foreign Office britannico annuncia il ritiro temporaneo del personale diplomatico dall'ambasciata in Iran.",
+      "details": "Il governo di Londra ha disposto il richiamo temporaneo dei funzionari presenti nell'ambasciata britannica a Teheran. La decisione arriva in un clima di forte tensione diplomatica, sebbene il presidente degli Stati Uniti Donald Trump abbia ridimensionato i timori parlando di azioni imminenti.",
+      "keyPoints": [
+        "Ritiro temporaneo dei diplomatici britannici da Teheran",
+        "Misure di sicurezza preventive del Foreign Office",
+        "Contesto geopolitico regionale complesso"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "01 Gen • 14:10",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Teheran, Iran",
+        "lat": 35.6892,
+        "lon": 51.389
+      },
+      "importance": 79,
+      "isShocking": false
+    },
+    {
+      "id": "capodanno-feste-mondiali",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "Le immagini più suggestive dei festeggiamenti globali per l'arrivo del 2027 tra fuochi d'artificio e spettacoli di luce.",
+      "details": "Le principali metropoli del pianeta hanno dato il benvenuto al nuovo anno con imponenti spettacoli pirotecnici e folle oceaniche. Da Sydney a New York, passando per le capitali europee, la fotogalleria documenta la gioia e la speranza con cui il mondo ha salutato il 2027.",
+      "keyPoints": [
+        "Spettacoli pirotecnici globali per il Capodanno 2027",
+        "Grandi eventi di piazza in tutto il mondo",
+        "Galleria fotografica delle celebrazioni"
+      ],
+      "readTime": "2 min",
+      "source": "BBC News",
+      "publishedAt": "01 Gen • 06:00",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "category": "esteri",
+      "location": {
+        "name": "Sydney, Australia",
+        "lat": -33.8688,
+        "lon": 151.2093
+      },
+      "importance": 60,
+      "isShocking": false
+    },
+    {
+      "id": "novita-casa-bonus-ristrutturazioni-2027",
+      "title": "Condono, cedolare e bonus, tutte le novità per la casa del 2027",
+      "summary": "Confermate le principali agevolazioni fiscali per le ristrutturazioni edilizie e i bonus mobili per l'anno appena iniziato.",
+      "details": "Il pacchetto di misure economiche per il 2027 conferma il sostegno al settore immobiliare e ai lavori di riqualificazione energetica. Tra le conferme figurano le detrazioni fiscali per le ristrutturazioni e gli incentivi legati all'acquisto di arredi, offrendo stabilità ai contribuenti.",
+      "keyPoints": [
+        "Proroga delle detrazioni per le ristrutturazioni",
+        "Confermati i bonus mobili e le agevolazioni",
+        "Misure a supporto del settore edilizio"
+      ],
+      "readTime": "2 min",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 09:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 85
+      "importance": 75,
+      "isShocking": false
     },
     {
-      "id": "bitcoin-record-sicurezza-quantistica",
-      "title": "Criptovalute in salute: Bitcoin supera i 51 mila dollari trainato dai segnali sulla sicurezza quantistica",
-      "summary": "La principale criptovaluta archivia un rialzo del 4% toccando quota 51 mila dollari. Positive anche le performance di Ethereum e degli altri asset digitali principali.",
-      "details": "Il mercato delle criptovalute torna a correre grazie all'ottimismo degli investitori legato ai nuovi standard di crittografia e sicurezza contro le minacce informatiche future. Il superamento della soglia psicologica dei 51.000 dollari conferma la forte resilienza del settore in chiusura d'anno.",
+      "id": "saldi-invernali-2027-giro-affari",
+      "title": "Italiani a caccia di saldi, giro d'affari stimato a 6 miliardi di euro",
+      "summary": "Partono i saldi invernali in Valle d'Aosta, mentre dal 5 gennaio il via ufficiale coinvolgerà tutto il territorio nazionale.",
+      "details": "Cresce l'attesa per la stagione dei saldi invernali 2027, con circa 16 milioni di famiglie pronte ad approfittare degli sconti con un budget medio di 137 euro a testa. Il giro d'affari complessivo è stimato intorno ai 6 miliardi di euro, secondo le proiezioni di Confcommercio.",
       "keyPoints": [
-        "Bitcoin oltre i 51.000 dollari con un guadagno del 4%",
-        "Spinta positiva legata agli aggiornamenti sulla sicurezza quantistica",
-        "Buona tenuta anche per Ethereum"
+        "Partenza anticipata in Valle d'Aosta, dal 5 gennaio in tutta Italia",
+        "Coinvolte circa 16 milioni di famiglie",
+        "Budget medio pro capite di 137 euro"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "31 Dic • 17:30",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-bitcoin-su-51mila-dollari-con-segnali-consenso-su-sicurezza-quantistica_e9d24a92-2093-4050-84ed-cf5b673ee3a6.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 10:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 72
+      "importance": 70,
+      "isShocking": false
     },
     {
-      "id": "licenziamenti-logitech-melfi",
-      "title": "Crisi industriale a Melfi: quaranta lavoratori della Logitech licenziati via email",
-      "summary": "Dure proteste dei sindacati Uilm e Fismic per il licenziamento collettivo notificato per via telematica ai dipendenti dello stabilimento. Un provvedimento definito di inaudita gravità.",
-      "details": "La modalità digitale scelta per comunicare i 40 esuberi nel polo lucano ha scatenato la dura reazione delle sigle sindacali, che denunciano una totale assenza di rispetto sociale e umano. Si preannuncia una mobilitazione immediata per tutelare i posti di lavoro e aprire un tavolo di crisi urgente.",
+      "id": "venticinque-anni-euro-integrazione-europea",
+      "title": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+      "summary": "La moneta unica europea celebra il venticinquesimo anniversario in un momento cruciale per le sfide economiche dei Ventisette.",
+      "details": "L'euro taglia il traguardo dei 25 anni dalla sua introduzione materiale, confermandosi pilastro fondamentale dell'unione economica e monetaria. L'anniversario si celebra tuttavia in un contesto internazionale complesso, segnato da nuove tensioni e riforme necessarie per il futuro dell'Unione.",
       "keyPoints": [
-        "Quaranta lavoratori licenziati tramite comunicazione email",
-        "Immediata condanna e mobilitazione da parte di Uilm e Fismic",
-        "Richiesta di intervento istituzionale per la vertenza di Melfi"
+        "Celebrazione dei 25 anni della moneta unica",
+        "L'euro come fattore chiave di coesione nell'UE",
+        "Le sfide economiche future per i paesi dell'Eurozona"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "31 Dic • 16:45",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 08:30",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-for-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 80
+      "importance": 82,
+      "isShocking": false
     },
     {
-      "id": "borsa-europa-chiusura-anno",
-      "title": "Piazza Affari e Borse europee: seduta contrastata di fine anno tra petroliferi e compagnie aeree",
-      "summary": "I listini del Vecchio Continente archiviano l'ultima seduta dell'anno a ranghi ridotti. Il rally del greggio sostiene i titoli energetici ma penalizza il comparto dei trasporti.",
-      "details": "Nell'ultima giornata di scambi a orario ridotto, i mercati finanziari europei hanno risentito delle oscillazioni delle materie prime. Mentre Parigi e Francoforte hanno chiuso in lieve calo, la spinta dei petroliferi ha evitato flessioni più ampie, confermando un quadro prudente in vista del 2027.",
+      "id": "aumento-pedaggi-autostradali-2027",
+      "title": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+      "summary": "Entra in vigore l'adeguamento tariffario sulle autostrade italiane con un rincaro medio del 2,1%, definito in linea con l'inflazione.",
+      "details": "A partire da oggi scattano i nuovi listini per le tariffe autostradali sulla rete nazionale. Il Ministero delle Infrastrutture e dei Trasporti ha sottolineato che l'incremento del 2,1% risulta contenuto e perfettamente calibrato sui parametri dell'inflazione programmata.",
       "keyPoints": [
-        "Listini europei contrastati nell'ultima seduta del 2026",
-        "Titoli petroliferi in luce grazie al caro-greggio",
-        "Frenata per i titoli legati al trasporto aereo"
+        "Rincaro medio del 2,1% su scala nazionale",
+        "Adeguamento tariffario stabilito dal Mit",
+        "Aggiornamento in linea con l'inflazione programmata"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "31 Dic • 16:20",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 07:45",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 68
+      "importance": 73,
+      "isShocking": false
     },
     {
-      "id": "bankitalia-25-anni-euro",
-      "title": "Venticinque anni di moneta unica: Bankitalia celebra l'anniversario dell'euro su Palazzo Koch",
-      "summary": "La Banca d'Italia inaugura un'installazione celebrativa sulla facciata di Palazzo Koch per ricordare il quarto di secolo dall'introduzione della moneta unica europea.",
-      "details": "Con una serie di iniziative culturali e istituzionali previste per tutto il corso del 2027, Via Nazionale rende omaggio al percorso economico e sociale dell'euro. L'installazione luminosa rappresenta il primo tassello di un programma volto a ripercorrere l'integrazione monetaria continentale.",
+      "id": "rincari-sigarette-doppio-rialzo-accise",
+      "title": "Rincari in vista per le sigarette, nel 2027 doppio rialzo delle accise",
+      "summary": "Previsti due incrementi fiscali nel corso dell'anno sui prodotti da fumo, con il primo ritocco dei prezzi già attivo da gennaio.",
+      "details": "I fumatori dovranno fare i conti con nuovi rincari nel corso del 2027. La manovra economica prevede infatti un doppio innalzamento delle accise sui tabacchi lavorati: il primo adeguamento scatta immediatamente a gennaio, mentre il secondo rincaro è fissato per l'inizio del mese di luglio.",
       "keyPoints": [
-        "Celebrazioni ufficiali per i 25 anni dell'euro",
-        "Installazione artistica sulla sede centrale di Bankitalia",
-        "Eventi e approfondimenti programmati per tutto il 2027"
+        "Doppio aumento delle accise previsto per il 2027",
+        "Primo incremento effettivo già da gennaio",
+        "Secondo ritocco tariffario programmato per luglio"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "31 Dic • 15:50",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/bankitalia-celebra-i-25-anni-delleuro-installazione-su-palazzo-koch_8070d2e7-519b-42c6-a342-92da4e8c4645.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 11:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_b3ec901d-01f0-4c5c-b05e-a2d078f10718.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 60
+      "importance": 68,
+      "isShocking": false
     },
     {
-      "id": "caregiver-familiari-inps-domande",
-      "title": "Tutele sociali, da lunedì 4 gennaio via alle domande all'Inps per i caregiver familiari",
-      "summary": "L'istituto di previdenza chiarisce le modalità operative per il riconoscimento della figura di caregiver. L'avvio delle richieste non seguirà la logica del click day.",
-      "details": "Arrivano le istruzioni definitive per la presentazione delle istanze di riconoscimento dedicate ai caregiver familiari. L'Inps ha specificato che la procedura rimarrà aperta senza corsie preferenziali legate alla velocità di invio, garantendo così un esame sereno di tutte le posizioni aventi diritto.",
+      "id": "aeroporto-venezia-record-passeggeri",
+      "title": "L'aeroporto di Venezia raggiunge il record storico di 13 milioni di passeggeri",
+      "summary": "Traguardo eccezionale per lo scalo lagunare, che nel corso del 2026 ha consolidato la propria crescita grazie a nuovi progetti.",
+      "details": "Il traffico passeggeri dell'aeroporto Marco Polo di Venezia ha toccato quota 13 milioni, segnando il record storico per lo scalo. La direzione ha evidenziato come i significativi investimenti e le nuove rotte avviate nel 2026 abbiano premiato la strategia di sviluppo turistico e commerciale.",
       "keyPoints": [
-        "Presentazione delle domande attiva a partire dal 4 gennaio",
-        "Conferma che non si tratterà di un click day",
-        "Circolare Inps con tutti i dettagli procedurali"
+        "Superati i 13 milioni di passeggeri annui",
+        "Risultato record per lo scalo di Venezia",
+        "Crescita trainata dai nuovi progetti infrastrutturali"
       ],
       "readTime": "2 min",
-      "source": "RSS di Economia - ANSA.it",
-      "publishedAt": "31 Dic • 15:10",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-inps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 09:15",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/laeroporto-di-venezia-raggiunge-il-record-di-13-milioni-di-passeggeri_812356c1-ff4f-4ab2-9100-441da2b2c8fd.html",
       "category": "economia",
-      "isShocking": false,
-      "importance": 65
+      "importance": 71,
+      "isShocking": false
     },
     {
-      "id": "mondo-quantistico-oggetto-piu-grande",
-      "title": "Fisica quantistica da record: trasportato ai confini del microcosmo il più grande oggetto di sempre",
-      "summary": "Un cubetto delle dimensioni di un capello umano è stato portato nello stato quantistico. La scoperta apre nuove strade per misurare gli effetti della gravità microscopica.",
-      "details": "Un team di ricercatori ha compiuto un passo storico nella fisica sperimentale, riuscendo a sottomettere a leggi quantistiche un oggetto macroscopico mai spinto a tali livelli. Il risultato offre agli scienziati uno strumento inedito per indagare il confine tra la meccanica quantistica e la relatività generale.",
+      "id": "oggetto-quantistico-piu-grande-sempre",
+      "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
+      "summary": "Un team di ricercatori spinge un cubetto spesso come un capello nel regno della fisica quantistica, aprendo nuove vie allo studio della gravità.",
+      "details": "Un esperimento pionieristico ha permesso di portare un oggetto macroscopico, un minuscolo cubetto dello spessore di un capello umano, ai confini dello stato quantistico. Questa pietra miliare nella fisica consentirà agli scienziati di approfondire l'interazione tra la meccanica quantistica e gli effetti della forza di gravità.",
       "keyPoints": [
-        "Sperimentazione quantistica applicata a un oggetto spesso quanto un capello",
-        "Nuove prospettive per lo studio congiunto di gravità e meccanica quantistica",
-        "Importante traguardo della fisica fondamentale"
+        "Raggiunto il confine quantistico con un oggetto macroscopico",
+        "Dimensioni paragonabili allo spessore di un capello",
+        "Nuove prospettive per lo studio della gravità"
       ],
       "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "31 Dic • 14:30",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 14:00",
       "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
       "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 86
+      "importance": 89,
+      "isShocking": true
     },
     {
-      "id": "freenet-alternativa-internet-utenti",
-      "title": "Nasce Freenet 1.0: la nuova rete alternativa e decentralizzata gestita interamente dagli utenti",
-      "summary": "Ideata da Ian Clarke, la piattaforma rompe gli schemi tradizionali funzionando completamente senza server centralizzati e integrando già oltre 180 servizi digitali.",
-      "details": "Il panorama della rete si arricchisce di un protocollo innovativo che punta alla massima privacy e resistenza alla censura. Freenet 1.0 azzera la necessità di infrastrutture di server tradizionali, affidandosi a una comunità di nodi peer-to-peer per erogare servizi e contenuti in totale autonomia.",
+      "id": "robot-umanoide-nora-spettacolo-2027",
+      "title": "Nel 2027 arriva Nora, il robot umanoide pensato per il mondo dello spettacolo",
+      "summary": "Alto 1,74 metri, il nuovo robot sviluppato per l'intrattenimento sa ballare, suonare e memorizzare le conversazioni con gli interlocutori.",
+      "details": "Il panorama tecnologico del 2027 si arricchisce di Nora, un robot umanoide progettato specificamente per il settore dell'intrattenimento e dello spettacolo. Con un'altezza di 1,74 metri, il sistema è in grado di esibirsi in performance di ballo e musica, oltre a possedere avanzate capacità di interazione sociale e memoria.",
       "keyPoints": [
-        "Lancio ufficiale della versione 1.0 di Freenet",
-        "Architettura priva di server centrali basata sugli utenti",
-        "Oltre 180 servizi già attivi all'interno della piattaforma"
+        "Altezza di 1,74 metri e spiccate doti artistiche",
+        "Capacità di ballare, suonare e memorizzare le persone",
+        "Dispositivo ideato per il mondo dello showbusiness"
       ],
       "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "29 Dic • 12:00",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
-      "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 83
-    },
-    {
-      "id": "robot-umanoide-nora-spettacolo",
-      "title": "Debutta Nora nel 2027: il robot umanoide alto 1,74 metri pensato per il mondo dello spettacolo",
-      "summary": "In arrivo il nuovo automa capace di ballare, suonare strumenti musicali e ricordare le conversazioni avute con le persone. Un concentrato di ingegneria e intelligenza artificiale.",
-      "details": "Il mercato della robotica antropomorfa compie un balzo in avanti con la presentazione di Nora, un sistema avanzato progettato espressamente per l'intrattenimento e le performance artistiche. Grazie a capacità interattive sofisticate e doti motorie fluide, il robot promette di rivoluzionare il settore dello show business.",
-      "keyPoints": [
-        "Altezza di 1,74 metri e spiccate doti artistiche e di danza",
-        "Memoria conversazionale evoluta per interagire col pubblico",
-        "Commercializzazione e debutto previsti nel corso del 2027"
-      ],
-      "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "30 Dic • 11:00",
+      "source": "ANSA.it",
+      "publishedAt": "31 Dic • 16:30",
       "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/nel-2027-arriva-nora-il-robot-umanoide-pensato-per-il-mondo-dello_8639edd8-625c-4b7c-94e8-9bb18ba29a10.html",
       "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 79
+      "importance": 77,
+      "isShocking": false
     },
     {
-      "id": "pane-indigeno-amazzonia-archeologia",
-      "title": "Archeologia e botanica: il presunto fungo fossile in Amazzonia era in realtà antico pane",
-      "summary": "Una revisione scientifica svela la vera natura dei resti vegetali ritrovati nella foresta pluviale. Manipolati e conservati nel terreno dagli antichi abitanti, si trattava di preparazioni alimentari.",
-      "details": "Quelli che a lungo erano stati scambiati per funghi indigeni nelle regioni amazzoniche si sono rivelati essere pani rudimentali cotti e conservati sottoterra dalle popolazioni precolombiane. La scoperta riscrive le conoscenze sulle tecniche di lavorazione del cibo e sulle abitudini alimentari nell'antichità sudamericana.",
+      "id": "vortici-quantistici-bolle-sapone",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Uno studio dimostra come la matematica alla base del flusso delle bolle di sapone descriva accuratamente il comportamento dei vortici quantistici.",
+      "details": "Ricercatori hanno scoperto che la complessa fluidodinamica di una soluzione saponosa che scorre attorno a un ostacolo ricalca fedelmente le leggi dei vortici quantistici esotici. Questa analogia sperimentale offre un metodo visivo e accessibile per simulare fenomeni fisici altrimenti difficili da osservare in laboratorio.",
       "keyPoints": [
-        "Sfatata l'ipotesi della natura fungina dei reperti",
-        "Confermata la lavorazione umana e la conservazione nel suolo",
-        "Nuove luci sulle abitudini alimentari nell'antica Amazzonia"
+        "Utilizzo delle bolle di sapone per modellare la fisica quantistica",
+        "Corrispondenza matematica tra flussi fluidi e vortici",
+        "Nuovo approccio sperimentale per lo studio di fenomeni complessi"
       ],
       "readTime": "2 min",
       "source": "Ars Technica",
-      "publishedAt": "31 Dic • 10:00",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-fungus-were-actually-bread/",
+      "publishedAt": "01 Gen • 15:30",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
       "category": "scienza-tech",
-      "isShocking": false,
-      "importance": 70
+      "importance": 74,
+      "isShocking": false
     },
     {
-      "id": "iss-consigli-capodanno-sicuro",
-      "title": "Sanità, i consigli dell'Istituto Superiore di Sanità per un Capodanno sicuro tra botti e cenoni",
-      "summary": "Gli esperti mettono in guardia dai rischi legati ai fumi dei fuochi d'artificio e raccomandano moderazione a tavola per evitare di sottoporre il cuore a stress eccessivi.",
-      "details": "In occasione dei festeggiamenti di fine anno, l'Iss e i cardiologi italiani diffondono un decalogo di prevenzione per tutelare la salute pubblica. L'attenzione si concentra sulla pericolosità dei botti illegali, sulla qualità dell'aria e sulla necessità di evitare eccessi alimentari durante i cenoni tradizionali.",
+      "id": "bacterial-debris-internal-clocks",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "summary": "I residui batterici sono in grado di influenzare e ripristinare i ritmi biologici interni delle cellule, aprendo nuovi scenari nella biologia cellulare.",
+      "details": "Una recente ricerca scientifica evidenza come la presenza di detriti batterici possa alterare i cicli circadiani cellulari. Le diverse tipologie di cellule reagiscono in modo eterogeneo agli stimoli, e i meccanismi molecolari alla base di questo fenomeno saranno oggetto di ulteriori approfondimenti.",
       "keyPoints": [
-        "Allerta dell'Iss sui pericoli dei fuochi pirotecnici",
-        "Raccomandazioni cardiologiche per gestire i super cenoni",
-        "Invito alla prudenza per prevenire incidenti e malori"
+        "I residui batterici influenzano i ritmi biologici cellulari",
+        "Risposte differenti a seconda del tipo di cellula",
+        "Implicazioni rilevanti per la ricerca medica futura"
       ],
       "readTime": "2 min",
-      "source": "Primo piano ANSA - ANSA.it",
-      "publishedAt": "30 Dic • 09:30",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
-      "category": "cronaca",
-      "isShocking": false,
-      "importance": 63
+      "source": "Ars Technica",
+      "publishedAt": "01 Gen • 13:00",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "category": "scienza-tech",
+      "importance": 76,
+      "isShocking": false
     },
     {
-      "id": "real-madrid-infortunio-courtois",
-      "title": "Calcio, tegola Real Madrid: Courtois si ferma per tre settimane per un problema alla caviglia",
-      "summary": "Il portiere belga salterà un ciclo importante di partite tra Liga, Coppa del Re e Champions League. Il club merengues corre ai ripari per l'emergenza tra i pali.",
-      "details": "Nuovo stop medico in casa Real Madrid in un momento cruciale della stagione calcistica. Gli esami strumentali hanno confermato l'infortunio alla caviglia per Thibaut Courtois, costringendo lo staff tecnico a ridisegnare la formazione in vista dei prossimi impegni ravvicinati su più fronti.",
+      "id": "tragedia-calcio-muore-sales",
+      "title": "Altra tragedia nel calcio, muore a 24 anni il brasiliano Sales",
+      "summary": "Livido lutto nel mondo del calcio per la scomparsa del 24enne attaccante brasiliano Sales, vittima di uno scontro fortuito in allenamento.",
+      "details": "Il calcio internazionale piange la prematura scomparsa di Sales, attaccante del Mamelodi di appena 24 anni. Il giocatore, che aveva di recente affrontato il Paris Saint-Germain in una competizione internazionale, ha perso la vita in seguito a un grave scontro di gioco occorso durante una sessione di allenamento.",
       "keyPoints": [
-        "Stop di circa tre settimane per Thibaut Courtois",
-        "Infortunio alla caviglia rimediato in allenamento",
-        "Rischio di saltare fino a sette gare ufficiali"
+        "Scomparsa tragica del 24enne Sales in allenamento",
+        "Il cordoglio del club e del mondo calcistico",
+        "Il giocatore aveva recentemente sfidato il PSG"
       ],
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "31 Dic • 19:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 15:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/altra-tragedia-nel-calcio-muore-a-24-anni-il-brasiliano-sales_ea857e3d-cc6a-421e-8261-5034d5f043e4.html",
       "category": "sport",
       "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 74
+      "importance": 91,
+      "isShocking": true
     },
     {
-      "id": "napoli-calciomercato-acquisto-andre",
-      "title": "Calciomercato Serie A: il Napoli ufficializza l'arrivo del centrocampista brasiliano André",
-      "summary": "Il club partenopeo chiude l'operazione e accoglie il nuovo rinforzo sudamericano. Le prime dichiarazioni del giocatore esprimono grande entusiasmo per la nuova avventura in Italia.",
-      "details": "Rinforzo di spessore per il centrocampo del Napoli, che ha perfezionato l'acquisto di André per dare ulteriore qualità e quantità alla rosa a disposizione. Il calciatore ha rilasciato le prime impressioni positive sull'ambiente azzurro, mettendosi subito a disposizione dell'allenatore.",
+      "id": "simone-inzaghi-vince-saudi-pro-league",
+      "title": "Simone Inzaghi torna in panchina e vince il big match di Saudi Pro League",
+      "summary": "La squadra guidata da Simone Inzaghi supera di misura l'Al Hilal di Cristiano Ronaldo e consolida il primato in classifica.",
+      "details": "Subito protagonista dopo il rientro seguito all'intervento chirurgico, Simone Inzaghi ha condotto la sua squadra a un prestigioso successo per 1-0 nello scontro diretto contro l'Al Hilal di Cristiano Ronaldo. Con questa vittoria la formazione allunga decisamente in vetta alla classifica del campionato.",
       "keyPoints": [
-        "Ufficializzato l'acquisto a titolo definitivo di André",
-        "Il centrocampista brasiliano si unisce subito al gruppo",
-        "Prime parole all'insegna dell'ambizione e dell'impegno"
+        "Successo per 1-0 nel big match contro l'Al Hilal",
+        "Rientro trionfale in panchina per Simone Inzaghi",
+        "Allungo decisivo in testa alla classifica del torneo"
       ],
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "31 Dic • 18:15",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-napoli-ufficializza-lacquisto-di-andre_79afe1ea-f0bf-43f7-a6b1-5ad77acc9001.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 17:20",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/simone-inzaghi-torna-dopo-loperazione-e-vince-il-big-match-di-saudi-pro_cbf2b73b-7228-433d-82f9-a4296a86623a.html",
       "category": "sport",
       "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 71
+      "importance": 84,
+      "isShocking": false
     },
     {
-      "id": "genoa-calcio-arrivo-lucca-mercato",
-      "title": "Calcio Serie A: il Genoa accoglie Lucca in vista della sfida di Cagliari, Vitinha verso la cessione",
-      "summary": "Primo allenamento agli ordini del mister per il nuovo attaccante rossoblù, subito arruolabile. Nel frattempo la società sblocca le uscite sul fronte del mercato invernale.",
-      "details": "Movimenti intensi in casa Genoa in vista della ripresa del campionato. L'arrivo di Lorenzo Lucca garantisce nuove soluzioni offensive immediate per la trasferta in terra sarda, mentre la dirigenza definisce le cessioni per snellire la rosa e completare i prossimi innesti.",
+      "id": "fiorentina-contestata-arriva-lazio",
+      "title": "Calcio: Fiorentina contestata dalla tifoseria alla vigilia della sfida con la capolista Lazio",
+      "summary": "Proteste dei sostenitori viola fuori dal Viola Park mentre la squadra si prepara ad affrontare la capolista del campionato.",
+      "details": "Clima teso a Firenze in vista del prossimo impegno di campionato contro la capolista Lazio. Un gruppo di tifosi ha inscenato una protesta di contestazione all'esterno del Viola Park per chiedere maggiore rendimento alla squadra, mentre la dirigenza e la presidenza cercano di ricompattare l'ambiente.",
       "keyPoints": [
-        "Lucca in gruppo e subito arruolabile per Cagliari",
-        "Infermeria ancora affollata con Colombo e Messias out",
-        "Trattative calde per le cessioni e i rinforzi in entrata"
+        "Contestazione dei tifosi della Fiorentina al Viola Park",
+        "In arrivo la difficile sfida casalinga contro la Lazio capolista",
+        "Necessità di invertire la rotta in classifica"
       ],
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "31 Dic • 17:45",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/genoa-primo-allenamento-per-lucca-gia-a-disposizione-a-cagliari_cea250da-07ef-4f17-a07c-aa8ff02d0f5b.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 16:10",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-fiorentina-contestata-e-domani-arriva-la-capolista-lazio_ef09753b-cd18-4b72-9fdb-aa9e21407248.html",
       "category": "sport",
       "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 66
+      "importance": 75,
+      "isShocking": false
     },
     {
-      "id": "manchester-united-pochettino-mainoo",
-      "title": "Calcio Premier League: Mainoo esalta il nuovo corso del Manchester United con Pochettino",
-      "summary": "Il centrocampista dei Red Devils sottolinea i progressi della squadra sotto la guida del nuovo tecnico, reduce da due vittorie consecutive in campionato.",
-      "details": "L'era Pochettino al Manchester United comincia a mostrare i primi frutti sul piano del gioco e dei risultati. Le dichiarazioni di Kobbie Mainoo confermano il clima di fiducia ritrovato all'interno dello spogliatoio dopo i recenti successi che rilanciano le ambizioni del club inglese.",
+      "id": "van-der-poel-imbattibile-ciclocross-baal",
+      "title": "Ciclocross: Mathieu van der Poel imbattibile, 28° successo consecutivo in Coppa del Mondo",
+      "summary": "Il fuoriclasse olandese domina la prova di Baal e conquista la sua ventottesima vittoria di fila nel circuito internazionale.",
+      "details": "Non si ferma il dominio incontrastato di Mathieu van der Poel nel ciclocross mondiale. L'atleta olandese ha sbaragliato la concorrenza anche nella tappa di Baal, firmando il suo ventottesimo trionfo consecutivo in Coppa del Mondo e confermando una superiorità tecnica e fisica schiacciante.",
       "keyPoints": [
-        "Due vittorie consecutive nelle prime uscite con Pochettino",
-        "Parole di elogio da parte di Kobbie Mainoo per il metodo di lavoro",
-        "Ritorno alla competitività per i Red Devils"
+        "Ventottesima vittoria consecutiva in Coppa del Mondo per van der Poel",
+        "Dominio assoluto nella tappa di Baal",
+        "Conferma ai vertici mondiali della disciplina"
       ],
       "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "31 Dic • 16:50",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/manchester-united-mainoo-i-metodi-di-pochettino-cominciano-a-dare-frutti_bcc6ad51-d37a-4232-9bb5-d289cac53471.html",
+      "source": "ANSA.it",
+      "publishedAt": "01 Gen • 16:50",
+      "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2027/01/01/ciclocross-van-der-poel-imbattibile-28o-successo-di-fila-in-coppa-del_e285441e-5f23-41dc-9a41-d2eabacda4f1.html",
       "category": "sport",
-      "subCategory": "calcio",
-      "isShocking": false,
-      "importance": 67
-    },
-    {
-      "id": "djokovic-musetti-six-kings-tennis",
-      "title": "Tennis, Djokovic rende omaggio a Musetti dopo la sconfitta: 'Ha giocato in modo incredibile'",
-      "summary": "Il fuoriclasse serbo riconosce i meriti dell'azzurro al termine di una sfida spettacolare. 'Ho dato tutto quello che avevo, spero di tornare anche l'anno prossimo', ha dichiarato.",
-      "details": "Parole di grande stima quelle pronunciate da Novak Djokovic nei confronti di Lorenzo Musetti dopo il match disputato al Six Kings Slam. Il campione di Belgrado ha esaltato la qualità e la freschezza dell'avversario italiano, confermando il suo legame speciale con il torneo e con il pubblico.",
-      "keyPoints": [
-        "Elogi pubblici di Djokovic per la prestazione di Musetti",
-        "Grande battaglia sportiva sul campo da tennis",
-        "Conferma della volontà di partecipare anche nella prossima edizione"
-      ],
-      "readTime": "2 min",
-      "source": "RSS di Sport - ANSA.it",
-      "publishedAt": "31 Dic • 15:30",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/djokovic-dopo-la-sconfitta-al-six-kings-musetti-ha-giocato-in-modo-incredibile_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
-      "category": "sport",
-      "subCategory": "tennis",
-      "isShocking": false,
-      "importance": 73
+      "subCategory": "generale",
+      "importance": 81,
+      "isShocking": false
     }
   ]
 }
